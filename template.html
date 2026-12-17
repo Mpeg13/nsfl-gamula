@@ -1,0 +1,715 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Суперлига имени Игоря Гамулы — матчи, трансляции и просмотры</title>
+<style>
+:root{
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --ink:#0f172a;
+  --muted:#64748b;
+  --line:#e3e9f1;
+  --brand:#0b2a4a;
+  --blue:#0ea5e9;
+  --blue2:#2563eb;
+  --amber:#f59e0b;
+  --green:#10b981;
+  --shadow:0 10px 28px rgba(15,23,42,.07);
+  --radius:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  font-size:15px;
+  line-height:1.45;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:inherit}
+.wrap{max-width:1280px;margin:0 auto;padding-left:22px;padding-right:22px}
+
+/* HERO */
+.hero{
+  position:relative;
+  overflow:hidden;
+  color:#fff;
+  padding:58px 0 42px;
+  background:
+    radial-gradient(900px 420px at 88% -12%, rgba(14,165,233,.5), transparent 62%),
+    radial-gradient(700px 380px at 8% 110%, rgba(245,158,11,.22), transparent 60%),
+    linear-gradient(135deg,#07182e 0%,#0d2a4b 52%,#0b3554 100%);
+}
+.hero::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);
+  background-size:44px 44px;
+  mask-image:linear-gradient(to bottom,black,transparent 85%);
+}
+.hero-inner{position:relative;z-index:1}
+.eyebrow{font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#7dd3fc}
+h1{font-size:clamp(31px,5.2vw,58px);line-height:1.02;letter-spacing:-.03em;margin:12px 0 14px;max-width:980px}
+.sub{font-size:clamp(15px,1.8vw,19px);color:#cfe3f5;margin:0;max-width:760px}
+.hero-meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.chip{
+  display:inline-flex;align-items:center;gap:7px;
+  padding:7px 12px;border-radius:999px;
+  background:rgba(255,255,255,.1);
+  border:1px solid rgba(255,255,255,.18);
+  color:#e8f4ff;font-size:12.5px;text-decoration:none;font-weight:600;
+  backdrop-filter:blur(6px);
+}
+.chip.ghost:hover{background:rgba(255,255,255,.18)}
+.chip .dot{width:7px;height:7px;border-radius:50%;background:#34d399;box-shadow:0 0 0 3px rgba(52,211,153,.18)}
+
+/* TABS */
+.tabs{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.tabs-inner{display:flex;gap:4px;overflow-x:auto;padding-top:9px;padding-bottom:9px;scrollbar-width:none}
+.tabs-inner::-webkit-scrollbar{display:none}
+.tab{
+  text-decoration:none;color:var(--muted);font-size:13.5px;font-weight:700;
+  padding:8px 14px;border-radius:999px;white-space:nowrap;transition:background .15s,color .15s;
+}
+.tab:hover{background:#f1f5f9;color:var(--ink)}
+.tab.active{background:var(--ink);color:#fff}
+
+/* SECTIONS */
+section{padding-top:36px}
+.section-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+h2{font-size:clamp(23px,3vw,31px);letter-spacing:-.025em;line-height:1.1;margin:0}
+.section-sub{color:var(--muted);font-size:13px}
+
+/* KPI */
+.kpi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:8px}
+.kpi{
+  position:relative;overflow:hidden;
+  background:var(--card);border:1px solid var(--line);border-radius:16px;padding:17px 18px;
+  box-shadow:0 4px 16px rgba(15,23,42,.04);
+}
+.kpi::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--k,#cbd5e1)}
+.kpi-label{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.07em;color:var(--muted)}
+.kpi-value{font-size:27px;font-weight:850;letter-spacing:-.03em;line-height:1.15;margin:6px 0 2px}
+.kpi-note{font-size:12px;color:var(--muted)}
+.note{
+  margin-top:16px;background:#eef6ff;border:1px solid #d5e7fa;border-radius:14px;padding:13px 15px;
+  font-size:13px;color:#31506f;
+}
+.note b{color:#183a5c}
+.note+.note{margin-top:10px}
+.note.warn{background:#fff8e8;border-color:#f6e2b3;color:#6b4e12}
+.note.warn b{color:#513a08}
+
+/* FILTERS */
+.filters{
+  display:grid;grid-template-columns:minmax(200px,1.4fr) repeat(4,minmax(110px,1fr)) auto;gap:10px;
+  background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px;
+  box-shadow:0 4px 16px rgba(15,23,42,.04);
+}
+.field label{display:block;font-size:10.5px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0 0 5px 2px}
+input,select{
+  width:100%;height:40px;padding:0 11px;border-radius:11px;border:1px solid var(--line);
+  background:#fff;color:var(--ink);font-size:13.5px;outline:none;font-family:inherit;
+}
+input:focus,select:focus{border-color:#7dd3fc;box-shadow:0 0 0 3px rgba(14,165,233,.14)}
+.reset{
+  align-self:end;height:40px;border-radius:11px;border:1px solid var(--line);background:#fff;
+  color:var(--muted);font-weight:700;font-size:13px;cursor:pointer;padding:0 10px;font-family:inherit;
+}
+.reset:hover{background:#f8fafc;color:var(--ink)}
+.result-line{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:14px 2px 0;color:var(--muted);font-size:12.5px}
+.result-line b{color:var(--ink)}
+
+/* MATCHES */
+.tour-block{margin-top:24px}
+.tour-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:0 2px 9px}
+.tour-head h3{font-size:17.5px;letter-spacing:-.015em;margin:0}
+.tour-head .meta{font-size:12px;color:var(--muted)}
+.match-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(325px,100%),1fr));gap:14px}
+.match-card{
+  background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;
+  box-shadow:0 5px 18px rgba(15,23,42,.04);display:flex;flex-direction:column;gap:11px;
+  transition:transform .15s,box-shadow .15s;min-width:0;
+}
+.match-card:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(15,23,42,.09)}
+.match-top{display:flex;justify-content:space-between;gap:10px;font-size:11.5px;color:var(--muted)}
+.date{font-weight:700;color:#475569;white-space:nowrap}
+.venue{text-align:right;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:58%}
+.teams{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:8px}
+.team{display:flex;align-items:center;gap:7px;min-width:0}
+.team.away{flex-direction:row-reverse;text-align:right}
+.crest{
+  flex:0 0 auto;width:31px;height:31px;border-radius:50%;display:grid;place-items:center;
+  background:var(--c,#334155);color:#fff;font-weight:850;font-size:11px;letter-spacing:-.02em;
+  border:2px solid #fff;box-shadow:0 0 0 1px var(--line);text-transform:uppercase;
+}
+.crest.sm{width:26px;height:26px;font-size:9.5px}
+.team-name{font-weight:800;font-size:13.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.score{
+  font-size:19px;font-weight:850;letter-spacing:-.02em;background:#f1f5f9;border-radius:10px;
+  padding:4px 10px;min-width:56px;text-align:center;white-space:nowrap;
+}
+.score.no-score{font-size:12px;font-weight:600;color:var(--muted)}
+.media-row{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.media{
+  display:flex;flex-direction:column;gap:2px;text-decoration:none;min-width:0;
+  padding:9px 10px;border-radius:12px;border:1px solid var(--line);background:#f8fafc;
+  transition:background .15s,border-color .15s,transform .15s;
+}
+.media:hover{background:#f1f5f9;border-color:#b8c6d8;transform:translateY(-1px)}
+.media .label{display:flex;justify-content:space-between;gap:6px;font-size:10.5px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+.media .label i{font-style:normal;font-size:10px;opacity:.8}
+.media .views{font-size:16.5px;font-weight:850;letter-spacing:-.02em;white-space:nowrap}
+.media .views small{font-size:10.5px;font-weight:600;color:var(--muted);letter-spacing:0}
+.media .dur{font-size:11px;color:var(--muted)}
+.media.broadcast{border-left:3px solid var(--blue)}
+.media.review{border-left:3px solid var(--amber)}
+.media.none{opacity:.62;pointer-events:none;background:transparent;border-style:dashed;justify-content:center;min-height:67px}
+.media.none .label{color:#94a3b8}
+.match-foot{display:flex;justify-content:space-between;gap:10px;border-top:1px dashed var(--line);padding-top:9px;font-size:11.5px;color:var(--muted)}
+.match-foot a{color:var(--blue2);font-weight:700;text-decoration:none;white-space:nowrap}
+.match-foot a:hover{text-decoration:underline}
+.total{font-weight:700;color:#475569}
+.empty{background:var(--card);border:1px dashed #cbd5e1;border-radius:16px;padding:30px;text-align:center;color:var(--muted)}
+
+/* TABLES */
+.table-card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 4px 16px rgba(15,23,42,.04)}
+.table-scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;min-width:720px;font-size:13px}
+th,td{padding:11px 12px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
+thead th{
+  background:#f8fafc;color:var(--muted);font-size:10.5px;font-weight:800;text-transform:uppercase;
+  letter-spacing:.05em;cursor:pointer;user-select:none;position:sticky;top:0;z-index:1;
+}
+thead th:hover{color:var(--ink)}
+thead th.sorted-asc::after{content:" ↑";color:var(--blue2)}
+thead th.sorted-desc::after{content:" ↓";color:var(--blue2)}
+th.num,td.num{text-align:right}
+tbody tr:hover{background:#f8fafc}
+tbody tr:last-child td{border-bottom:none}
+td.strong{font-weight:800}
+.team-cell{display:flex;align-items:center;gap:8px;min-width:190px}
+.team-cell b{display:block;font-size:13px}
+.team-cell small{display:block;color:var(--muted);font-size:10.5px;font-weight:400;max-width:300px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.table-foot-note{margin:10px 2px 0;color:var(--muted);font-size:12px}
+
+/* RATINGS */
+.ratings-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:16px}
+.rating-card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;box-shadow:0 4px 16px rgba(15,23,42,.04);min-width:0}
+.rating-card h3{font-size:16px;letter-spacing:-.01em;margin:0 0 4px}
+.rating-card .hint{font-size:11.5px;color:var(--muted);margin:0 0 10px}
+.rating-list{display:flex;flex-direction:column}
+.rating-item{
+  display:grid;grid-template-columns:26px minmax(0,1fr) auto;gap:10px;align-items:center;
+  padding:9px 0;border-bottom:1px dashed var(--line);text-decoration:none;
+}
+.rating-item:last-child{border-bottom:none}
+.rating-item:hover .rating-match{color:var(--blue2)}
+.rank{font-size:12px;font-weight:850;color:#94a3b8;text-align:center}
+.rating-match{display:block;font-size:13px;font-weight:750;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;transition:color .15s}
+.rating-meta{display:block;font-size:10.8px;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bar{display:block;height:4px;background:#e8eef6;border-radius:99px;margin-top:6px;overflow:hidden}
+.bar>span{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#38bdf8,#2563eb)}
+.rating-card.review .bar>span{background:linear-gradient(90deg,#fbbf24,#ea580c)}
+.rating-card.matches .bar>span{background:linear-gradient(90deg,#34d399,#0f766e)}
+.rating-views{font-size:13px;font-weight:850;letter-spacing:-.01em;text-align:right;white-space:nowrap}
+.rating-views small{display:block;font-size:9.5px;font-weight:600;color:var(--muted)}
+
+footer{margin:50px 0 34px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:12px}
+footer b{color:#475569}
+footer p{margin:6px 0}
+
+/* RESPONSIVE */
+@media (max-width:1050px){
+  .filters{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .filters .field.search{grid-column:span 3}
+  .filters .reset{grid-column:span 3}
+  .ratings-grid{grid-template-columns:1fr}
+}
+@media (max-width:760px){
+  .wrap{padding-left:15px;padding-right:15px}
+  .hero{padding:40px 0 30px}
+  .filters{grid-template-columns:1fr 1fr}
+  .filters .field.search{grid-column:span 2}
+  .filters .reset{grid-column:span 2}
+  .match-grid{grid-template-columns:1fr}
+  .media .views{font-size:15.5px}
+}
+@media (max-width:480px){
+  .kpi-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .filters{grid-template-columns:1fr}
+  .filters .field.search,.filters .reset{grid-column:auto}
+  .filters .reset{width:100%}
+  .teams{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)}
+  .team{gap:5px}
+  .crest{width:27px;height:27px;font-size:10px}
+  .team-name{font-size:12.5px}
+  .score{font-size:17px;min-width:48px;padding:3px 7px}
+  .media-row{gap:6px}
+  .media{padding:8px}
+  .media .views{font-size:14.5px}
+  .media .label{font-size:9.5px}
+  .kpi-value{font-size:24px}
+}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap hero-inner">
+    <div class="eyebrow">НСФЛ · Высший дивизион</div>
+    <h1>Суперлига имени Игоря Гамулы</h1>
+    <p class="sub">Все матчи сезона 2026: ссылки на трансляции и обзоры ВК, длительность и просмотры.</p>
+    <div class="hero-meta">
+      <span class="chip"><span class="dot"></span><span id="snapshot">Данные на 17.12.2026</span></span>
+      <a class="chip ghost" href="https://nsfl.ru/tournament87/calendar" target="_blank" rel="noopener">Источник: nsfl.ru ↗</a>
+    </div>
+  </div>
+</header>
+
+<nav class="tabs" id="tabs">
+  <div class="wrap tabs-inner">
+    <a class="tab active" href="#overview">Обзор</a>
+    <a class="tab" href="#matches">Матчи</a>
+    <a class="tab" href="#months">Месяцы</a>
+    <a class="tab" href="#teams">Команды</a>
+    <a class="tab" href="#ratings">Рейтинги</a>
+  </div>
+</nav>
+
+<main class="wrap">
+  <section id="overview">
+    <div class="section-head">
+      <h2>Обзор</h2>
+      <span class="section-sub" id="overviewSub"></span>
+    </div>
+    <div class="kpi-grid" id="kpis"></div>
+    <div class="note" id="mainNote"></div>
+    <div class="note warn" id="reviewNote"></div>
+  </section>
+
+  <section id="matches">
+    <div class="section-head">
+      <h2>Матчи</h2>
+      <span class="section-sub">Сгруппировано по месяцам</span>
+    </div>
+    <div class="filters">
+      <div class="field search">
+        <label for="search">Поиск</label>
+        <input id="search" type="search" placeholder="Команда, тур, стадион…" autocomplete="off">
+      </div>
+      <div class="field">
+        <label for="teamSelect">Команда</label>
+        <select id="teamSelect"></select>
+      </div>
+      <div class="field">
+        <label for="tourSelect">Тур</label>
+        <select id="tourSelect"></select>
+      </div>
+      <div class="field">
+        <label for="statusSelect">Видео</label>
+        <select id="statusSelect">
+          <option value="all">Все матчи</option>
+          <option value="broadcast">Есть трансляция</option>
+          <option value="review">Есть обзор</option>
+          <option value="both">Трансляция и обзор</option>
+          <option value="no_broadcast">Без трансляции</option>
+          <option value="no_review">Без обзора</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="sortSelect">Сортировка</label>
+        <select id="sortSelect">
+          <option value="date_asc">Сначала ранние</option>
+          <option value="date_desc">Сначала поздние</option>
+          <option value="views_desc">Больше просмотров</option>
+          <option value="views_asc">Меньше просмотров</option>
+        </select>
+      </div>
+      <button class="reset" id="resetBtn" type="button">Сбросить</button>
+    </div>
+    <div class="result-line">
+      <span id="resultCount"></span>
+      <span>Клик по карточке видео открывает ролик в ВК</span>
+    </div>
+    <div id="matchesList"></div>
+  </section>
+
+  <section id="months">
+    <div class="section-head">
+      <h2>Месяцы</h2>
+      <span class="section-sub">Нажмите на заголовок столбца, чтобы отсортировать</span>
+    </div>
+    <div class="table-card">
+      <div class="table-scroll">
+        <table id="monthsTable" data-sortable>
+          <thead>
+            <tr>
+              <th>Месяц</th>
+              <th class="num">Матчей</th>
+              <th class="num">Трансляций</th>
+              <th class="num">Обзоров</th>
+              <th class="num">Просмотры трансляций</th>
+              <th class="num">Просмотры обзоров</th>
+              <th class="num">Всего</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="teams">
+    <div class="section-head">
+      <h2>Команды</h2>
+      <span class="section-sub">Просмотры матчей, в которых участвует команда</span>
+    </div>
+    <div class="table-card">
+      <div class="table-scroll">
+        <table id="teamsTable" data-sortable>
+          <thead>
+            <tr>
+              <th>Команда</th>
+              <th class="num">Матчей</th>
+              <th class="num">Трансляций</th>
+              <th class="num">Обзоров</th>
+              <th class="num">Просмотры трансляций</th>
+              <th class="num">Просмотры обзоров</th>
+              <th class="num">Всего</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+    <p class="table-foot-note">Один матч учитывается у обеих команд, поэтому сумма по командам больше общего числа просмотров лиги.</p>
+  </section>
+
+  <section id="ratings">
+    <div class="section-head">
+      <h2>Рейтинги</h2>
+      <span class="section-sub">Самые просматриваемые видео и матчи</span>
+    </div>
+    <div class="ratings-grid">
+      <div class="rating-card">
+        <h3>Топ трансляций</h3>
+        <p class="hint">Длинные записи матчей, 10 самых просматриваемых</p>
+        <div class="rating-list" id="topBroadcasts"></div>
+      </div>
+      <div class="rating-card review">
+        <h3>Топ обзоров</h3>
+        <p class="hint">Короткие обзоры — на сайте опубликованы только для 6 матчей</p>
+        <div class="rating-list" id="topReviews"></div>
+      </div>
+      <div class="rating-card matches">
+        <h3>Топ матчей по сумме просмотров</h3>
+        <p class="hint">Трансляция + обзор</p>
+        <div class="rating-list" id="topMatches"></div>
+      </div>
+      <div class="rating-card">
+        <h3>Что важно знать</h3>
+        <p class="hint">Ограничения данных</p>
+        <div class="note" style="margin-top:0;background:#f8fafc;border-color:var(--line);color:#475569">
+          Просмотры ВК — снимок на 17.12.2026. Значения меняются со временем.<br><br>
+          Длительность трансляций — около двух часов, обзоров — около 3–4 минут. В описании задачи обзоры были 5–15 минут, но на nsfl.ru они короче.<br><br>
+          Просмотры получены через анонимный токен ВК и метод <code>video.get</code>.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p><b>Как собрано:</b> страница турнира nsfl.ru → API univerliga.ru → карточки всех матчей → ссылки на ВК → <code>video.get</code> (просмотры, длительность).</p>
+    <p><b>Турнир:</b> <a href="https://nsfl.ru/tournament87/calendar" target="_blank" rel="noopener">Высший дивизион. Премьер-группа (Суперлига имени Игоря Гамулы)</a>, сезон 2026.</p>
+    <p id="generatedLine"></p>
+  </footer>
+</main>
+
+<script>
+window.__LEAGUE__ = /*__DATA__*/;
+</script>
+<script>
+(function(){
+  "use strict";
+  const DATA = window.__LEAGUE__;
+  const nf = new Intl.NumberFormat("ru-RU");
+  const $ = (s, root) => (root || document).querySelector(s);
+  const $$ = (s, root) => Array.prototype.slice.call((root || document).querySelectorAll(s));
+  const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
+
+  const COLORS = ["#0ea5e9","#2563eb","#7c3aed","#db2777","#dc2626","#ea580c","#d97706","#16a34a","#0d9488","#0891b2","#4f46e5","#9333ea","#c026d3","#e11d48","#b45309","#15803d"];
+  function colorFor(str){
+    let h = 0;
+    for (let i = 0; i < str.length; i++) h = (h * 31 + str.charCodeAt(i)) >>> 0;
+    return COLORS[h % COLORS.length];
+  }
+  function displayName(team){
+    const raw = (team && (team.shortName || team.short)) || "";
+    return raw.replace(/^РУС\s+«?([^»]+)»?$/, "$1");
+  }
+  function crest(team, sm){
+    const short = displayName(team);
+    const letters = short.slice(0, 2).toUpperCase();
+    return '<span class="crest' + (sm ? " sm" : "") + '" style="--c:' + colorFor(short) + '" title="' + esc(team.name || short) + '">' + esc(letters) + "</span>";
+  }
+  function durationFull(sec){
+    if (sec == null) return "";
+    const s = Math.round(Number(sec));
+    const h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60), ss = s % 60;
+    return h ? (h + ":" + String(m).padStart(2, "0") + ":" + String(ss).padStart(2, "0")) : (m + ":" + String(ss).padStart(2, "0"));
+  }
+  function pct(v, max){
+    if (!max || !v) return 0;
+    return Math.max(3, Math.round(v / max * 100));
+  }
+
+  // SNAPSHOT
+  const generated = new Date(DATA.meta.generatedAt);
+  const snapText = "Данные на " + generated.toLocaleDateString("ru-RU", {day:"2-digit", month:"2-digit", year:"numeric"});
+  $("#snapshot").textContent = snapText;
+  $("#generatedLine").textContent = "Снимок данных: " + generated.toLocaleString("ru-RU", {day:"2-digit", month:"2-digit", year:"numeric", hour:"2-digit", minute:"2-digit"}) + ". Источник: nsfl.ru / univerliga.ru / ВК.";
+
+  // OVERVIEW KPI
+  const s = DATA.summary;
+  const kpis = [
+    {label:"Матчей", value:nf.format(s.matches), note:DATA.tours.length + " туров · " + DATA.teams.length + " команд", color:"#64748b"},
+    {label:"С трансляцией", value:nf.format(s.withBroadcast), note:Math.round(s.withBroadcast / s.matches * 100) + "% матчей · " + s.withoutBroadcast + " без записи", color:"#0ea5e9"},
+    {label:"С обзором", value:nf.format(s.withReview), note:Math.round(s.withReview / s.matches * 100) + "% матчей · " + s.withoutReview + " без обзора", color:"#f59e0b"},
+    {label:"Просмотры трансляций", value:nf.format(s.broadcastViews), note:"в среднем " + nf.format(s.broadcastAvg) + " на матч", color:"#2563eb"},
+    {label:"Просмотры обзоров", value:nf.format(s.reviewViews), note:"в среднем " + nf.format(s.reviewAvg) + " на обзор", color:"#ea580c"},
+    {label:"Всего просмотров", value:nf.format(s.totalViews), note:"трансляции + обзоры", color:"#10b981"},
+    {label:"Длительность трансляций", value:s.broadcastHours + " ч", note:"в среднем " + (s.broadcastAvgDurStr || "—"), color:"#0d9488"},
+    {label:"Длительность обзоров", value:durationFull(s.reviewTotalSec), note:"в среднем " + (s.reviewAvgDurStr || "—"), color:"#d97706"}
+  ];
+  $("#kpis").innerHTML = kpis.map(function(k){
+    return '<div class="kpi" style="--k:' + k.color + '"><div class="kpi-label">' + esc(k.label) + '</div><div class="kpi-value">' + esc(k.value) + '</div><div class="kpi-note">' + esc(k.note) + '</div></div>';
+  }).join("");
+  $("#overviewSub").textContent = DATA.meta.leagueShort || "";
+  $("#mainNote").innerHTML = '<b>117 из 120 матчей</b> имеют запись трансляции. Суммарно это около <b>' + s.broadcastHours + ' часов</b> видео и <b>' + nf.format(s.broadcastViews) + ' просмотров</b>. Медианная трансляция — <b>' + nf.format(s.broadcastMedian) + '</b> просмотров; разброс от ' + nf.format(s.broadcastMin) + ' до ' + nf.format(s.broadcastMax) + '.';
+  $("#reviewNote").innerHTML = '<b>Обзоры есть только у 6 матчей</b> — все они относятся к апрельскому мини-туру. У остальных 114 матчей на nsfl.ru обзора нет. Средняя длина обзора — <b>' + s.reviewAvgDurStr + '</b>, средние просмотры — <b>' + nf.format(s.reviewAvg) + '</b>.';
+
+  // SELECT OPTIONS
+  const teamById = {};
+  DATA.teams.forEach(function(t){ teamById[t.id] = t; });
+  const teamSelect = $("#teamSelect");
+  teamSelect.innerHTML = '<option value="">Все команды</option>' + DATA.teams.slice().sort(function(a,b){ return a.shortName.localeCompare(b.shortName, "ru"); }).map(function(t){
+    return '<option value="' + t.id + '">' + esc(t.shortName) + "</option>";
+  }).join("");
+  const tourSelect = $("#tourSelect");
+  tourSelect.innerHTML = '<option value="">Все туры</option>' + DATA.tours.map(function(t){
+    return '<option value="' + esc(t.tour) + '">' + esc(t.tour) + "</option>";
+  }).join("");
+
+  function matchCard(m){
+    const scoreText = (m.score && m.score.home != null && m.score.away != null) ? (esc(m.score.home) + " : " + esc(m.score.away)) : "—";
+    const scoreCls = (m.score && m.score.home != null && m.score.away != null) ? "score" : "score no-score";
+    let bHtml;
+    if (m.broadcast) {
+      bHtml = '<a class="media broadcast" href="' + esc(m.broadcast.url) + '" target="_blank" rel="noopener" title="' + esc(m.broadcast.vk_title || "") + '">' +
+        '<span class="label">Трансляция <i>▶</i></span>' +
+        '<span class="views">' + nf.format(m.broadcast.views || 0) + ' <small>просмотров</small></span>' +
+        '<span class="dur">' + esc(m.broadcast.duration_str || "") + '</span></a>';
+    } else {
+      bHtml = '<div class="media none"><span class="label">Трансляция</span><span class="dur">нет записи</span></div>';
+    }
+    let rHtml;
+    if (m.review) {
+      rHtml = '<a class="media review" href="' + esc(m.review.url) + '" target="_blank" rel="noopener" title="' + esc(m.review.vk_title || "") + '">' +
+        '<span class="label">Обзор <i>▶</i></span>' +
+        '<span class="views">' + nf.format(m.review.views || 0) + ' <small>просмотров</small></span>' +
+        '<span class="dur">' + esc(m.review.duration_str || "") + '</span></a>';
+    } else {
+      rHtml = '<div class="media none"><span class="label">Обзор</span><span class="dur">нет</span></div>';
+    }
+    return '<article class="match-card">' +
+      '<div class="match-top"><span class="date">' + esc(m.dateShort) + ' · ' + esc(m.time) + ' · ' + esc(m.tour) + '</span><span class="venue" title="' + esc((m.stadium || "") + (m.city ? ", " + m.city : "")) + '">' + esc(m.stadium || "") + (m.city ? " · " + esc(m.city) : "") + '</span></div>' +
+      '<div class="teams">' +
+        '<div class="team home">' + crest(m.home) + '<span class="team-name" title="' + esc(m.home.name) + '">' + esc(displayName(m.home)) + '</span></div>' +
+        '<div class="' + scoreCls + '">' + scoreText + '</div>' +
+        '<div class="team away">' + crest(m.away) + '<span class="team-name" title="' + esc(m.away.name) + '">' + esc(displayName(m.away)) + '</span></div>' +
+      '</div>' +
+      '<div class="media-row">' + bHtml + rHtml + '</div>' +
+      '<div class="match-foot"><span class="total">Σ ' + nf.format(m.totalViews) + '</span><a href="' + esc(m.nsfl_url) + '" target="_blank" rel="noopener">Страница матча ↗</a></div>' +
+    '</article>';
+  }
+
+  const matchesList = $("#matchesList");
+  const searchEl = $("#search"), statusEl = $("#statusSelect"), sortEl = $("#sortSelect");
+  function renderMatches(){
+    const q = searchEl.value.trim().toLowerCase();
+    const teamId = teamSelect.value;
+    const tour = tourSelect.value;
+    const status = statusEl.value;
+    const sort = sortEl.value;
+
+    let list = DATA.matches.filter(function(m){
+      if (teamId && String(m.home.id) !== teamId && String(m.away.id) !== teamId) return false;
+      if (tour && m.tour !== tour) return false;
+      if (status === "broadcast" && !m.broadcast) return false;
+      if (status === "review" && !m.review) return false;
+      if (status === "both" && !(m.broadcast && m.review)) return false;
+      if (status === "no_broadcast" && m.broadcast) return false;
+      if (status === "no_review" && m.review) return false;
+      if (q) {
+        const hay = [m.home.shortName, m.home.name, m.away.shortName, m.away.name, m.tour, m.stadium, m.city, m.dateShort].join(" ").toLowerCase();
+        if (hay.indexOf(q) === -1) return false;
+      }
+      return true;
+    });
+
+    const sorters = {
+      date_asc: function(a,b){ return a.date.localeCompare(b.date); },
+      date_desc: function(a,b){ return b.date.localeCompare(a.date); },
+      views_desc: function(a,b){ return b.totalViews - a.totalViews; },
+      views_asc: function(a,b){ return a.totalViews - b.totalViews; }
+    };
+    list.sort(sorters[sort] || sorters.date_asc);
+
+    $("#resultCount").innerHTML = "Показано <b>" + list.length + "</b> из " + DATA.matches.length + " матчей";
+    if (!list.length) {
+      matchesList.innerHTML = '<div class="empty">Ничего не найдено. Попробуйте изменить фильтры.</div>';
+      return;
+    }
+    const groups = new Map();
+    list.forEach(function(m){
+      const key = m.month || m.date.slice(0, 7);
+      if (!groups.has(key)) groups.set(key, []);
+      groups.get(key).push(m);
+    });
+    let html = "";
+    DATA.months.forEach(function(month){
+      const items = groups.get(month.month);
+      if (!items || !items.length) return;
+      const sum = items.reduce(function(acc,m){ return acc + (m.totalViews || 0); }, 0);
+      html += '<div class="tour-block"><div class="tour-head"><h3>' + esc(month.label) + '</h3><span class="meta">' + items.length + ' ' + plural(items.length, "матч", "матча", "матчей") + ' · ' + nf.format(sum) + ' просмотров</span></div><div class="match-grid">' + items.map(matchCard).join("") + '</div></div>';
+    });
+    matchesList.innerHTML = html;
+  }
+  function plural(n, one, few, many){
+    const n10 = n % 10, n100 = n % 100;
+    if (n10 === 1 && n100 !== 11) return one;
+    if (n10 >= 2 && n10 <= 4 && (n100 < 10 || n100 >= 20)) return few;
+    return many;
+  }
+  [searchEl, teamSelect, tourSelect, statusEl, sortEl].forEach(function(el){ el.addEventListener("input", renderMatches); el.addEventListener("change", renderMatches); });
+  $("#resetBtn").addEventListener("click", function(){
+    searchEl.value = ""; teamSelect.value = ""; tourSelect.value = ""; statusEl.value = "all"; sortEl.value = "date_asc";
+    renderMatches();
+  });
+
+  // TABLES
+  function renderMonths(){
+    const tbody = $("#monthsTable tbody");
+    tbody.innerHTML = DATA.months.map(function(t, idx){
+      const total = t.broadcastViews + t.reviewViews;
+      return '<tr>' +
+        '<td data-sort="' + t.month + '" class="strong">' + esc(t.label) + '</td>' +
+        '<td class="num" data-sort="' + t.matches + '">' + t.matches + '</td>' +
+        '<td class="num" data-sort="' + t.broadcasts + '">' + t.broadcasts + '</td>' +
+        '<td class="num" data-sort="' + t.reviews + '">' + t.reviews + '</td>' +
+        '<td class="num" data-sort="' + t.broadcastViews + '">' + nf.format(t.broadcastViews) + '</td>' +
+        '<td class="num" data-sort="' + t.reviewViews + '">' + nf.format(t.reviewViews) + '</td>' +
+        '<td class="num strong" data-sort="' + total + '">' + nf.format(total) + '</td>' +
+      '</tr>';
+    }).join("");
+  }
+  function renderTeams(){
+    const tbody = $("#teamsTable tbody");
+    tbody.innerHTML = DATA.teams.map(function(t){
+      const total = t.broadcastViews + t.reviewViews;
+      return '<tr>' +
+        '<td data-sort="' + esc(t.shortName) + '"><div class="team-cell">' + crest(t, true) + '<span><b>' + esc(t.shortName) + '</b><small>' + esc(t.name) + '</small></span></div></td>' +
+        '<td class="num" data-sort="' + t.matches + '">' + t.matches + '</td>' +
+        '<td class="num" data-sort="' + t.broadcasts + '">' + t.broadcasts + '</td>' +
+        '<td class="num" data-sort="' + t.reviews + '">' + t.reviews + '</td>' +
+        '<td class="num" data-sort="' + t.broadcastViews + '">' + nf.format(t.broadcastViews) + '</td>' +
+        '<td class="num" data-sort="' + t.reviewViews + '">' + nf.format(t.reviewViews) + '</td>' +
+        '<td class="num strong" data-sort="' + total + '">' + nf.format(total) + '</td>' +
+      '</tr>';
+    }).join("");
+  }
+  function makeSortable(table){
+    const tbody = table.tBodies[0];
+    const ths = $$("thead th", table);
+    ths.forEach(function(th, idx){
+      th.addEventListener("click", function(){
+        const dir = th.dataset.dir === "asc" ? "desc" : "asc";
+        ths.forEach(function(h){ h.removeAttribute("data-dir"); h.classList.remove("sorted-asc", "sorted-desc"); });
+        th.dataset.dir = dir;
+        th.classList.add(dir === "asc" ? "sorted-asc" : "sorted-desc");
+        const rows = $$("tbody tr", table);
+        rows.sort(function(a,b){
+          const av = a.cells[idx].dataset.sort != null ? a.cells[idx].dataset.sort : a.cells[idx].textContent.trim();
+          const bv = b.cells[idx].dataset.sort != null ? b.cells[idx].dataset.sort : b.cells[idx].textContent.trim();
+          const an = Number(av), bn = Number(bv);
+          let cmp;
+          if (av !== "" && bv !== "" && !isNaN(an) && !isNaN(bn)) cmp = an - bn;
+          else cmp = String(av).localeCompare(String(bv), "ru");
+          return dir === "asc" ? cmp : -cmp;
+        });
+        rows.forEach(function(r){ tbody.appendChild(r); });
+      });
+    });
+  }
+
+  // RATINGS
+  function ratingItem(m, video, views, maxViews, cls, extra){
+    const label = (m.home || "") + " — " + (m.away || "");
+    return '<a class="rating-item" href="' + esc(video.url || m.nsfl_url) + '" target="_blank" rel="noopener" title="' + esc(label) + '">' +
+      '<span class="rank">' + (cls || "") + '</span>' +
+      '<span><span class="rating-match">' + esc(label) + '</span><span class="rating-meta">' + esc(m.tour || "") + ' · ' + esc(m.dateShort || "") + (extra ? " · " + esc(extra) : "") + '</span><span class="bar"><span style="width:' + pct(views, maxViews) + '%"></span></span></span>' +
+      '<span class="rating-views">' + nf.format(views || 0) + '<small>просмотров</small></span>' +
+    '</a>';
+  }
+  function renderRatings(){
+    const topB = DATA.topBroadcasts || [];
+    const topR = DATA.topReviews || [];
+    const topM = DATA.topMatches || [];
+    const maxB = topB.length ? Math.max.apply(null, topB.map(function(x){ return x.views || 0; })) : 1;
+    const maxR = topR.length ? Math.max.apply(null, topR.map(function(x){ return x.views || 0; })) : 1;
+    const maxM = topM.length ? Math.max.apply(null, topM.map(function(x){ return x.views || 0; })) : 1;
+
+    $("#topBroadcasts").innerHTML = topB.map(function(x, i){
+      const html = ratingItem(x.match, x, x.views, maxB, "", x.duration_str || "");
+      return html.replace('<span class="rank"></span>', '<span class="rank">' + (i + 1) + '</span>');
+    }).join("");
+    $("#topReviews").innerHTML = topR.map(function(x, i){
+      const html = ratingItem(x.match, x, x.views, maxR, "", x.duration_str || "");
+      return html.replace('<span class="rank"></span>', '<span class="rank">' + (i + 1) + '</span>');
+    }).join("");
+    $("#topMatches").innerHTML = topM.map(function(m, i){
+      const html = ratingItem(m, {url:m.nsfl_url}, m.views, maxM, "", "трансляция " + nf.format(m.broadcastViews || 0) + " · обзор " + (m.reviewViews != null ? nf.format(m.reviewViews) : "—"));
+      return html.replace('<span class="rank"></span>', '<span class="rank">' + (i + 1) + '</span>');
+    }).join("");
+  }
+
+  // TABS
+  $$(".tab").forEach(function(tab){
+    tab.addEventListener("click", function(){
+      $$(".tab").forEach(function(t){ t.classList.remove("active"); });
+      tab.classList.add("active");
+    });
+  });
+
+  renderMatches();
+  renderMonths();
+  renderTeams();
+  makeSortable($("#monthsTable"));
+  makeSortable($("#teamsTable"));
+  renderRatings();
+})();
+</script>
+</body>
+</html>

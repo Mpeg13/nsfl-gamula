@@ -1,0 +1,6004 @@
+{
+ "meta": {
+  "generatedAt": "2026-12-17T13:19:43+03:00",
+  "source": "nsfl.ru + univerliga.ru API + VK video.get (анонимный токен)",
+  "viewsNote": "Просмотры ВК — на момент сбора 17.12.2026.",
+  "league": "Высший дивизион. Премьер-группа (Суперлига имени Игоря Гамулы), сезон 2026",
+  "leagueShort": "Суперлига имени Игоря Гамулы · 2026",
+  "leagueUrl": "https://nsfl.ru/tournament87/calendar"
+ },
+ "summary": {
+  "matches": 120,
+  "withBroadcast": 117,
+  "withReview": 6,
+  "withBoth": 6,
+  "withoutBroadcast": 3,
+  "withoutReview": 114,
+  "broadcastViews": 187157,
+  "reviewViews": 2984,
+  "totalViews": 190141,
+  "broadcastAvg": 1600,
+  "reviewAvg": 497,
+  "broadcastMedian": 1552,
+  "broadcastMin": 733,
+  "broadcastMax": 3013,
+  "broadcastHours": 256.1,
+  "broadcastTotalSec": 921999,
+  "reviewTotalSec": 1222,
+  "broadcastAvgDurStr": "2:11:20",
+  "reviewAvgDurStr": "3:24"
+ },
+ "tours": [
+  {
+   "tour": "1 тур",
+   "tourId": 1,
+   "matches": 31,
+   "broadcasts": 28,
+   "reviews": 1,
+   "broadcastViews": 49158,
+   "reviewViews": 445
+  },
+  {
+   "tour": "2 тур",
+   "tourId": 2,
+   "matches": 8,
+   "broadcasts": 8,
+   "reviews": 3,
+   "broadcastViews": 13085,
+   "reviewViews": 1331
+  },
+  {
+   "tour": "3 тур",
+   "tourId": 3,
+   "matches": 8,
+   "broadcasts": 8,
+   "reviews": 0,
+   "broadcastViews": 12769,
+   "reviewViews": 0
+  },
+  {
+   "tour": "4 тур",
+   "tourId": 4,
+   "matches": 7,
+   "broadcasts": 7,
+   "reviews": 1,
+   "broadcastViews": 9851,
+   "reviewViews": 439
+  },
+  {
+   "tour": "5 тур",
+   "tourId": 5,
+   "matches": 7,
+   "broadcasts": 7,
+   "reviews": 0,
+   "broadcastViews": 11258,
+   "reviewViews": 0
+  },
+  {
+   "tour": "6 тур",
+   "tourId": 6,
+   "matches": 3,
+   "broadcasts": 3,
+   "reviews": 0,
+   "broadcastViews": 4807,
+   "reviewViews": 0
+  },
+  {
+   "tour": "7 тур",
+   "tourId": 7,
+   "matches": 6,
+   "broadcasts": 6,
+   "reviews": 0,
+   "broadcastViews": 8799,
+   "reviewViews": 0
+  },
+  {
+   "tour": "8 тур",
+   "tourId": 8,
+   "matches": 6,
+   "broadcasts": 6,
+   "reviews": 0,
+   "broadcastViews": 10275,
+   "reviewViews": 0
+  },
+  {
+   "tour": "9 тур",
+   "tourId": 9,
+   "matches": 8,
+   "broadcasts": 8,
+   "reviews": 0,
+   "broadcastViews": 12187,
+   "reviewViews": 0
+  },
+  {
+   "tour": "10 тур",
+   "tourId": 10,
+   "matches": 6,
+   "broadcasts": 6,
+   "reviews": 0,
+   "broadcastViews": 9239,
+   "reviewViews": 0
+  },
+  {
+   "tour": "11 тур",
+   "tourId": 11,
+   "matches": 9,
+   "broadcasts": 9,
+   "reviews": 0,
+   "broadcastViews": 14247,
+   "reviewViews": 0
+  },
+  {
+   "tour": "12 тур",
+   "tourId": 12,
+   "matches": 6,
+   "broadcasts": 6,
+   "reviews": 0,
+   "broadcastViews": 8103,
+   "reviewViews": 0
+  },
+  {
+   "tour": "13 тур",
+   "tourId": 13,
+   "matches": 3,
+   "broadcasts": 3,
+   "reviews": 0,
+   "broadcastViews": 4429,
+   "reviewViews": 0
+  },
+  {
+   "tour": "14 тур",
+   "tourId": 14,
+   "matches": 6,
+   "broadcasts": 6,
+   "reviews": 0,
+   "broadcastViews": 9606,
+   "reviewViews": 0
+  },
+  {
+   "tour": "15 тур",
+   "tourId": 15,
+   "matches": 6,
+   "broadcasts": 6,
+   "reviews": 1,
+   "broadcastViews": 9344,
+   "reviewViews": 769
+  }
+ ],
+ "months": [
+  {
+   "month": "2026-04",
+   "label": "Апрель 2026",
+   "matches": 24,
+   "broadcasts": 24,
+   "reviews": 6,
+   "broadcastViews": 40176,
+   "reviewViews": 2984
+  },
+  {
+   "month": "2026-05",
+   "label": "Май 2026",
+   "matches": 12,
+   "broadcasts": 12,
+   "reviews": 0,
+   "broadcastViews": 20135,
+   "reviewViews": 0
+  },
+  {
+   "month": "2026-06",
+   "label": "Июнь 2026",
+   "matches": 12,
+   "broadcasts": 12,
+   "reviews": 0,
+   "broadcastViews": 21079,
+   "reviewViews": 0
+  },
+  {
+   "month": "2026-09",
+   "label": "Сентябрь 2026",
+   "matches": 18,
+   "broadcasts": 18,
+   "reviews": 0,
+   "broadcastViews": 22588,
+   "reviewViews": 0
+  },
+  {
+   "month": "2026-10",
+   "label": "Октябрь 2026",
+   "matches": 16,
+   "broadcasts": 16,
+   "reviews": 0,
+   "broadcastViews": 23872,
+   "reviewViews": 0
+  },
+  {
+   "month": "2026-11",
+   "label": "Ноябрь 2026",
+   "matches": 14,
+   "broadcasts": 14,
+   "reviews": 0,
+   "broadcastViews": 20705,
+   "reviewViews": 0
+  },
+  {
+   "month": "2026-12",
+   "label": "Декабрь 2026",
+   "matches": 24,
+   "broadcasts": 21,
+   "reviews": 0,
+   "broadcastViews": 38602,
+   "reviewViews": 0
+  }
+ ],
+ "teams": [
+  {
+   "id": 585,
+   "shortName": "ЧГУ ",
+   "name": "Чеченский государственный университет им. А.А. Кадырова",
+   "matches": 15,
+   "broadcasts": 15,
+   "reviews": 3,
+   "broadcastViews": 31374,
+   "reviewViews": 1677
+  },
+  {
+   "id": 584,
+   "shortName": "КубГУ",
+   "name": "Кубанский государственный университет",
+   "matches": 15,
+   "broadcasts": 15,
+   "reviews": 3,
+   "broadcastViews": 28719,
+   "reviewViews": 1526
+  },
+  {
+   "id": 575,
+   "shortName": "ТГУ",
+   "name": "Тамбовский государственный университет им. Г.Р. Державина",
+   "matches": 15,
+   "broadcasts": 15,
+   "reviews": 0,
+   "broadcastViews": 26922,
+   "reviewViews": 0
+  },
+  {
+   "id": 579,
+   "shortName": "КубГАУ ",
+   "name": "Кубанский государственный аграрный университет им. И.Т. Трубилина",
+   "matches": 15,
+   "broadcasts": 15,
+   "reviews": 0,
+   "broadcastViews": 25488,
+   "reviewViews": 0
+  },
+  {
+   "id": 580,
+   "shortName": "СГУС",
+   "name": "Смоленский государственный университет спорта",
+   "matches": 15,
+   "broadcasts": 15,
+   "reviews": 0,
+   "broadcastViews": 25448,
+   "reviewViews": 0
+  },
+  {
+   "id": 571,
+   "shortName": "ДГТУ",
+   "name": "Дагестанский государственный технический университет",
+   "matches": 15,
+   "broadcasts": 15,
+   "reviews": 0,
+   "broadcastViews": 24703,
+   "reviewViews": 0
+  },
+  {
+   "id": 574,
+   "shortName": "МГУ",
+   "name": "Мордовский государственный университет им. Н.П. Огарёва",
+   "matches": 15,
+   "broadcasts": 14,
+   "reviews": 0,
+   "broadcastViews": 24276,
+   "reviewViews": 0
+  },
+  {
+   "id": 570,
+   "shortName": "СПбПУ",
+   "name": "Санкт-Петербургский политехнический университет Петра Великого",
+   "matches": 15,
+   "broadcasts": 15,
+   "reviews": 3,
+   "broadcastViews": 22042,
+   "reviewViews": 1637
+  },
+  {
+   "id": 578,
+   "shortName": "СГУ",
+   "name": "Саратовский государственный университет им. Н.Г. Чернышевского",
+   "matches": 15,
+   "broadcasts": 15,
+   "reviews": 0,
+   "broadcastViews": 23171,
+   "reviewViews": 0
+  },
+  {
+   "id": 577,
+   "shortName": "ЮФУ",
+   "name": "Южный федеральный университет",
+   "matches": 15,
+   "broadcasts": 15,
+   "reviews": 0,
+   "broadcastViews": 23088,
+   "reviewViews": 0
+  },
+  {
+   "id": 573,
+   "shortName": "ОГУ",
+   "name": "Орловский государственный университет им. И.С. Тургенева",
+   "matches": 15,
+   "broadcasts": 15,
+   "reviews": 0,
+   "broadcastViews": 22693,
+   "reviewViews": 0
+  },
+  {
+   "id": 583,
+   "shortName": "РУС «ГЦОЛИФК»",
+   "name": "Российский университет спорта «ГЦОЛИФК»",
+   "matches": 15,
+   "broadcasts": 14,
+   "reviews": 3,
+   "broadcastViews": 21165,
+   "reviewViews": 1128
+  },
+  {
+   "id": 582,
+   "shortName": "СПбГУПТД",
+   "name": "Санкт-Петербургский государственный университет промышленных технологий и дизайна",
+   "matches": 15,
+   "broadcasts": 14,
+   "reviews": 0,
+   "broadcastViews": 21120,
+   "reviewViews": 0
+  },
+  {
+   "id": 581,
+   "shortName": "ПГУФКСиТ",
+   "name": "Поволжский государственный университет физической культуры, спорта и туризма",
+   "matches": 15,
+   "broadcasts": 15,
+   "reviews": 0,
+   "broadcastViews": 20918,
+   "reviewViews": 0
+  },
+  {
+   "id": 572,
+   "shortName": "МГПУ",
+   "name": "Московский городской педагогический университет ",
+   "matches": 15,
+   "broadcasts": 15,
+   "reviews": 0,
+   "broadcastViews": 19818,
+   "reviewViews": 0
+  },
+  {
+   "id": 576,
+   "shortName": "КФУ ",
+   "name": "Крымский федеральный университет им. В.И. Вернадского",
+   "matches": 15,
+   "broadcasts": 12,
+   "reviews": 0,
+   "broadcastViews": 13369,
+   "reviewViews": 0
+  }
+ ],
+ "topBroadcasts": [
+  {
+   "match": {
+    "id": 8465,
+    "tour": "1 тур",
+    "dateShort": "11.12.2026",
+    "home": "ОГУ",
+    "away": "ЧГУ ",
+    "homeFull": "Орловский государственный университет им. И.С. Тургенева",
+    "awayFull": "Чеченский государственный университет им. А.А. Кадырова",
+    "score": {
+     "home": "1",
+     "away": "2"
+    },
+    "views": 3013,
+    "broadcastViews": 3013,
+    "reviewViews": null,
+    "nsfl_url": "https://nsfl.ru/tournament87/match/8465",
+    "broadcast_url": "https://vkvideo.ru/video-112498336_456247212",
+    "review_url": null
+   },
+   "url": "https://vkvideo.ru/video-112498336_456247212",
+   "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456247212&hash=25f34cf9188fba83&hd=3",
+   "vk_title": "НСФЛ | ОрёлГУ (Орёл) -  ЧГУ (Грозный) | Суперлига имени Игоря Гамулы | 2026",
+   "views": 3013,
+   "duration": 7801,
+   "duration_str": "2:10:01",
+   "likes": null,
+   "comments": 41
+  },
+  {
+   "match": {
+    "id": 8378,
+    "tour": "2 тур",
+    "dateShort": "04.04.2026",
+    "home": "КубГУ",
+    "away": "ЧГУ ",
+    "homeFull": "Кубанский государственный университет",
+    "awayFull": "Чеченский государственный университет им. А.А. Кадырова",
+    "score": {
+     "home": "1",
+     "away": "4"
+    },
+    "views": 3604,
+    "broadcastViews": 2962,
+    "reviewViews": 642,
+    "nsfl_url": "https://nsfl.ru/tournament87/match/8378",
+    "broadcast_url": "https://vkvideo.ru/video-112498336_456246134",
+    "review_url": "https://vkvideo.ru/video-112498336_456246150"
+   },
+   "url": "https://vkvideo.ru/video-112498336_456246134",
+   "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246134&hash=b73b2de9a62bc945&hd=1",
+   "vk_title": "НСФЛ | КубГУ (Краснодар) - ЧГУ (Грозный) | Высший дивизион, Суперлига имени Игоря Гамулы | 2026",
+   "views": 2962,
+   "duration": 8289,
+   "duration_str": "2:18:09",
+   "likes": null,
+   "comments": 212
+  },
+  {
+   "match": {
+    "id": 8448,
+    "tour": "1 тур",
+    "dateShort": "12.12.2026",
+    "home": "ЧГУ ",
+    "away": "ТГУ",
+    "homeFull": "Чеченский государственный университет им. А.А. Кадырова",
+    "awayFull": "Тамбовский государственный университет им. Г.Р. Державина",
+    "score": {
+     "home": "1",
+     "away": "0"
+    },
+    "views": 2763,
+    "broadcastViews": 2763,
+    "reviewViews": null,
+    "nsfl_url": "https://nsfl.ru/tournament87/match/8448",
+    "broadcast_url": "https://vkvideo.ru/video-112498336_456247218",
+    "review_url": null
+   },
+   "url": "https://vkvideo.ru/video-112498336_456247218",
+   "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456247218&hash=234685d725df576f&hd=3",
+   "vk_title": "НСФЛ | ЧГУ (Грозный) - ТГУ (Тамбов) | Суперлига имени Игоря Гамулы | 2026",
+   "views": 2763,
+   "duration": 7566,
+   "duration_str": "2:06:06",
+   "likes": null,
+   "comments": 34
+  },
+  {
+   "match": {
+    "id": 8464,
+    "tour": "3 тур",
+    "dateShort": "20.05.2026",
+    "home": "МГУ",
+    "away": "КубГУ",
+    "homeFull": "Мордовский государственный университет им. Н.П. Огарёва",
+    "awayFull": "Кубанский государственный университет",
+    "score": {
+     "home": "0",
+     "away": "1"
+    },
+    "views": 2567,
+    "broadcastViews": 2567,
+    "reviewViews": null,
+    "nsfl_url": "https://nsfl.ru/tournament87/match/8464",
+    "broadcast_url": "https://vkvideo.ru/video-112498336_456246348",
+    "review_url": null
+   },
+   "url": "https://vkvideo.ru/video-112498336_456246348",
+   "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246348&hash=68f2d05b51c8e304&hd=3",
+   "vk_title": "НСФЛ | МГУ (Саранск) - КубГУ (Краснодар) | Высший дивизион, Суперлига имени Игоря Гамулы | 2026",
+   "views": 2567,
+   "duration": 8244,
+   "duration_str": "2:17:24",
+   "likes": null,
+   "comments": 7
+  },
+  {
+   "match": {
+    "id": 8443,
+    "tour": "11 тур",
+    "dateShort": "20.05.2026",
+    "home": "СГУС",
+    "away": "ДГТУ",
+    "homeFull": "Смоленский государственный университет спорта",
+    "awayFull": "Дагестанский государственный технический университет",
+    "score": {
+     "home": "2",
+     "away": "0"
+    },
+    "views": 2567,
+    "broadcastViews": 2567,
+    "reviewViews": null,
+    "nsfl_url": "https://nsfl.ru/tournament87/match/8443",
+    "broadcast_url": "https://vkvideo.ru/video-112498336_456246348",
+    "review_url": null
+   },
+   "url": "https://vkvideo.ru/video-112498336_456246348",
+   "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246348&hash=68f2d05b51c8e304&hd=3",
+   "vk_title": "НСФЛ | МГУ (Саранск) - КубГУ (Краснодар) | Высший дивизион, Суперлига имени Игоря Гамулы | 2026",
+   "views": 2567,
+   "duration": 8244,
+   "duration_str": "2:17:24",
+   "likes": null,
+   "comments": 7
+  },
+  {
+   "match": {
+    "id": 8363,
+    "tour": "1 тур",
+    "dateShort": "10.12.2026",
+    "home": "ЧГУ ",
+    "away": "ДГТУ",
+    "homeFull": "Чеченский государственный университет им. А.А. Кадырова",
+    "awayFull": "Дагестанский государственный технический университет",
+    "score": {
+     "home": "1",
+     "away": "0"
+    },
+    "views": 2446,
+    "broadcastViews": 2446,
+    "reviewViews": null,
+    "nsfl_url": "https://nsfl.ru/tournament87/match/8363",
+    "broadcast_url": "https://vkvideo.ru/video-112498336_456247209",
+    "review_url": null
+   },
+   "url": "https://vkvideo.ru/video-112498336_456247209",
+   "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456247209&hash=6faff86f716c99ec&hd=3",
+   "vk_title": "НСФЛ | ЧГУ (Грозный) - ДГТУ (Махачкала) | Суперлига имени Игоря Гамулы | 2026",
+   "views": 2446,
+   "duration": 7540,
+   "duration_str": "2:05:40",
+   "likes": null,
+   "comments": 21
+  },
+  {
+   "match": {
+    "id": 8419,
+    "tour": "8 тур",
+    "dateShort": "19.05.2026",
+    "home": "МГУ",
+    "away": "ДГТУ",
+    "homeFull": "Мордовский государственный университет им. Н.П. Огарёва",
+    "awayFull": "Дагестанский государственный технический университет",
+    "score": {
+     "home": "3",
+     "away": "1"
+    },
+    "views": 2399,
+    "broadcastViews": 2399,
+    "reviewViews": null,
+    "nsfl_url": "https://nsfl.ru/tournament87/match/8419",
+    "broadcast_url": "https://vkvideo.ru/video-112498336_456246346",
+    "review_url": null
+   },
+   "url": "https://vkvideo.ru/video-112498336_456246346",
+   "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246346&hash=89d2a9c8352a0a69&hd=3",
+   "vk_title": "НСФЛ | МГУ (Саранск) - ДГТУ (Махачкала) | Высший дивизион, Суперлига имени Игоря Гамулы | 2026",
+   "views": 2399,
+   "duration": 8109,
+   "duration_str": "2:15:09",
+   "likes": null,
+   "comments": 15
+  },
+  {
+   "match": {
+    "id": 8408,
+    "tour": "6 тур",
+    "dateShort": "03.11.2026",
+    "home": "ЧГУ ",
+    "away": "СГУС",
+    "homeFull": "Чеченский государственный университет им. А.А. Кадырова",
+    "awayFull": "Смоленский государственный университет спорта",
+    "score": {
+     "home": "1",
+     "away": "0"
+    },
+    "views": 2363,
+    "broadcastViews": 2363,
+    "reviewViews": null,
+    "nsfl_url": "https://nsfl.ru/tournament87/match/8408",
+    "broadcast_url": "https://vkvideo.ru/video-112498336_456246907",
+    "review_url": null
+   },
+   "url": "https://vkvideo.ru/video-112498336_456246907",
+   "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246907&hash=fad670a3db8577ae&hd=3",
+   "vk_title": "НСФЛ | ЧГУ (Грозный) - СГУС (Смоленск) | Суперлига имени Игоря Гамулы | 2026",
+   "views": 2363,
+   "duration": 7761,
+   "duration_str": "2:09:21",
+   "likes": null,
+   "comments": 32
+  },
+  {
+   "match": {
+    "id": 8439,
+    "tour": "1 тур",
+    "dateShort": "12.12.2026",
+    "home": "ЮФУ",
+    "away": "КубГУ",
+    "homeFull": "Южный федеральный университет",
+    "awayFull": "Кубанский государственный университет",
+    "score": {
+     "home": "2",
+     "away": "1"
+    },
+    "views": 2349,
+    "broadcastViews": 2349,
+    "reviewViews": null,
+    "nsfl_url": "https://nsfl.ru/tournament87/match/8439",
+    "broadcast_url": "https://vkvideo.ru/video-112498336_456247217",
+    "review_url": null
+   },
+   "url": "https://vkvideo.ru/video-112498336_456247217",
+   "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456247217&hash=1b0b8eecbac1cd7d&hd=3",
+   "vk_title": "НСФЛ | ЮФУ (Ростов-на-Дону) - КубГУ (Краснодар) | Суперлига имени Игоря Гамулы | 2026",
+   "views": 2349,
+   "duration": 7716,
+   "duration_str": "2:08:36",
+   "likes": null,
+   "comments": 15
+  },
+  {
+   "match": {
+    "id": 8471,
+    "tour": "14 тур",
+    "dateShort": "28.04.2026",
+    "home": "ТГУ",
+    "away": "СПбГУПТД",
+    "homeFull": "Тамбовский государственный университет им. Г.Р. Державина",
+    "awayFull": "Санкт-Петербургский государственный университет промышленных технологий и дизайна",
+    "score": {
+     "home": "3",
+     "away": "0"
+    },
+    "views": 2277,
+    "broadcastViews": 2277,
+    "reviewViews": null,
+    "nsfl_url": "https://nsfl.ru/tournament87/match/8471",
+    "broadcast_url": "https://vkvideo.ru/video-112498336_456246258",
+    "review_url": null
+   },
+   "url": "https://vkvideo.ru/video-112498336_456246258",
+   "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246258&hash=ac07d269f63786ea&hd=3",
+   "vk_title": "НСФЛ | ТГУ (Тамбов) - СПбГУПТД (Санкт-Петербург) | Высший дивизион, Суперлига имени Игоря Гамулы | 2026",
+   "views": 2277,
+   "duration": 7601,
+   "duration_str": "2:06:41",
+   "likes": 13,
+   "comments": 1
+  }
+ ],
+ "topReviews": [
+  {
+   "match": {
+    "id": 8482,
+    "tour": "15 тур",
+    "dateShort": "06.04.2026",
+    "home": "СПбПУ",
+    "away": "ЧГУ ",
+    "homeFull": "Санкт-Петербургский политехнический университет Петра Великого",
+    "awayFull": "Чеченский государственный университет им. А.А. Кадырова",
+    "score": {
+     "home": "1",
+     "away": "0"
+    },
+    "views": 2896,
+    "broadcastViews": 2127,
+    "reviewViews": 769,
+    "nsfl_url": "https://nsfl.ru/tournament87/match/8482",
+    "broadcast_url": "https://vkvideo.ru/video-112498336_456246137",
+    "review_url": "https://vkvideo.ru/video-112498336_456246165"
+   },
+   "url": "https://vkvideo.ru/video-112498336_456246165",
+   "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246165&hash=43a953b104f78e7e&hd=3",
+   "vk_title": "НСФЛ | СПбПУ (Санкт-Петербург) - ЧГУ (Грозный) | Обзор матча | 06.04.2026",
+   "views": 769,
+   "duration": 210,
+   "duration_str": "3:30",
+   "likes": 10,
+   "comments": 0
+  },
+  {
+   "match": {
+    "id": 8378,
+    "tour": "2 тур",
+    "dateShort": "04.04.2026",
+    "home": "КубГУ",
+    "away": "ЧГУ ",
+    "homeFull": "Кубанский государственный университет",
+    "awayFull": "Чеченский государственный университет им. А.А. Кадырова",
+    "score": {
+     "home": "1",
+     "away": "4"
+    },
+    "views": 3604,
+    "broadcastViews": 2962,
+    "reviewViews": 642,
+    "nsfl_url": "https://nsfl.ru/tournament87/match/8378",
+    "broadcast_url": "https://vkvideo.ru/video-112498336_456246134",
+    "review_url": "https://vkvideo.ru/video-112498336_456246150"
+   },
+   "url": "https://vkvideo.ru/video-112498336_456246150",
+   "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246150&hash=5b5386edcbb3db2b&hd=3",
+   "vk_title": "НСФЛ | КубГУ (Краснодар) - ЧГУ (Грозный) | Обзор матча | 04.04.2026",
+   "views": 642,
+   "duration": 187,
+   "duration_str": "3:07",
+   "likes": null,
+   "comments": 0
+  },
+  {
+   "match": {
+    "id": 8364,
+    "tour": "1 тур",
+    "dateShort": "05.04.2026",
+    "home": "КубГУ",
+    "away": "СПбПУ",
+    "homeFull": "Кубанский государственный университет",
+    "awayFull": "Санкт-Петербургский политехнический университет Петра Великого",
+    "score": {
+     "home": "1",
+     "away": "1"
+    },
+    "views": 2209,
+    "broadcastViews": 1764,
+    "reviewViews": 445,
+    "nsfl_url": "https://nsfl.ru/tournament87/match/8364",
+    "broadcast_url": "https://vkvideo.ru/video-112498336_456246136",
+    "review_url": "https://vkvideo.ru/video-112498336_456246160"
+   },
+   "url": "https://vkvideo.ru/video-112498336_456246160",
+   "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246160&hash=ed2c0921a2776e9c&hd=3",
+   "vk_title": "НСФЛ | КубГУ (Краснодар) - СПбПУ (Санкт-Петербург) | Обзор матча | 05.04.2026",
+   "views": 445,
+   "duration": 229,
+   "duration_str": "3:49",
+   "likes": null,
+   "comments": 0
+  },
+  {
+   "match": {
+    "id": 8394,
+    "tour": "4 тур",
+    "dateShort": "06.04.2026",
+    "home": "КубГУ",
+    "away": "РУС «ГЦОЛИФК»",
+    "homeFull": "Кубанский государственный университет",
+    "awayFull": "Российский университет спорта «ГЦОЛИФК»",
+    "score": {
+     "home": "2",
+     "away": "1"
+    },
+    "views": 2343,
+    "broadcastViews": 1904,
+    "reviewViews": 439,
+    "nsfl_url": "https://nsfl.ru/tournament87/match/8394",
+    "broadcast_url": "https://vkvideo.ru/video-112498336_456246138",
+    "review_url": "https://vkvideo.ru/video-112498336_456246166"
+   },
+   "url": "https://vkvideo.ru/video-112498336_456246166",
+   "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246166&hash=e5083519fb22f770&hd=3",
+   "vk_title": "НСФЛ | КубГУ (Краснодар) - РУС ГЦОЛИФК (Москва) | Обзор матча | 06.04.2026",
+   "views": 439,
+   "duration": 203,
+   "duration_str": "3:23",
+   "likes": null,
+   "comments": 0
+  },
+  {
+   "match": {
+    "id": 8377,
+    "tour": "2 тур",
+    "dateShort": "04.04.2026",
+    "home": "РУС «ГЦОЛИФК»",
+    "away": "СПбПУ",
+    "homeFull": "Российский университет спорта «ГЦОЛИФК»",
+    "awayFull": "Санкт-Петербургский политехнический университет Петра Великого",
+    "score": {
+     "home": "2",
+     "away": "2"
+    },
+    "views": 2317,
+    "broadcastViews": 1894,
+    "reviewViews": 423,
+    "nsfl_url": "https://nsfl.ru/tournament87/match/8377",
+    "broadcast_url": "https://vkvideo.ru/video-112498336_456246133",
+    "review_url": "https://vkvideo.ru/video-112498336_456246151"
+   },
+   "url": "https://vkvideo.ru/video-112498336_456246151",
+   "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246151&hash=d351fb285d7720f0&hd=3",
+   "vk_title": "НСФЛ | РУС «ГЦОЛИФК» (Москва) - СПбПУ (Санкт-Петербург) | Обзор матча | 04.04.2026",
+   "views": 423,
+   "duration": 224,
+   "duration_str": "3:44",
+   "likes": null,
+   "comments": 0
+  },
+  {
+   "match": {
+    "id": 8380,
+    "tour": "2 тур",
+    "dateShort": "05.04.2026",
+    "home": "ЧГУ ",
+    "away": "РУС «ГЦОЛИФК»",
+    "homeFull": "Чеченский государственный университет им. А.А. Кадырова",
+    "awayFull": "Российский университет спорта «ГЦОЛИФК»",
+    "score": {
+     "home": "2",
+     "away": "0"
+    },
+    "views": 1822,
+    "broadcastViews": 1556,
+    "reviewViews": 266,
+    "nsfl_url": "https://nsfl.ru/tournament87/match/8380",
+    "broadcast_url": "https://vkvideo.ru/video-112498336_456246135",
+    "review_url": "https://vkvideo.ru/video-112498336_456246159"
+   },
+   "url": "https://vkvideo.ru/video-112498336_456246159",
+   "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246159&hash=75429fec19d6a3cc&hd=3",
+   "vk_title": "НСФЛ | ЧГУ (Грозный) - РУС «ГЦОЛИФК» (Москва) | Обзор матча| 05.04.2026",
+   "views": 266,
+   "duration": 169,
+   "duration_str": "2:49",
+   "likes": null,
+   "comments": 0
+  }
+ ],
+ "topMatches": [
+  {
+   "id": 8378,
+   "tour": "2 тур",
+   "dateShort": "04.04.2026",
+   "home": "КубГУ",
+   "away": "ЧГУ ",
+   "homeFull": "Кубанский государственный университет",
+   "awayFull": "Чеченский государственный университет им. А.А. Кадырова",
+   "score": {
+    "home": "1",
+    "away": "4"
+   },
+   "views": 3604,
+   "broadcastViews": 2962,
+   "reviewViews": 642,
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8378",
+   "broadcast_url": "https://vkvideo.ru/video-112498336_456246134",
+   "review_url": "https://vkvideo.ru/video-112498336_456246150"
+  },
+  {
+   "id": 8465,
+   "tour": "1 тур",
+   "dateShort": "11.12.2026",
+   "home": "ОГУ",
+   "away": "ЧГУ ",
+   "homeFull": "Орловский государственный университет им. И.С. Тургенева",
+   "awayFull": "Чеченский государственный университет им. А.А. Кадырова",
+   "score": {
+    "home": "1",
+    "away": "2"
+   },
+   "views": 3013,
+   "broadcastViews": 3013,
+   "reviewViews": null,
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8465",
+   "broadcast_url": "https://vkvideo.ru/video-112498336_456247212",
+   "review_url": null
+  },
+  {
+   "id": 8482,
+   "tour": "15 тур",
+   "dateShort": "06.04.2026",
+   "home": "СПбПУ",
+   "away": "ЧГУ ",
+   "homeFull": "Санкт-Петербургский политехнический университет Петра Великого",
+   "awayFull": "Чеченский государственный университет им. А.А. Кадырова",
+   "score": {
+    "home": "1",
+    "away": "0"
+   },
+   "views": 2896,
+   "broadcastViews": 2127,
+   "reviewViews": 769,
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8482",
+   "broadcast_url": "https://vkvideo.ru/video-112498336_456246137",
+   "review_url": "https://vkvideo.ru/video-112498336_456246165"
+  },
+  {
+   "id": 8448,
+   "tour": "1 тур",
+   "dateShort": "12.12.2026",
+   "home": "ЧГУ ",
+   "away": "ТГУ",
+   "homeFull": "Чеченский государственный университет им. А.А. Кадырова",
+   "awayFull": "Тамбовский государственный университет им. Г.Р. Державина",
+   "score": {
+    "home": "1",
+    "away": "0"
+   },
+   "views": 2763,
+   "broadcastViews": 2763,
+   "reviewViews": null,
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8448",
+   "broadcast_url": "https://vkvideo.ru/video-112498336_456247218",
+   "review_url": null
+  },
+  {
+   "id": 8464,
+   "tour": "3 тур",
+   "dateShort": "20.05.2026",
+   "home": "МГУ",
+   "away": "КубГУ",
+   "homeFull": "Мордовский государственный университет им. Н.П. Огарёва",
+   "awayFull": "Кубанский государственный университет",
+   "score": {
+    "home": "0",
+    "away": "1"
+   },
+   "views": 2567,
+   "broadcastViews": 2567,
+   "reviewViews": null,
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8464",
+   "broadcast_url": "https://vkvideo.ru/video-112498336_456246348",
+   "review_url": null
+  },
+  {
+   "id": 8443,
+   "tour": "11 тур",
+   "dateShort": "20.05.2026",
+   "home": "СГУС",
+   "away": "ДГТУ",
+   "homeFull": "Смоленский государственный университет спорта",
+   "awayFull": "Дагестанский государственный технический университет",
+   "score": {
+    "home": "2",
+    "away": "0"
+   },
+   "views": 2567,
+   "broadcastViews": 2567,
+   "reviewViews": null,
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8443",
+   "broadcast_url": "https://vkvideo.ru/video-112498336_456246348",
+   "review_url": null
+  },
+  {
+   "id": 8363,
+   "tour": "1 тур",
+   "dateShort": "10.12.2026",
+   "home": "ЧГУ ",
+   "away": "ДГТУ",
+   "homeFull": "Чеченский государственный университет им. А.А. Кадырова",
+   "awayFull": "Дагестанский государственный технический университет",
+   "score": {
+    "home": "1",
+    "away": "0"
+   },
+   "views": 2446,
+   "broadcastViews": 2446,
+   "reviewViews": null,
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8363",
+   "broadcast_url": "https://vkvideo.ru/video-112498336_456247209",
+   "review_url": null
+  },
+  {
+   "id": 8419,
+   "tour": "8 тур",
+   "dateShort": "19.05.2026",
+   "home": "МГУ",
+   "away": "ДГТУ",
+   "homeFull": "Мордовский государственный университет им. Н.П. Огарёва",
+   "awayFull": "Дагестанский государственный технический университет",
+   "score": {
+    "home": "3",
+    "away": "1"
+   },
+   "views": 2399,
+   "broadcastViews": 2399,
+   "reviewViews": null,
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8419",
+   "broadcast_url": "https://vkvideo.ru/video-112498336_456246346",
+   "review_url": null
+  },
+  {
+   "id": 8408,
+   "tour": "6 тур",
+   "dateShort": "03.11.2026",
+   "home": "ЧГУ ",
+   "away": "СГУС",
+   "homeFull": "Чеченский государственный университет им. А.А. Кадырова",
+   "awayFull": "Смоленский государственный университет спорта",
+   "score": {
+    "home": "1",
+    "away": "0"
+   },
+   "views": 2363,
+   "broadcastViews": 2363,
+   "reviewViews": null,
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8408",
+   "broadcast_url": "https://vkvideo.ru/video-112498336_456246907",
+   "review_url": null
+  },
+  {
+   "id": 8439,
+   "tour": "1 тур",
+   "dateShort": "12.12.2026",
+   "home": "ЮФУ",
+   "away": "КубГУ",
+   "homeFull": "Южный федеральный университет",
+   "awayFull": "Кубанский государственный университет",
+   "score": {
+    "home": "2",
+    "away": "1"
+   },
+   "views": 2349,
+   "broadcastViews": 2349,
+   "reviewViews": null,
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8439",
+   "broadcast_url": "https://vkvideo.ru/video-112498336_456247217",
+   "review_url": null
+  }
+ ],
+ "matches": [
+  {
+   "id": 8364,
+   "tour": "1 тур",
+   "tourId": 1,
+   "date": "2026-04-05T12:30:00",
+   "dateShort": "05.04.2026",
+   "time": "12:30",
+   "stadium": "КубГУ",
+   "city": "Краснодар",
+   "home": {
+    "id": 584,
+    "shortName": "КубГУ",
+    "name": "Кубанский государственный университет",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/DRAM2dR5.png"
+   },
+   "away": {
+    "id": 570,
+    "shortName": "СПбПУ",
+    "name": "Санкт-Петербургский политехнический университет Петра Великого",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/XdQnVSYW.png"
+   },
+   "score": {
+    "home": "1",
+    "away": "1"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8364",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246136",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246136&hash=d9227c175f4411b6&hd=3",
+    "vk_title": "НСФЛ | КубГУ (Краснодар) - СПбПУ | Высший дивизион, Суперлига имени Игоря Гамулы | 2026",
+    "views": 1764,
+    "duration": 7732,
+    "duration_str": "2:08:52",
+    "likes": null,
+    "comments": 18
+   },
+   "review": {
+    "url": "https://vkvideo.ru/video-112498336_456246160",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246160&hash=ed2c0921a2776e9c&hd=3",
+    "vk_title": "НСФЛ | КубГУ (Краснодар) - СПбПУ (Санкт-Петербург) | Обзор матча | 05.04.2026",
+    "views": 445,
+    "duration": 229,
+    "duration_str": "3:49",
+    "likes": null,
+    "comments": 0
+   },
+   "totalViews": 2209,
+   "month": "2026-04",
+   "monthLabel": "Апрель 2026"
+  },
+  {
+   "id": 8368,
+   "tour": "1 тур",
+   "tourId": 1,
+   "date": "2026-04-30T12:30:00",
+   "dateShort": "30.04.2026",
+   "time": "12:30",
+   "stadium": "СТЦ \"Тамбов\"",
+   "city": "Тамбов",
+   "home": {
+    "id": 575,
+    "shortName": "ТГУ",
+    "name": "Тамбовский государственный университет им. Г.Р. Державина",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/8LPI058w.png"
+   },
+   "away": {
+    "id": 580,
+    "shortName": "СГУС",
+    "name": "Смоленский государственный университет спорта",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/LXSZ65px.png"
+   },
+   "score": {
+    "home": "1",
+    "away": "1"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8368",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246262",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246262&hash=654f1c1d9c10b2f0&hd=3",
+    "vk_title": "НСФЛ | ТГУ (Тамбов) – СГУС (Смоленск) | Высший дивизион, Суперлига имени Игоря Гамулы | 2026",
+    "views": 2073,
+    "duration": 7871,
+    "duration_str": "2:11:11",
+    "likes": null,
+    "comments": 1
+   },
+   "review": null,
+   "totalViews": 2073,
+   "month": "2026-04",
+   "monthLabel": "Апрель 2026"
+  },
+  {
+   "id": 8365,
+   "tour": "1 тур",
+   "tourId": 1,
+   "date": "2026-06-04T14:30:00",
+   "dateShort": "04.06.2026",
+   "time": "14:30",
+   "stadium": "ФОП Измайлово",
+   "city": "Москва",
+   "home": {
+    "id": 583,
+    "shortName": "РУС «ГЦОЛИФК»",
+    "name": "Российский университет спорта «ГЦОЛИФК»",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/aiX17eeJ.png"
+   },
+   "away": {
+    "id": 572,
+    "shortName": "МГПУ",
+    "name": "Московский городской педагогический университет ",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/4b3Idrwz.png"
+   },
+   "score": {
+    "home": "0",
+    "away": "1"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8365",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246411",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246411&hash=7fe032a932c05801&hd=3",
+    "vk_title": "НСФЛ | РУС «ГЦОЛИФК» (Москва) — МГПУ (Москва) | Высший дивизион, Суперлига имени Игоря Гамулы | 2026",
+    "views": 1036,
+    "duration": 7905,
+    "duration_str": "2:11:45",
+    "likes": null,
+    "comments": 1
+   },
+   "review": null,
+   "totalViews": 1036,
+   "month": "2026-06",
+   "monthLabel": "Июнь 2026"
+  },
+  {
+   "id": 8369,
+   "tour": "1 тур",
+   "tourId": 1,
+   "date": "2026-09-11T09:00:00",
+   "dateShort": "11.09.2026",
+   "time": "09:00",
+   "stadium": "КубГАУ",
+   "city": "Краснодар",
+   "home": {
+    "id": 579,
+    "shortName": "КубГАУ ",
+    "name": "Кубанский государственный аграрный университет им. И.Т. Трубилина",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/8XcyjLax.png"
+   },
+   "away": {
+    "id": 576,
+    "shortName": "КФУ ",
+    "name": "Крымский федеральный университет им. В.И. Вернадского",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/mg3tPqvE.png"
+   },
+   "score": {
+    "home": "5",
+    "away": "0"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8369",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246551",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246551&hash=2c4bee552d635b2f&hd=3",
+    "vk_title": "НСФЛ | КубГАУ (Краснодар) - КФУ (Симферополь) | Премьер-группа, Суперлига имени Игоря Гамулы | 2026",
+    "views": 1277,
+    "duration": 7645,
+    "duration_str": "2:07:25",
+    "likes": null,
+    "comments": 8
+   },
+   "review": null,
+   "totalViews": 1277,
+   "month": "2026-09",
+   "monthLabel": "Сентябрь 2026"
+  },
+  {
+   "id": 8370,
+   "tour": "1 тур",
+   "tourId": 1,
+   "date": "2026-10-08T10:00:00",
+   "dateShort": "08.10.2026",
+   "time": "10:00",
+   "stadium": "Boot Camp Pro",
+   "city": "Новороссийск",
+   "home": {
+    "id": 577,
+    "shortName": "ЮФУ",
+    "name": "Южный федеральный университет",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/S9lGv4cv.png"
+   },
+   "away": {
+    "id": 578,
+    "shortName": "СГУ",
+    "name": "Саратовский государственный университет им. Н.Г. Чернышевского",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/M7JcB1Kq.png"
+   },
+   "score": {
+    "home": "3",
+    "away": "1"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8370",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246747",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246747&hash=b833ef80dd76ffed&hd=3",
+    "vk_title": "НСФЛ |  ЮФУ (Ростов-на-Дону) - СГУ (Саратов)  | Суперлига имени Игоря Гамулы | 2026",
+    "views": 1463,
+    "duration": 10107,
+    "duration_str": "2:48:27",
+    "likes": null,
+    "comments": 20
+   },
+   "review": null,
+   "totalViews": 1463,
+   "month": "2026-10",
+   "monthLabel": "Октябрь 2026"
+  },
+  {
+   "id": 8367,
+   "tour": "1 тур",
+   "tourId": 1,
+   "date": "2026-10-26T12:30:00",
+   "dateShort": "26.10.2026",
+   "time": "12:30",
+   "stadium": "Буревестник",
+   "city": "Казань",
+   "home": {
+    "id": 581,
+    "shortName": "ПГУФКСиТ",
+    "name": "Поволжский государственный университет физической культуры, спорта и туризма",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/Tt74Itzl.png"
+   },
+   "away": {
+    "id": 574,
+    "shortName": "МГУ",
+    "name": "Мордовский государственный университет им. Н.П. Огарёва",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/fZMX39Qx.png"
+   },
+   "score": {
+    "home": "2",
+    "away": "2"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8367",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246865",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246865&hash=8d3d136fe67d8539&hd=3",
+    "vk_title": "НСФЛ | ПГУФКСиТ (Казань) - МГУ (Саранск) | Суперлига имени Игоря Гамулы | 2026",
+    "views": 1346,
+    "duration": 9284,
+    "duration_str": "2:34:44",
+    "likes": null,
+    "comments": 10
+   },
+   "review": null,
+   "totalViews": 1346,
+   "month": "2026-10",
+   "monthLabel": "Октябрь 2026"
+  },
+  {
+   "id": 8366,
+   "tour": "1 тур",
+   "tourId": 1,
+   "date": "2026-11-01T12:30:00",
+   "dateShort": "01.11.2026",
+   "time": "12:30",
+   "stadium": "\"Центральный\" им. В.И. Ленина",
+   "city": "Орел",
+   "home": {
+    "id": 573,
+    "shortName": "ОГУ",
+    "name": "Орловский государственный университет им. И.С. Тургенева",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/bCz7RPW1.png"
+   },
+   "away": {
+    "id": 582,
+    "shortName": "СПбГУПТД",
+    "name": "Санкт-Петербургский государственный университет промышленных технологий и дизайна",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/Ivwj8j8n.png"
+   },
+   "score": {
+    "home": "0",
+    "away": "1"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8366",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246896",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246896&hash=9d59cb053d5de4f1&hd=3",
+    "vk_title": "НСФЛ | ОрёлГУ (Орёл) - СПбГУПТД (Санкт-Петербург) | Суперлига имени Игоря Гамулы | 2026",
+    "views": 1597,
+    "duration": 7899,
+    "duration_str": "2:11:39",
+    "likes": null,
+    "comments": 2
+   },
+   "review": null,
+   "totalViews": 1597,
+   "month": "2026-11",
+   "monthLabel": "Ноябрь 2026"
+  },
+  {
+   "id": 8363,
+   "tour": "1 тур",
+   "tourId": 1,
+   "date": "2026-12-10T17:30:00",
+   "dateShort": "10.12.2026",
+   "time": "17:30",
+   "stadium": "Ессентуки Арена",
+   "city": "Ессентуки",
+   "home": {
+    "id": 585,
+    "shortName": "ЧГУ ",
+    "name": "Чеченский государственный университет им. А.А. Кадырова",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/p4oiRYiB.png"
+   },
+   "away": {
+    "id": 571,
+    "shortName": "ДГТУ",
+    "name": "Дагестанский государственный технический университет",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/RW3pkljm.png"
+   },
+   "score": {
+    "home": "1",
+    "away": "0"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8363",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456247209",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456247209&hash=6faff86f716c99ec&hd=3",
+    "vk_title": "НСФЛ | ЧГУ (Грозный) - ДГТУ (Махачкала) | Суперлига имени Игоря Гамулы | 2026",
+    "views": 2446,
+    "duration": 7540,
+    "duration_str": "2:05:40",
+    "likes": null,
+    "comments": 21
+   },
+   "review": null,
+   "totalViews": 2446,
+   "month": "2026-12",
+   "monthLabel": "Декабрь 2026"
+  },
+  {
+   "id": 8382,
+   "tour": "1 тур",
+   "tourId": 1,
+   "date": "2026-12-12T10:00:00",
+   "dateShort": "12.12.2026",
+   "time": "10:00",
+   "stadium": "Ессентуки Арена",
+   "city": "Ессентуки",
+   "home": {
+    "id": 572,
+    "shortName": "МГПУ",
+    "name": "Московский городской педагогический университет ",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/4b3Idrwz.png"
+   },
+   "away": {
+    "id": 581,
+    "shortName": "ПГУФКСиТ",
+    "name": "Поволжский государственный университет физической культуры, спорта и туризма",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/Tt74Itzl.png"
+   },
+   "score": {
+    "home": "0",
+    "away": "0"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8382",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456247215",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456247215&hash=7f620981ff3f5164&hd=3",
+    "vk_title": "НСФЛ | МГПУ (Москва) - ПГУФКСиТ (Казань) | Суперлига имени Игоря Гамулы | 2026",
+    "views": 1129,
+    "duration": 7912,
+    "duration_str": "2:11:52",
+    "likes": null,
+    "comments": 0
+   },
+   "review": null,
+   "totalViews": 1129,
+   "month": "2026-12",
+   "monthLabel": "Декабрь 2026"
+  },
+  {
+   "id": 8398,
+   "tour": "1 тур",
+   "tourId": 1,
+   "date": "2026-12-09T09:00:00",
+   "dateShort": "09.12.2026",
+   "time": "09:00",
+   "stadium": "Ессентуки Арена",
+   "city": "Ессентуки",
+   "home": {
+    "id": 570,
+    "shortName": "СПбПУ",
+    "name": "Санкт-Петербургский политехнический университет Петра Великого",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/XdQnVSYW.png"
+   },
+   "away": {
+    "id": 580,
+    "shortName": "СГУС",
+    "name": "Смоленский государственный университет спорта",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/LXSZ65px.png"
+   },
+   "score": {
+    "home": "2",
+    "away": "1"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8398",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456247203",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456247203&hash=5c97b2bfc7810d4a&hd=3",
+    "vk_title": "НСФЛ | СПбПУ (Санкт-Петербург) - СГУС (Смоленск) | Суперлига имени Игоря Гамулы | 2026",
+    "views": 1644,
+    "duration": 7800,
+    "duration_str": "2:10:00",
+    "likes": null,
+    "comments": 23
+   },
+   "review": null,
+   "totalViews": 1644,
+   "month": "2026-12",
+   "monthLabel": "Декабрь 2026"
+  },
+  {
+   "id": 8403,
+   "tour": "1 тур",
+   "tourId": 1,
+   "date": "2026-12-11T17:30:00",
+   "dateShort": "11.12.2026",
+   "time": "17:30",
+   "stadium": "Ессентуки Арена",
+   "city": "Ессентуки",
+   "home": {
+    "id": 575,
+    "shortName": "ТГУ",
+    "name": "Тамбовский государственный университет им. Г.Р. Державина",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/8LPI058w.png"
+   },
+   "away": {
+    "id": 571,
+    "shortName": "ДГТУ",
+    "name": "Дагестанский государственный технический университет",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/RW3pkljm.png"
+   },
+   "score": {
+    "home": "1",
+    "away": "1"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8403",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456247213",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456247213&hash=0067208775faefc0&hd=3",
+    "vk_title": "НСФЛ | ТГУ (Тамбов) - ДГТУ (Махачкала) | Суперлига имени Игоря Гамулы | 2026",
+    "views": 2028,
+    "duration": 7330,
+    "duration_str": "2:02:10",
+    "likes": null,
+    "comments": 12
+   },
+   "review": null,
+   "totalViews": 2028,
+   "month": "2026-12",
+   "monthLabel": "Декабрь 2026"
+  },
+  {
+   "id": 8404,
+   "tour": "1 тур",
+   "tourId": 1,
+   "date": "2026-12-07T17:30:00",
+   "dateShort": "07.12.2026",
+   "time": "17:30",
+   "stadium": "Ессентуки Арена",
+   "city": "Ессентуки",
+   "home": {
+    "id": 574,
+    "shortName": "МГУ",
+    "name": "Мордовский государственный университет им. Н.П. Огарёва",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/fZMX39Qx.png"
+   },
+   "away": {
+    "id": 576,
+    "shortName": "КФУ ",
+    "name": "Крымский федеральный университет им. В.И. Вернадского",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/mg3tPqvE.png"
+   },
+   "score": {
+    "home": "3",
+    "away": "0"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8404",
+   "broadcast": null,
+   "review": null,
+   "totalViews": 0,
+   "month": "2026-12",
+   "monthLabel": "Декабрь 2026"
+  },
+  {
+   "id": 8409,
+   "tour": "1 тур",
+   "tourId": 1,
+   "date": "2026-12-11T12:30:00",
+   "dateShort": "11.12.2026",
+   "time": "12:30",
+   "stadium": "Ессентуки Арена",
+   "city": "Ессентуки",
+   "home": {
+    "id": 584,
+    "shortName": "КубГУ",
+    "name": "Кубанский государственный университет",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/DRAM2dR5.png"
+   },
+   "away": {
+    "id": 581,
+    "shortName": "ПГУФКСиТ",
+    "name": "Поволжский государственный университет физической культуры, спорта и туризма",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/Tt74Itzl.png"
+   },
+   "score": {
+    "home": "2",
+    "away": "2"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8409",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456247211",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456247211&hash=a5ebbc693a3581fd&hd=3",
+    "vk_title": "НСФЛ | КубГУ (Краснодар) - ПГУФКСиТ (Казань) | Суперлига имени Игоря Гамулы | 2026",
+    "views": 2059,
+    "duration": 7739,
+    "duration_str": "2:08:59",
+    "likes": null,
+    "comments": 8
+   },
+   "review": null,
+   "totalViews": 2059,
+   "month": "2026-12",
+   "monthLabel": "Декабрь 2026"
+  },
+  {
+   "id": 8410,
+   "tour": "1 тур",
+   "tourId": 1,
+   "date": "2026-12-07T10:00:00",
+   "dateShort": "07.12.2026",
+   "time": "10:00",
+   "stadium": "Ессентуки Арена",
+   "city": "Ессентуки",
+   "home": {
+    "id": 582,
+    "shortName": "СПбГУПТД",
+    "name": "Санкт-Петербургский государственный университет промышленных технологий и дизайна",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/Ivwj8j8n.png"
+   },
+   "away": {
+    "id": 583,
+    "shortName": "РУС «ГЦОЛИФК»",
+    "name": "Российский университет спорта «ГЦОЛИФК»",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/aiX17eeJ.png"
+   },
+   "score": {
+    "home": "3",
+    "away": "1"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8410",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456247197",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456247197&hash=cffe8f7ed87cdb63&hd=3",
+    "vk_title": "НСФЛ | СПбГУПТД (Санкт-Петербург) - РУС «ГЦОЛИФК» (Москва) | Суперлига имени Игоря Гамулы | 2026",
+    "views": 1335,
+    "duration": 7606,
+    "duration_str": "2:06:46",
+    "likes": null,
+    "comments": 5
+   },
+   "review": null,
+   "totalViews": 1335,
+   "month": "2026-12",
+   "monthLabel": "Декабрь 2026"
+  },
+  {
+   "id": 8415,
+   "tour": "1 тур",
+   "tourId": 1,
+   "date": "2026-12-07T12:30:00",
+   "dateShort": "07.12.2026",
+   "time": "12:30",
+   "stadium": "Ессентуки Арена",
+   "city": "Ессентуки",
+   "home": {
+    "id": 578,
+    "shortName": "СГУ",
+    "name": "Саратовский государственный университет им. Н.Г. Чернышевского",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/M7JcB1Kq.png"
+   },
+   "away": {
+    "id": 570,
+    "shortName": "СПбПУ",
+    "name": "Санкт-Петербургский политехнический университет Петра Великого",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/XdQnVSYW.png"
+   },
+   "score": {
+    "home": "1",
+    "away": "4"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8415",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456247198",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456247198&hash=7e253a5d5593513b&hd=3",
+    "vk_title": "НСФЛ | СГУ (Саратов) - СПбПУ (Санкт-Петербург) | Суперлига имени Игоря Гамулы | 2026",
+    "views": 1720,
+    "duration": 7365,
+    "duration_str": "2:02:45",
+    "likes": null,
+    "comments": 10
+   },
+   "review": null,
+   "totalViews": 1720,
+   "month": "2026-12",
+   "monthLabel": "Декабрь 2026"
+  },
+  {
+   "id": 8416,
+   "tour": "1 тур",
+   "tourId": 1,
+   "date": "2026-12-11T10:00:00",
+   "dateShort": "11.12.2026",
+   "time": "10:00",
+   "stadium": "Ессентуки Арена",
+   "city": "Ессентуки",
+   "home": {
+    "id": 572,
+    "shortName": "МГПУ",
+    "name": "Московский городской педагогический университет ",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/4b3Idrwz.png"
+   },
+   "away": {
+    "id": 577,
+    "shortName": "ЮФУ",
+    "name": "Южный федеральный университет",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/S9lGv4cv.png"
+   },
+   "score": {
+    "home": "0",
+    "away": "3"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8416",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456247210",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456247210&hash=f2534cd3b9d132ef&hd=3",
+    "vk_title": "НСФЛ | МГПУ (Москва) - ЮФУ (Ростов-на-Дону) | Суперлига имени Игоря Гамулы | 2026",
+    "views": 1378,
+    "duration": 7753,
+    "duration_str": "2:09:13",
+    "likes": null,
+    "comments": 1
+   },
+   "review": null,
+   "totalViews": 1378,
+   "month": "2026-12",
+   "monthLabel": "Декабрь 2026"
+  },
+  {
+   "id": 8420,
+   "tour": "1 тур",
+   "tourId": 1,
+   "date": "2026-12-10T15:00:00",
+   "dateShort": "10.12.2026",
+   "time": "15:00",
+   "stadium": "Ессентуки Арена",
+   "city": "Ессентуки",
+   "home": {
+    "id": 575,
+    "shortName": "ТГУ",
+    "name": "Тамбовский государственный университет им. Г.Р. Державина",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/8LPI058w.png"
+   },
+   "away": {
+    "id": 573,
+    "shortName": "ОГУ",
+    "name": "Орловский государственный университет им. И.С. Тургенева",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/bCz7RPW1.png"
+   },
+   "score": {
+    "home": "2",
+    "away": "1"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8420",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456247208",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456247208&hash=332426a87ebe7e1d&hd=3",
+    "vk_title": "НСФЛ | ТГУ (Тамбов) - ОрёлГУ (Орёл) | Суперлига имени Игоря Гамулы | 2026",
+    "views": 1769,
+    "duration": 7482,
+    "duration_str": "2:04:42",
+    "likes": null,
+    "comments": 9
+   },
+   "review": null,
+   "totalViews": 1769,
+   "month": "2026-12",
+   "monthLabel": "Декабрь 2026"
+  },
+  {
+   "id": 8435,
+   "tour": "1 тур",
+   "tourId": 1,
+   "date": "2026-12-12T12:30:00",
+   "dateShort": "12.12.2026",
+   "time": "12:30",
+   "stadium": "Ессентуки Арена",
+   "city": "Ессентуки",
+   "home": {
+    "id": 573,
+    "shortName": "ОГУ",
+    "name": "Орловский государственный университет им. И.С. Тургенева",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/bCz7RPW1.png"
+   },
+   "away": {
+    "id": 571,
+    "shortName": "ДГТУ",
+    "name": "Дагестанский государственный технический университет",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/RW3pkljm.png"
+   },
+   "score": {
+    "home": "2",
+    "away": "3"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8435",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456247216",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456247216&hash=a686a47b7871b544&hd=3",
+    "vk_title": "НСФЛ | ОрёлГУ (Орёл) - ДГТУ (Махачкала) | Суперлига имени Игоря Гамулы | 2026",
+    "views": 1354,
+    "duration": 7586,
+    "duration_str": "2:06:26",
+    "likes": null,
+    "comments": 27
+   },
+   "review": null,
+   "totalViews": 1354,
+   "month": "2026-12",
+   "monthLabel": "Декабрь 2026"
+  },
+  {
+   "id": 8407,
+   "tour": "1 тур",
+   "tourId": 1,
+   "date": "2026-12-08T15:00:00",
+   "dateShort": "08.12.2026",
+   "time": "15:00",
+   "stadium": "Ессентуки Арена",
+   "city": "Ессентуки",
+   "home": {
+    "id": 579,
+    "shortName": "КубГАУ ",
+    "name": "Кубанский государственный аграрный университет им. И.Т. Трубилина",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/8XcyjLax.png"
+   },
+   "away": {
+    "id": 570,
+    "shortName": "СПбПУ",
+    "name": "Санкт-Петербургский политехнический университет Петра Великого",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/XdQnVSYW.png"
+   },
+   "score": {
+    "home": "0",
+    "away": "5"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8407",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456247202",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456247202&hash=381dc71f9b51aceb&hd=3",
+    "vk_title": "НСФЛ | КубГАУ (Краснодар) - СПбПУ (Санкт-Петербург) | Суперлига имени Игоря Гамулы | 2026",
+    "views": 1496,
+    "duration": 7354,
+    "duration_str": "2:02:34",
+    "likes": null,
+    "comments": 18
+   },
+   "review": null,
+   "totalViews": 1496,
+   "month": "2026-12",
+   "monthLabel": "Декабрь 2026"
+  },
+  {
+   "id": 8439,
+   "tour": "1 тур",
+   "tourId": 1,
+   "date": "2026-12-12T15:00:00",
+   "dateShort": "12.12.2026",
+   "time": "15:00",
+   "stadium": "Ессентуки Арена",
+   "city": "Ессентуки",
+   "home": {
+    "id": 577,
+    "shortName": "ЮФУ",
+    "name": "Южный федеральный университет",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/S9lGv4cv.png"
+   },
+   "away": {
+    "id": 584,
+    "shortName": "КубГУ",
+    "name": "Кубанский государственный университет",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/DRAM2dR5.png"
+   },
+   "score": {
+    "home": "2",
+    "away": "1"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8439",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456247217",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456247217&hash=1b0b8eecbac1cd7d&hd=3",
+    "vk_title": "НСФЛ | ЮФУ (Ростов-на-Дону) - КубГУ (Краснодар) | Суперлига имени Игоря Гамулы | 2026",
+    "views": 2349,
+    "duration": 7716,
+    "duration_str": "2:08:36",
+    "likes": null,
+    "comments": 15
+   },
+   "review": null,
+   "totalViews": 2349,
+   "month": "2026-12",
+   "monthLabel": "Декабрь 2026"
+  },
+  {
+   "id": 8448,
+   "tour": "1 тур",
+   "tourId": 1,
+   "date": "2026-12-12T17:30:00",
+   "dateShort": "12.12.2026",
+   "time": "17:30",
+   "stadium": "Ессентуки Арена",
+   "city": "Ессентуки",
+   "home": {
+    "id": 585,
+    "shortName": "ЧГУ ",
+    "name": "Чеченский государственный университет им. А.А. Кадырова",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/p4oiRYiB.png"
+   },
+   "away": {
+    "id": 575,
+    "shortName": "ТГУ",
+    "name": "Тамбовский государственный университет им. Г.Р. Державина",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/8LPI058w.png"
+   },
+   "score": {
+    "home": "1",
+    "away": "0"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8448",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456247218",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456247218&hash=234685d725df576f&hd=3",
+    "vk_title": "НСФЛ | ЧГУ (Грозный) - ТГУ (Тамбов) | Суперлига имени Игоря Гамулы | 2026",
+    "views": 2763,
+    "duration": 7566,
+    "duration_str": "2:06:06",
+    "likes": null,
+    "comments": 34
+   },
+   "review": null,
+   "totalViews": 2763,
+   "month": "2026-12",
+   "monthLabel": "Декабрь 2026"
+  },
+  {
+   "id": 8455,
+   "tour": "1 тур",
+   "tourId": 1,
+   "date": "2026-12-08T17:30:00",
+   "dateShort": "08.12.2026",
+   "time": "17:30",
+   "stadium": "Ессентуки Арена",
+   "city": "Ессентуки",
+   "home": {
+    "id": 583,
+    "shortName": "РУС «ГЦОЛИФК»",
+    "name": "Российский университет спорта «ГЦОЛИФК»",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/aiX17eeJ.png"
+   },
+   "away": {
+    "id": 576,
+    "shortName": "КФУ ",
+    "name": "Крымский федеральный университет им. В.И. Вернадского",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/mg3tPqvE.png"
+   },
+   "score": {
+    "home": "3",
+    "away": "0"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8455",
+   "broadcast": null,
+   "review": null,
+   "totalViews": 0,
+   "month": "2026-12",
+   "monthLabel": "Декабрь 2026"
+  },
+  {
+   "id": 8458,
+   "tour": "1 тур",
+   "tourId": 1,
+   "date": "2026-12-07T15:00:00",
+   "dateShort": "07.12.2026",
+   "time": "15:00",
+   "stadium": "Ессентуки Арена",
+   "city": "Ессентуки",
+   "home": {
+    "id": 580,
+    "shortName": "СГУС",
+    "name": "Смоленский государственный университет спорта",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/LXSZ65px.png"
+   },
+   "away": {
+    "id": 579,
+    "shortName": "КубГАУ ",
+    "name": "Кубанский государственный аграрный университет им. И.Т. Трубилина",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/8XcyjLax.png"
+   },
+   "score": {
+    "home": "4",
+    "away": "2"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8458",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456247199",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456247199&hash=9e4bf1e2c162abbb&hd=3",
+    "vk_title": "НСФЛ | СГУС (Смоленск) - КубГАУ (Краснодар) | Суперлига имени Игоря Гамулы | 2026",
+    "views": 1736,
+    "duration": 7810,
+    "duration_str": "2:10:10",
+    "likes": null,
+    "comments": 18
+   },
+   "review": null,
+   "totalViews": 1736,
+   "month": "2026-12",
+   "monthLabel": "Декабрь 2026"
+  },
+  {
+   "id": 8460,
+   "tour": "1 тур",
+   "tourId": 1,
+   "date": "2026-12-08T12:30:00",
+   "dateShort": "08.12.2026",
+   "time": "12:30",
+   "stadium": "Ессентуки Арена",
+   "city": "Ессентуки",
+   "home": {
+    "id": 580,
+    "shortName": "СГУС",
+    "name": "Смоленский государственный университет спорта",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/LXSZ65px.png"
+   },
+   "away": {
+    "id": 578,
+    "shortName": "СГУ",
+    "name": "Саратовский государственный университет им. Н.Г. Чернышевского",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/M7JcB1Kq.png"
+   },
+   "score": {
+    "home": "0",
+    "away": "0"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8460",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456247201",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456247201&hash=d3640db7dd9fe70a&hd=3",
+    "vk_title": "НСФЛ | СГУС (Смоленск) - СГУ (Саратов) | Суперлига имени Игоря Гамулы | 2026",
+    "views": 1875,
+    "duration": 7491,
+    "duration_str": "2:04:51",
+    "likes": null,
+    "comments": 8
+   },
+   "review": null,
+   "totalViews": 1875,
+   "month": "2026-12",
+   "monthLabel": "Декабрь 2026"
+  },
+  {
+   "id": 8461,
+   "tour": "1 тур",
+   "tourId": 1,
+   "date": "2026-12-10T12:30:00",
+   "dateShort": "10.12.2026",
+   "time": "12:30",
+   "stadium": "Ессентуки Арена",
+   "city": "Ессентуки",
+   "home": {
+    "id": 581,
+    "shortName": "ПГУФКСиТ",
+    "name": "Поволжский государственный университет физической культуры, спорта и туризма",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/Tt74Itzl.png"
+   },
+   "away": {
+    "id": 577,
+    "shortName": "ЮФУ",
+    "name": "Южный федеральный университет",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/S9lGv4cv.png"
+   },
+   "score": {
+    "home": "1",
+    "away": "1"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8461",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456247207",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456247207&hash=a78ec9cadcca7f9b&hd=3",
+    "vk_title": "НСФЛ | ПГУФКСиТ (Казань) - ЮФУ (Ростов-на-Дону) | Суперлига имени Игоря Гамулы | 2026",
+    "views": 1443,
+    "duration": 7630,
+    "duration_str": "2:07:10",
+    "likes": null,
+    "comments": 4
+   },
+   "review": null,
+   "totalViews": 1443,
+   "month": "2026-12",
+   "monthLabel": "Декабрь 2026"
+  },
+  {
+   "id": 8465,
+   "tour": "1 тур",
+   "tourId": 1,
+   "date": "2026-12-11T15:00:00",
+   "dateShort": "11.12.2026",
+   "time": "15:00",
+   "stadium": "Ессентуки Арена",
+   "city": "Ессентуки",
+   "home": {
+    "id": 573,
+    "shortName": "ОГУ",
+    "name": "Орловский государственный университет им. И.С. Тургенева",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/bCz7RPW1.png"
+   },
+   "away": {
+    "id": 585,
+    "shortName": "ЧГУ ",
+    "name": "Чеченский государственный университет им. А.А. Кадырова",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/p4oiRYiB.png"
+   },
+   "score": {
+    "home": "1",
+    "away": "2"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8465",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456247212",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456247212&hash=25f34cf9188fba83&hd=3",
+    "vk_title": "НСФЛ | ОрёлГУ (Орёл) -  ЧГУ (Грозный) | Суперлига имени Игоря Гамулы | 2026",
+    "views": 3013,
+    "duration": 7801,
+    "duration_str": "2:10:01",
+    "likes": null,
+    "comments": 41
+   },
+   "review": null,
+   "totalViews": 3013,
+   "month": "2026-12",
+   "monthLabel": "Декабрь 2026"
+  },
+  {
+   "id": 8470,
+   "tour": "1 тур",
+   "tourId": 1,
+   "date": "2026-12-09T11:30:00",
+   "dateShort": "09.12.2026",
+   "time": "11:30",
+   "stadium": "Ессентуки Арена",
+   "city": "Ессентуки",
+   "home": {
+    "id": 583,
+    "shortName": "РУС «ГЦОЛИФК»",
+    "name": "Российский университет спорта «ГЦОЛИФК»",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/aiX17eeJ.png"
+   },
+   "away": {
+    "id": 574,
+    "shortName": "МГУ",
+    "name": "Мордовский государственный университет им. Н.П. Огарёва",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/fZMX39Qx.png"
+   },
+   "score": {
+    "home": "0",
+    "away": "1"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8470",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456247204",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456247204&hash=f8911ac38a96a025&hd=3",
+    "vk_title": "НСФЛ | РУС «ГЦОЛИФК» (Москва) - МГУ (Саранск) | Суперлига имени Игоря Гамулы | 2026",
+    "views": 1727,
+    "duration": 7176,
+    "duration_str": "1:59:36",
+    "likes": null,
+    "comments": 13
+   },
+   "review": null,
+   "totalViews": 1727,
+   "month": "2026-12",
+   "monthLabel": "Декабрь 2026"
+  },
+  {
+   "id": 8462,
+   "tour": "1 тур",
+   "tourId": 1,
+   "date": "2026-12-09T17:30:00",
+   "dateShort": "09.12.2026",
+   "time": "17:30",
+   "stadium": "Ессентуки Арена",
+   "city": "Ессентуки",
+   "home": {
+    "id": 576,
+    "shortName": "КФУ ",
+    "name": "Крымский федеральный университет им. В.И. Вернадского",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/mg3tPqvE.png"
+   },
+   "away": {
+    "id": 582,
+    "shortName": "СПбГУПТД",
+    "name": "Санкт-Петербургский государственный университет промышленных технологий и дизайна",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/Ivwj8j8n.png"
+   },
+   "score": {
+    "home": "0",
+    "away": "3"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8462",
+   "broadcast": null,
+   "review": null,
+   "totalViews": 0,
+   "month": "2026-12",
+   "monthLabel": "Декабрь 2026"
+  },
+  {
+   "id": 8474,
+   "tour": "1 тур",
+   "tourId": 1,
+   "date": "2026-12-09T14:00:00",
+   "dateShort": "09.12.2026",
+   "time": "14:00",
+   "stadium": "Ессентуки Арена",
+   "city": "Ессентуки",
+   "home": {
+    "id": 579,
+    "shortName": "КубГАУ ",
+    "name": "Кубанский государственный аграрный университет им. И.Т. Трубилина",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/8XcyjLax.png"
+   },
+   "away": {
+    "id": 578,
+    "shortName": "СГУ",
+    "name": "Саратовский государственный университет им. Н.Г. Чернышевского",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/M7JcB1Kq.png"
+   },
+   "score": {
+    "home": "3",
+    "away": "0"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8474",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456247205",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456247205&hash=73bf31750da94a36&hd=3",
+    "vk_title": "НСФЛ | КубГАУ (Краснодар) - СГУ (Саратов) | Суперлига имени Игоря Гамулы | 2026",
+    "views": 1491,
+    "duration": 7514,
+    "duration_str": "2:05:14",
+    "likes": null,
+    "comments": 3
+   },
+   "review": null,
+   "totalViews": 1491,
+   "month": "2026-12",
+   "monthLabel": "Декабрь 2026"
+  },
+  {
+   "id": 8479,
+   "tour": "1 тур",
+   "tourId": 1,
+   "date": "2026-12-08T10:00:00",
+   "dateShort": "08.12.2026",
+   "time": "10:00",
+   "stadium": "Ессентуки Арена",
+   "city": "Ессентуки",
+   "home": {
+    "id": 582,
+    "shortName": "СПбГУПТД",
+    "name": "Санкт-Петербургский государственный университет промышленных технологий и дизайна",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/Ivwj8j8n.png"
+   },
+   "away": {
+    "id": 574,
+    "shortName": "МГУ",
+    "name": "Мордовский государственный университет им. Н.П. Огарёва",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/fZMX39Qx.png"
+   },
+   "score": {
+    "home": "1",
+    "away": "1"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8479",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456247200",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456247200&hash=200c6ccece9566a1&hd=3",
+    "vk_title": "НСФЛ | СПбГУПТД (Санкт-Петербург) - МГУ (Саранск) | Суперлига имени Игоря Гамулы | 2026",
+    "views": 2043,
+    "duration": 8352,
+    "duration_str": "2:19:12",
+    "likes": null,
+    "comments": 12
+   },
+   "review": null,
+   "totalViews": 2043,
+   "month": "2026-12",
+   "monthLabel": "Декабрь 2026"
+  },
+  {
+   "id": 8481,
+   "tour": "1 тур",
+   "tourId": 1,
+   "date": "2026-12-10T10:00:00",
+   "dateShort": "10.12.2026",
+   "time": "10:00",
+   "stadium": "Ессентуки Арена",
+   "city": "Ессентуки",
+   "home": {
+    "id": 584,
+    "shortName": "КубГУ",
+    "name": "Кубанский государственный университет",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/DRAM2dR5.png"
+   },
+   "away": {
+    "id": 572,
+    "shortName": "МГПУ",
+    "name": "Московский городской педагогический университет ",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/4b3Idrwz.png"
+   },
+   "score": {
+    "home": "3",
+    "away": "1"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8481",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456247206",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456247206&hash=d4b635792da99a18&hd=3",
+    "vk_title": "НСФЛ | КубГУ (Краснодар) - МГПУ (Москва) | Суперлига имени Игоря Гамулы | 2026",
+    "views": 1804,
+    "duration": 7869,
+    "duration_str": "2:11:09",
+    "likes": null,
+    "comments": 5
+   },
+   "review": null,
+   "totalViews": 1804,
+   "month": "2026-12",
+   "monthLabel": "Декабрь 2026"
+  },
+  {
+   "id": 8372,
+   "tour": "2 тур",
+   "tourId": 2,
+   "date": "2026-04-24T09:00:00",
+   "dateShort": "24.04.2026",
+   "time": "09:00",
+   "stadium": "Локомотив",
+   "city": "Саратов",
+   "home": {
+    "id": 578,
+    "shortName": "СГУ",
+    "name": "Саратовский государственный университет им. Н.Г. Чернышевского",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/M7JcB1Kq.png"
+   },
+   "away": {
+    "id": 576,
+    "shortName": "КФУ ",
+    "name": "Крымский федеральный университет им. В.И. Вернадского",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/mg3tPqvE.png"
+   },
+   "score": {
+    "home": "3",
+    "away": "0"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8372",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246242",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246242&hash=f510130814f8470a&hd=3",
+    "vk_title": "НСФЛ | СГУ (Саратов) - КФУ (Симферополь) | Высший дивизион, Суперлига имени Игоря Гамулы | 2026",
+    "views": 1307,
+    "duration": 7599,
+    "duration_str": "2:06:39",
+    "likes": null,
+    "comments": 7
+   },
+   "review": null,
+   "totalViews": 1307,
+   "month": "2026-04",
+   "monthLabel": "Апрель 2026"
+  },
+  {
+   "id": 8373,
+   "tour": "2 тур",
+   "tourId": 2,
+   "date": "2026-09-12T09:00:00",
+   "dateShort": "12.09.2026",
+   "time": "09:00",
+   "stadium": "КубГАУ",
+   "city": "Краснодар",
+   "home": {
+    "id": 579,
+    "shortName": "КубГАУ ",
+    "name": "Кубанский государственный аграрный университет им. И.Т. Трубилина",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/8XcyjLax.png"
+   },
+   "away": {
+    "id": 575,
+    "shortName": "ТГУ",
+    "name": "Тамбовский государственный университет им. Г.Р. Державина",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/8LPI058w.png"
+   },
+   "score": {
+    "home": "3",
+    "away": "0"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8373",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246553",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246553&hash=89c306ca860c2769&hd=3",
+    "vk_title": "НСФЛ | КубГАУ (Краснодар) - ТГУ (Тамбов) | Премьер-группа, Суперлига имени Игоря Гамулы | 2026",
+    "views": 1456,
+    "duration": 7771,
+    "duration_str": "2:09:31",
+    "likes": null,
+    "comments": 11
+   },
+   "review": null,
+   "totalViews": 1456,
+   "month": "2026-09",
+   "monthLabel": "Сентябрь 2026"
+  },
+  {
+   "id": 8375,
+   "tour": "2 тур",
+   "tourId": 2,
+   "date": "2026-09-16T16:30:00",
+   "dateShort": "16.09.2026",
+   "time": "16:30",
+   "stadium": "СГУС",
+   "city": "Смоленск",
+   "home": {
+    "id": 573,
+    "shortName": "ОГУ",
+    "name": "Орловский государственный университет им. И.С. Тургенева",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/bCz7RPW1.png"
+   },
+   "away": {
+    "id": 581,
+    "shortName": "ПГУФКСиТ",
+    "name": "Поволжский государственный университет физической культуры, спорта и туризма",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/Tt74Itzl.png"
+   },
+   "score": {
+    "home": "0",
+    "away": "4"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8375",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246592",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246592&hash=46932d6d93478aaa&hd=3",
+    "vk_title": "НСФЛ | ОрёлГУ (Орёл) - ПГУФКСиТ (Казань) | Премьер-группа, Суперлига имени Игоря Гамулы | 2026",
+    "views": 910,
+    "duration": 7660,
+    "duration_str": "2:07:40",
+    "likes": null,
+    "comments": 0
+   },
+   "review": null,
+   "totalViews": 910,
+   "month": "2026-09",
+   "monthLabel": "Сентябрь 2026"
+  },
+  {
+   "id": 8376,
+   "tour": "2 тур",
+   "tourId": 2,
+   "date": "2026-09-24T12:30:00",
+   "dateShort": "24.09.2026",
+   "time": "12:30",
+   "stadium": "Политехник",
+   "city": "Санкт-Петербург",
+   "home": {
+    "id": 582,
+    "shortName": "СПбГУПТД",
+    "name": "Санкт-Петербургский государственный университет промышленных технологий и дизайна",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/Ivwj8j8n.png"
+   },
+   "away": {
+    "id": 572,
+    "shortName": "МГПУ",
+    "name": "Московский городской педагогический университет ",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/4b3Idrwz.png"
+   },
+   "score": {
+    "home": "3",
+    "away": "1"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8376",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246649",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246649&hash=3653c27903f6fe4c&hd=3",
+    "vk_title": "НСФЛ | СПбГУПТД (Санкт-Петербург) - МГПУ (Москва) | Суперлига имени Игоря Гамулы | 2026",
+    "views": 1164,
+    "duration": 7864,
+    "duration_str": "2:11:04",
+    "likes": null,
+    "comments": 1
+   },
+   "review": null,
+   "totalViews": 1164,
+   "month": "2026-09",
+   "monthLabel": "Сентябрь 2026"
+  },
+  {
+   "id": 8371,
+   "tour": "2 тур",
+   "tourId": 2,
+   "date": "2026-11-10T14:30:00",
+   "dateShort": "10.11.2026",
+   "time": "14:30",
+   "stadium": "РДЮСШ",
+   "city": "Махачкала",
+   "home": {
+    "id": 571,
+    "shortName": "ДГТУ",
+    "name": "Дагестанский государственный технический университет",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/RW3pkljm.png"
+   },
+   "away": {
+    "id": 577,
+    "shortName": "ЮФУ",
+    "name": "Южный федеральный университет",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/S9lGv4cv.png"
+   },
+   "score": {
+    "home": "0",
+    "away": "3"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8371",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246986",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246986&hash=fbd1037cd4b54f16&hd=3",
+    "vk_title": "НСФЛ | ДГТУ (Махачкала) -  ЮФУ (Ростов-на-Дону) | Суперлига имени Игоря Гамулы | 2026",
+    "views": 1836,
+    "duration": 8245,
+    "duration_str": "2:17:25",
+    "likes": null,
+    "comments": 1
+   },
+   "review": null,
+   "totalViews": 1836,
+   "month": "2026-11",
+   "monthLabel": "Ноябрь 2026"
+  },
+  {
+   "id": 8377,
+   "tour": "2 тур",
+   "tourId": 2,
+   "date": "2026-04-04T10:00:00",
+   "dateShort": "04.04.2026",
+   "time": "10:00",
+   "stadium": "КубГУ",
+   "city": "Краснодар",
+   "home": {
+    "id": 583,
+    "shortName": "РУС «ГЦОЛИФК»",
+    "name": "Российский университет спорта «ГЦОЛИФК»",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/aiX17eeJ.png"
+   },
+   "away": {
+    "id": 570,
+    "shortName": "СПбПУ",
+    "name": "Санкт-Петербургский политехнический университет Петра Великого",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/XdQnVSYW.png"
+   },
+   "score": {
+    "home": "2",
+    "away": "2"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8377",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246133",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246133&hash=a5a1942c3c8c81c7&hd=1",
+    "vk_title": "НСФЛ | РУС «ГЦОЛИФК» (Москва) - СПбПУ (Санкт-Петербург) | Высший дивизион, Суперлига имени Игоря Гамулы | 2026",
+    "views": 1894,
+    "duration": 7781,
+    "duration_str": "2:09:41",
+    "likes": null,
+    "comments": 55
+   },
+   "review": {
+    "url": "https://vkvideo.ru/video-112498336_456246151",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246151&hash=d351fb285d7720f0&hd=3",
+    "vk_title": "НСФЛ | РУС «ГЦОЛИФК» (Москва) - СПбПУ (Санкт-Петербург) | Обзор матча | 04.04.2026",
+    "views": 423,
+    "duration": 224,
+    "duration_str": "3:44",
+    "likes": null,
+    "comments": 0
+   },
+   "totalViews": 2317,
+   "month": "2026-04",
+   "monthLabel": "Апрель 2026"
+  },
+  {
+   "id": 8378,
+   "tour": "2 тур",
+   "tourId": 2,
+   "date": "2026-04-04T13:00:00",
+   "dateShort": "04.04.2026",
+   "time": "13:00",
+   "stadium": "КубГУ",
+   "city": "Краснодар",
+   "home": {
+    "id": 584,
+    "shortName": "КубГУ",
+    "name": "Кубанский государственный университет",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/DRAM2dR5.png"
+   },
+   "away": {
+    "id": 585,
+    "shortName": "ЧГУ ",
+    "name": "Чеченский государственный университет им. А.А. Кадырова",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/p4oiRYiB.png"
+   },
+   "score": {
+    "home": "1",
+    "away": "4"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8378",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246134",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246134&hash=b73b2de9a62bc945&hd=1",
+    "vk_title": "НСФЛ | КубГУ (Краснодар) - ЧГУ (Грозный) | Высший дивизион, Суперлига имени Игоря Гамулы | 2026",
+    "views": 2962,
+    "duration": 8289,
+    "duration_str": "2:18:09",
+    "likes": null,
+    "comments": 212
+   },
+   "review": {
+    "url": "https://vkvideo.ru/video-112498336_456246150",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246150&hash=5b5386edcbb3db2b&hd=3",
+    "vk_title": "НСФЛ | КубГУ (Краснодар) - ЧГУ (Грозный) | Обзор матча | 04.04.2026",
+    "views": 642,
+    "duration": 187,
+    "duration_str": "3:07",
+    "likes": null,
+    "comments": 0
+   },
+   "totalViews": 3604,
+   "month": "2026-04",
+   "monthLabel": "Апрель 2026"
+  },
+  {
+   "id": 8380,
+   "tour": "2 тур",
+   "tourId": 2,
+   "date": "2026-04-05T10:00:00",
+   "dateShort": "05.04.2026",
+   "time": "10:00",
+   "stadium": "КубГУ",
+   "city": "Краснодар",
+   "home": {
+    "id": 585,
+    "shortName": "ЧГУ ",
+    "name": "Чеченский государственный университет им. А.А. Кадырова",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/p4oiRYiB.png"
+   },
+   "away": {
+    "id": 583,
+    "shortName": "РУС «ГЦОЛИФК»",
+    "name": "Российский университет спорта «ГЦОЛИФК»",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/aiX17eeJ.png"
+   },
+   "score": {
+    "home": "2",
+    "away": "0"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8380",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246135",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246135&hash=f2ed8dfa26a836be&hd=3",
+    "vk_title": "НСФЛ | ЧГУ (Грозный) - РУС «ГЦОЛИФК» (Москва) | Высший дивизион, Суперлига имени Игоря Гамулы | 2026",
+    "views": 1556,
+    "duration": 7839,
+    "duration_str": "2:10:39",
+    "likes": null,
+    "comments": 88
+   },
+   "review": {
+    "url": "https://vkvideo.ru/video-112498336_456246159",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246159&hash=75429fec19d6a3cc&hd=3",
+    "vk_title": "НСФЛ | ЧГУ (Грозный) - РУС «ГЦОЛИФК» (Москва) | Обзор матча| 05.04.2026",
+    "views": 266,
+    "duration": 169,
+    "duration_str": "2:49",
+    "likes": null,
+    "comments": 0
+   },
+   "totalViews": 1822,
+   "month": "2026-04",
+   "monthLabel": "Апрель 2026"
+  },
+  {
+   "id": 8384,
+   "tour": "3 тур",
+   "tourId": 3,
+   "date": "2026-04-22T14:00:00",
+   "dateShort": "22.04.2026",
+   "time": "14:00",
+   "stadium": "Планета",
+   "city": "Подольск",
+   "home": {
+    "id": 579,
+    "shortName": "КубГАУ ",
+    "name": "Кубанский государственный аграрный университет им. И.Т. Трубилина",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/8XcyjLax.png"
+   },
+   "away": {
+    "id": 574,
+    "shortName": "МГУ",
+    "name": "Мордовский государственный университет им. Н.П. Огарёва",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/fZMX39Qx.png"
+   },
+   "score": {
+    "home": "0",
+    "away": "0"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8384",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246215",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246215&hash=d1aa20b629e183b5&hd=3",
+    "vk_title": "НСФЛ | КубГАУ (Краснодар) - МГУ (Саранск) | Высший дивизион, Суперлига имени Игоря Гамулы | 2026",
+    "views": 1552,
+    "duration": 7693,
+    "duration_str": "2:08:13",
+    "likes": null,
+    "comments": 18
+   },
+   "review": null,
+   "totalViews": 1552,
+   "month": "2026-04",
+   "monthLabel": "Апрель 2026"
+  },
+  {
+   "id": 8386,
+   "tour": "3 тур",
+   "tourId": 3,
+   "date": "2026-05-25T18:30:00",
+   "dateShort": "25.05.2026",
+   "time": "18:30",
+   "stadium": "Локомотив",
+   "city": "Ростов-на-Дону",
+   "home": {
+    "id": 577,
+    "shortName": "ЮФУ",
+    "name": "Южный федеральный университет",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/S9lGv4cv.png"
+   },
+   "away": {
+    "id": 576,
+    "shortName": "КФУ ",
+    "name": "Крымский федеральный университет им. В.И. Вернадского",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/mg3tPqvE.png"
+   },
+   "score": {
+    "home": "6",
+    "away": "1"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8386",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246361",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246361&hash=2cf7c8de28492e69&hd=3",
+    "vk_title": "НСФЛ | ЮФУ (Ростов-на-Дону) - КФУ (Симферополь)  | Высший дивизион, Суперлига имени Игоря Гамулы | 2026",
+    "views": 992,
+    "duration": 7658,
+    "duration_str": "2:07:38",
+    "likes": null,
+    "comments": 4
+   },
+   "review": null,
+   "totalViews": 992,
+   "month": "2026-05",
+   "monthLabel": "Май 2026"
+  },
+  {
+   "id": 8385,
+   "tour": "3 тур",
+   "tourId": 3,
+   "date": "2026-06-04T10:00:00",
+   "dateShort": "04.06.2026",
+   "time": "10:00",
+   "stadium": "ФОП Измайлово",
+   "city": "Москва",
+   "home": {
+    "id": 578,
+    "shortName": "СГУ",
+    "name": "Саратовский государственный университет им. Н.Г. Чернышевского",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/M7JcB1Kq.png"
+   },
+   "away": {
+    "id": 575,
+    "shortName": "ТГУ",
+    "name": "Тамбовский государственный университет им. Г.Р. Державина",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/8LPI058w.png"
+   },
+   "score": {
+    "home": "2",
+    "away": "4"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8385",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246410",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246410&hash=e6432c29cc4f0ad2&hd=3",
+    "vk_title": "НСФЛ | СГУ (Саратов) — ТГУ (Тамбов) | Высший дивизион, Суперлига имени Игоря Гамулы | 2026",
+    "views": 2034,
+    "duration": 8058,
+    "duration_str": "2:14:18",
+    "likes": null,
+    "comments": 28
+   },
+   "review": null,
+   "totalViews": 2034,
+   "month": "2026-06",
+   "monthLabel": "Июнь 2026"
+  },
+  {
+   "id": 8383,
+   "tour": "3 тур",
+   "tourId": 3,
+   "date": "2026-09-18T16:30:00",
+   "dateShort": "18.09.2026",
+   "time": "16:30",
+   "stadium": "СГУС",
+   "city": "Смоленск",
+   "home": {
+    "id": 580,
+    "shortName": "СГУС",
+    "name": "Смоленский государственный университет спорта",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/LXSZ65px.png"
+   },
+   "away": {
+    "id": 573,
+    "shortName": "ОГУ",
+    "name": "Орловский государственный университет им. И.С. Тургенева",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/bCz7RPW1.png"
+   },
+   "score": {
+    "home": "0",
+    "away": "3"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8383",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246596",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246596&hash=b7f2b100898376b1&hd=3",
+    "vk_title": "НСФЛ | СГУС (Смоленск) - ОрёлГУ (Орёл) | Премьер-группа, Суперлига имени Игоря Гамулы | 2026",
+    "views": 1163,
+    "duration": 7574,
+    "duration_str": "2:06:14",
+    "likes": null,
+    "comments": 4
+   },
+   "review": null,
+   "totalViews": 1163,
+   "month": "2026-09",
+   "monthLabel": "Сентябрь 2026"
+  },
+  {
+   "id": 8381,
+   "tour": "3 тур",
+   "tourId": 3,
+   "date": "2026-09-26T10:00:00",
+   "dateShort": "26.09.2026",
+   "time": "10:00",
+   "stadium": "Политехник",
+   "city": "Санкт-Петербург",
+   "home": {
+    "id": 570,
+    "shortName": "СПбПУ",
+    "name": "Санкт-Петербургский политехнический университет Петра Великого",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/XdQnVSYW.png"
+   },
+   "away": {
+    "id": 582,
+    "shortName": "СПбГУПТД",
+    "name": "Санкт-Петербургский государственный университет промышленных технологий и дизайна",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/Ivwj8j8n.png"
+   },
+   "score": {
+    "home": "0",
+    "away": "0"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8381",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246652",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246652&hash=a8a1e82b1bc0ea19&hd=3",
+    "vk_title": "НСФЛ | СПбПУ (Санкт-Петербург) - СПбГУПТД (Санкт-Петербург) | Суперлига имени Игоря Гамулы | 2026",
+    "views": 892,
+    "duration": 7975,
+    "duration_str": "2:12:55",
+    "likes": null,
+    "comments": 20
+   },
+   "review": null,
+   "totalViews": 892,
+   "month": "2026-09",
+   "monthLabel": "Сентябрь 2026"
+  },
+  {
+   "id": 8379,
+   "tour": "3 тур",
+   "tourId": 3,
+   "date": "2026-05-21T10:00:00",
+   "dateShort": "21.05.2026",
+   "time": "10:00",
+   "stadium": "Старт",
+   "city": "Саранск",
+   "home": {
+    "id": 571,
+    "shortName": "ДГТУ",
+    "name": "Дагестанский государственный технический университет",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/RW3pkljm.png"
+   },
+   "away": {
+    "id": 584,
+    "shortName": "КубГУ",
+    "name": "Кубанский государственный университет",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/DRAM2dR5.png"
+   },
+   "score": {
+    "home": "0",
+    "away": "3"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8379",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246349",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246349&hash=dd3aa26871a1a6e4&hd=3",
+    "vk_title": "НСФЛ | ДГТУ (Махачкала) - КубГУ (Краснодар) | Высший дивизион, Суперлига имени Игоря Гамулы | 2026",
+    "views": 1763,
+    "duration": 7814,
+    "duration_str": "2:10:14",
+    "likes": null,
+    "comments": 13
+   },
+   "review": null,
+   "totalViews": 1763,
+   "month": "2026-05",
+   "monthLabel": "Май 2026"
+  },
+  {
+   "id": 8374,
+   "tour": "3 тур",
+   "tourId": 3,
+   "date": "2026-05-21T13:00:00",
+   "dateShort": "21.05.2026",
+   "time": "13:00",
+   "stadium": "Старт",
+   "city": "Саранск",
+   "home": {
+    "id": 574,
+    "shortName": "МГУ",
+    "name": "Мордовский государственный университет им. Н.П. Огарёва",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/fZMX39Qx.png"
+   },
+   "away": {
+    "id": 580,
+    "shortName": "СГУС",
+    "name": "Смоленский государственный университет спорта",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/LXSZ65px.png"
+   },
+   "score": {
+    "home": "2",
+    "away": "3"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8374",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246350",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246350&hash=dc610a393be33205&hd=3",
+    "vk_title": "НСФЛ | МГУ (Саранск) - СГУС (Смоленск) | Высший дивизион, Суперлига имени Игоря Гамулы | 2026",
+    "views": 1806,
+    "duration": 7963,
+    "duration_str": "2:12:43",
+    "likes": null,
+    "comments": 7
+   },
+   "review": null,
+   "totalViews": 1806,
+   "month": "2026-05",
+   "monthLabel": "Май 2026"
+  },
+  {
+   "id": 8464,
+   "tour": "3 тур",
+   "tourId": 3,
+   "date": "2026-05-20T13:00:00",
+   "dateShort": "20.05.2026",
+   "time": "13:00",
+   "stadium": "Старт",
+   "city": "Саранск",
+   "home": {
+    "id": 574,
+    "shortName": "МГУ",
+    "name": "Мордовский государственный университет им. Н.П. Огарёва",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/fZMX39Qx.png"
+   },
+   "away": {
+    "id": 584,
+    "shortName": "КубГУ",
+    "name": "Кубанский государственный университет",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/DRAM2dR5.png"
+   },
+   "score": {
+    "home": "0",
+    "away": "1"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8464",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246348",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246348&hash=68f2d05b51c8e304&hd=3",
+    "vk_title": "НСФЛ | МГУ (Саранск) - КубГУ (Краснодар) | Высший дивизион, Суперлига имени Игоря Гамулы | 2026",
+    "views": 2567,
+    "duration": 8244,
+    "duration_str": "2:17:24",
+    "likes": null,
+    "comments": 7
+   },
+   "review": null,
+   "totalViews": 2567,
+   "month": "2026-05",
+   "monthLabel": "Май 2026"
+  },
+  {
+   "id": 8394,
+   "tour": "4 тур",
+   "tourId": 4,
+   "date": "2026-04-06T12:00:00",
+   "dateShort": "06.04.2026",
+   "time": "12:00",
+   "stadium": "КубГУ",
+   "city": "Краснодар",
+   "home": {
+    "id": 584,
+    "shortName": "КубГУ",
+    "name": "Кубанский государственный университет",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/DRAM2dR5.png"
+   },
+   "away": {
+    "id": 583,
+    "shortName": "РУС «ГЦОЛИФК»",
+    "name": "Российский университет спорта «ГЦОЛИФК»",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/aiX17eeJ.png"
+   },
+   "score": {
+    "home": "2",
+    "away": "1"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8394",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246138",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246138&hash=355880c5da4e12a0&hd=3",
+    "vk_title": "НСФЛ | КубГУ (Краснодар) - РУС «ГЦОЛИФК» (Москва) | Высший дивизион, Суперлига имени Игоря Гамулы | 2026",
+    "views": 1904,
+    "duration": 8046,
+    "duration_str": "2:14:06",
+    "likes": null,
+    "comments": 5
+   },
+   "review": {
+    "url": "https://vkvideo.ru/video-112498336_456246166",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246166&hash=e5083519fb22f770&hd=3",
+    "vk_title": "НСФЛ | КубГУ (Краснодар) - РУС ГЦОЛИФК (Москва) | Обзор матча | 06.04.2026",
+    "views": 439,
+    "duration": 203,
+    "duration_str": "3:23",
+    "likes": null,
+    "comments": 0
+   },
+   "totalViews": 2343,
+   "month": "2026-04",
+   "monthLabel": "Апрель 2026"
+  },
+  {
+   "id": 8387,
+   "tour": "4 тур",
+   "tourId": 4,
+   "date": "2026-04-26T14:00:00",
+   "dateShort": "26.04.2026",
+   "time": "14:00",
+   "stadium": "Локомотив",
+   "city": "Саратов",
+   "home": {
+    "id": 571,
+    "shortName": "ДГТУ",
+    "name": "Дагестанский государственный технический университет",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/RW3pkljm.png"
+   },
+   "away": {
+    "id": 576,
+    "shortName": "КФУ ",
+    "name": "Крымский федеральный университет им. В.И. Вернадского",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/mg3tPqvE.png"
+   },
+   "score": {
+    "home": "2",
+    "away": "1"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8387",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246247",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246247&hash=a92e62cf531b4181&hd=3",
+    "vk_title": "НСФЛ | ДГТУ (Махачкала) - КФУ (Симферополь) | Высший дивизион, Суперлига имени Игоря Гамулы | 2026",
+    "views": 1075,
+    "duration": 7623,
+    "duration_str": "2:07:03",
+    "likes": null,
+    "comments": 0
+   },
+   "review": null,
+   "totalViews": 1075,
+   "month": "2026-04",
+   "monthLabel": "Апрель 2026"
+  },
+  {
+   "id": 8388,
+   "tour": "4 тур",
+   "tourId": 4,
+   "date": "2026-04-29T12:30:00",
+   "dateShort": "29.04.2026",
+   "time": "12:30",
+   "stadium": "СТЦ \"Тамбов\"",
+   "city": "Тамбов",
+   "home": {
+    "id": 575,
+    "shortName": "ТГУ",
+    "name": "Тамбовский государственный университет им. Г.Р. Державина",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/8LPI058w.png"
+   },
+   "away": {
+    "id": 577,
+    "shortName": "ЮФУ",
+    "name": "Южный федеральный университет",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/S9lGv4cv.png"
+   },
+   "score": {
+    "home": "2",
+    "away": "1"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8388",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246260",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246260&hash=f8dd89e6c9c057fd&hd=3",
+    "vk_title": "НСФЛ | ТГУ (Тамбов) – ЮФУ  (Ростов-на-Дону) | Высший дивизион, Суперлига имени Игоря Гамулы | 2026",
+    "views": 1566,
+    "duration": 7619,
+    "duration_str": "2:06:59",
+    "likes": null,
+    "comments": 0
+   },
+   "review": null,
+   "totalViews": 1566,
+   "month": "2026-04",
+   "monthLabel": "Апрель 2026"
+  },
+  {
+   "id": 8390,
+   "tour": "4 тур",
+   "tourId": 4,
+   "date": "2026-04-21T14:00:00",
+   "dateShort": "21.04.2026",
+   "time": "14:00",
+   "stadium": "Планета",
+   "city": "Подольск",
+   "home": {
+    "id": 573,
+    "shortName": "ОГУ",
+    "name": "Орловский государственный университет им. И.С. Тургенева",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/bCz7RPW1.png"
+   },
+   "away": {
+    "id": 579,
+    "shortName": "КубГАУ ",
+    "name": "Кубанский государственный аграрный университет им. И.Т. Трубилина",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/8XcyjLax.png"
+   },
+   "score": {
+    "home": "0",
+    "away": "3"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8390",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246213",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246213&hash=c92b111215f288b7&hd=3",
+    "vk_title": "НСФЛ | ОрелГУ (Орел) - КубГАУ (Краснодар) | Высший дивизион, Суперлига имени Игоря Гамулы | 2026",
+    "views": 1723,
+    "duration": 7587,
+    "duration_str": "2:06:27",
+    "likes": null,
+    "comments": 16
+   },
+   "review": null,
+   "totalViews": 1723,
+   "month": "2026-04",
+   "monthLabel": "Апрель 2026"
+  },
+  {
+   "id": 8391,
+   "tour": "4 тур",
+   "tourId": 4,
+   "date": "2026-11-04T13:00:00",
+   "dateShort": "04.11.2026",
+   "time": "13:00",
+   "stadium": "Арена Крым",
+   "city": "Евпатория",
+   "home": {
+    "id": 580,
+    "shortName": "СГУС",
+    "name": "Смоленский государственный университет спорта",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/LXSZ65px.png"
+   },
+   "away": {
+    "id": 572,
+    "shortName": "МГПУ",
+    "name": "Московский городской педагогический университет ",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/4b3Idrwz.png"
+   },
+   "score": {
+    "home": "5",
+    "away": "1"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8391",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246910",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246910&hash=7ed4f1d160c74120&hd=3",
+    "vk_title": "НСФЛ | СГУС (Смоленск) - МГПУ (Москва) | Суперлига имени Игоря Гамулы | 2026",
+    "views": 1007,
+    "duration": 7277,
+    "duration_str": "2:01:17",
+    "likes": null,
+    "comments": 7
+   },
+   "review": null,
+   "totalViews": 1007,
+   "month": "2026-11",
+   "monthLabel": "Ноябрь 2026"
+  },
+  {
+   "id": 8389,
+   "tour": "4 тур",
+   "tourId": 4,
+   "date": "2026-10-09T10:00:00",
+   "dateShort": "09.10.2026",
+   "time": "10:00",
+   "stadium": "Boot Camp Pro",
+   "city": "Новороссийск",
+   "home": {
+    "id": 578,
+    "shortName": "СГУ",
+    "name": "Саратовский государственный университет им. Н.Г. Чернышевского",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/M7JcB1Kq.png"
+   },
+   "away": {
+    "id": 574,
+    "shortName": "МГУ",
+    "name": "Мордовский государственный университет им. Н.П. Огарёва",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/fZMX39Qx.png"
+   },
+   "score": {
+    "home": "1",
+    "away": "1"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8389",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246749",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246749&hash=1fce75a6f0143e5b&hd=3",
+    "vk_title": "НСФЛ | СГУ (Саратов) - МГУ (Саранск) | Суперлига имени Игоря Гамулы | 2026",
+    "views": 1323,
+    "duration": 7649,
+    "duration_str": "2:07:29",
+    "likes": null,
+    "comments": 27
+   },
+   "review": null,
+   "totalViews": 1323,
+   "month": "2026-10",
+   "monthLabel": "Октябрь 2026"
+  },
+  {
+   "id": 8392,
+   "tour": "4 тур",
+   "tourId": 4,
+   "date": "2026-10-25T12:30:00",
+   "dateShort": "25.10.2026",
+   "time": "12:30",
+   "stadium": "Буревестник",
+   "city": "Казань",
+   "home": {
+    "id": 581,
+    "shortName": "ПГУФКСиТ",
+    "name": "Поволжский государственный университет физической культуры, спорта и туризма",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/Tt74Itzl.png"
+   },
+   "away": {
+    "id": 570,
+    "shortName": "СПбПУ",
+    "name": "Санкт-Петербургский политехнический университет Петра Великого",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/XdQnVSYW.png"
+   },
+   "score": {
+    "home": "2",
+    "away": "3"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8392",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246863",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246863&hash=6f5a819e4c7d0b45&hd=3",
+    "vk_title": "НСФЛ | ПГУФКСиТ (Казань) - СПбПУ (Санкт-Петербург) | Суперлига имени Игоря Гамулы | 2026",
+    "views": 1253,
+    "duration": 7870,
+    "duration_str": "2:11:10",
+    "likes": null,
+    "comments": 13
+   },
+   "review": null,
+   "totalViews": 1253,
+   "month": "2026-10",
+   "monthLabel": "Октябрь 2026"
+  },
+  {
+   "id": 8399,
+   "tour": "5 тур",
+   "tourId": 5,
+   "date": "2026-04-20T16:30:00",
+   "dateShort": "20.04.2026",
+   "time": "16:30",
+   "stadium": "Планета",
+   "city": "Подольск",
+   "home": {
+    "id": 572,
+    "shortName": "МГПУ",
+    "name": "Московский городской педагогический университет ",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/4b3Idrwz.png"
+   },
+   "away": {
+    "id": 579,
+    "shortName": "КубГАУ ",
+    "name": "Кубанский государственный аграрный университет им. И.Т. Трубилина",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/8XcyjLax.png"
+   },
+   "score": {
+    "home": "1",
+    "away": "5"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8399",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246212",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246212&hash=579e991728893565&hd=3",
+    "vk_title": "НСФЛ | МГПУ (Москва) - КубГАУ (Краснодар) | Высший дивизион, Суперлига имени Игоря Гамулы | 2026",
+    "views": 1646,
+    "duration": 7815,
+    "duration_str": "2:10:15",
+    "likes": null,
+    "comments": 12
+   },
+   "review": null,
+   "totalViews": 1646,
+   "month": "2026-04",
+   "monthLabel": "Апрель 2026"
+  },
+  {
+   "id": 8397,
+   "tour": "5 тур",
+   "tourId": 5,
+   "date": "2026-06-11T10:00:00",
+   "dateShort": "11.06.2026",
+   "time": "10:00",
+   "stadium": "Политехник",
+   "city": "Санкт-Петербург",
+   "home": {
+    "id": 585,
+    "shortName": "ЧГУ ",
+    "name": "Чеченский государственный университет им. А.А. Кадырова",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/p4oiRYiB.png"
+   },
+   "away": {
+    "id": 581,
+    "shortName": "ПГУФКСиТ",
+    "name": "Поволжский государственный университет физической культуры, спорта и туризма",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/Tt74Itzl.png"
+   },
+   "score": {
+    "home": "3",
+    "away": "1"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8397",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246427",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246427&hash=c9eea33500c3dc70&hd=3",
+    "vk_title": "НСФЛ | ЧГУ (Грозный) - ПГУФКСиТ (Казань) | Высший дивизион, Суперлига имени Игоря Гамулы | 2026",
+    "views": 2158,
+    "duration": 8144,
+    "duration_str": "2:15:44",
+    "likes": null,
+    "comments": 23
+   },
+   "review": null,
+   "totalViews": 2158,
+   "month": "2026-06",
+   "monthLabel": "Июнь 2026"
+  },
+  {
+   "id": 8402,
+   "tour": "5 тур",
+   "tourId": 5,
+   "date": "2026-09-13T12:00:00",
+   "dateShort": "13.09.2026",
+   "time": "12:00",
+   "stadium": "КубГАУ",
+   "city": "Краснодар",
+   "home": {
+    "id": 576,
+    "shortName": "КФУ ",
+    "name": "Крымский федеральный университет им. В.И. Вернадского",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/mg3tPqvE.png"
+   },
+   "away": {
+    "id": 575,
+    "shortName": "ТГУ",
+    "name": "Тамбовский государственный университет им. Г.Р. Державина",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/8LPI058w.png"
+   },
+   "score": {
+    "home": "1",
+    "away": "4"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8402",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246556",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246556&hash=6b5303363cb1bf42&hd=3",
+    "vk_title": "НСФЛ | КФУ (Симферополь) - ТГУ (Тамбов) | Премьер-группа, Суперлига имени Игоря Гамулы | 2026",
+    "views": 1131,
+    "duration": 7518,
+    "duration_str": "2:05:18",
+    "likes": null,
+    "comments": 7
+   },
+   "review": null,
+   "totalViews": 1131,
+   "month": "2026-09",
+   "monthLabel": "Сентябрь 2026"
+  },
+  {
+   "id": 8401,
+   "tour": "5 тур",
+   "tourId": 5,
+   "date": "2026-10-07T10:00:00",
+   "dateShort": "07.10.2026",
+   "time": "10:00",
+   "stadium": "Boot Camp Pro",
+   "city": "Новороссийск",
+   "home": {
+    "id": 577,
+    "shortName": "ЮФУ",
+    "name": "Южный федеральный университет",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/S9lGv4cv.png"
+   },
+   "away": {
+    "id": 574,
+    "shortName": "МГУ",
+    "name": "Мордовский государственный университет им. Н.П. Огарёва",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/fZMX39Qx.png"
+   },
+   "score": {
+    "home": "6",
+    "away": "1"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8401",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246745",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246745&hash=e9657d83a1278e18&hd=3",
+    "vk_title": "НСФЛ | ЮФУ (Ростов-на-Дону) - МГУ (Саранск) | Суперлига имени Игоря Гамулы | 2026",
+    "views": 1888,
+    "duration": 9434,
+    "duration_str": "2:37:14",
+    "likes": null,
+    "comments": 20
+   },
+   "review": null,
+   "totalViews": 1888,
+   "month": "2026-10",
+   "monthLabel": "Октябрь 2026"
+  },
+  {
+   "id": 8396,
+   "tour": "5 тур",
+   "tourId": 5,
+   "date": "2026-10-30T10:00:00",
+   "dateShort": "30.10.2026",
+   "time": "10:00",
+   "stadium": "\"Центральный\" им. В.И. Ленина",
+   "city": "Орел",
+   "home": {
+    "id": 584,
+    "shortName": "КубГУ",
+    "name": "Кубанский государственный университет",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/DRAM2dR5.png"
+   },
+   "away": {
+    "id": 582,
+    "shortName": "СПбГУПТД",
+    "name": "Санкт-Петербургский государственный университет промышленных технологий и дизайна",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/Ivwj8j8n.png"
+   },
+   "score": {
+    "home": "1",
+    "away": "0"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8396",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246891",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246891&hash=47eba30e8abc4b0a&hd=3",
+    "vk_title": "НСФЛ | КубГУ (Краснодар) - СПбГУПТД (Санкт-Петербург) | Суперлига имени Игоря Гамулы | 2026",
+    "views": 1558,
+    "duration": 8010,
+    "duration_str": "2:13:30",
+    "likes": null,
+    "comments": 5
+   },
+   "review": null,
+   "totalViews": 1558,
+   "month": "2026-10",
+   "monthLabel": "Октябрь 2026"
+  },
+  {
+   "id": 8400,
+   "tour": "5 тур",
+   "tourId": 5,
+   "date": "2026-10-30T12:30:00",
+   "dateShort": "30.10.2026",
+   "time": "12:30",
+   "stadium": "\"Центральный\" им. В.И. Ленина",
+   "city": "Орел",
+   "home": {
+    "id": 573,
+    "shortName": "ОГУ",
+    "name": "Орловский государственный университет им. И.С. Тургенева",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/bCz7RPW1.png"
+   },
+   "away": {
+    "id": 578,
+    "shortName": "СГУ",
+    "name": "Саратовский государственный университет им. Н.Г. Чернышевского",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/M7JcB1Kq.png"
+   },
+   "score": {
+    "home": "1",
+    "away": "0"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8400",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246892",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246892&hash=7678d4bcf560b220&hd=3",
+    "vk_title": "НСФЛ | ОрёлГУ (Орёл) - СГУ (Саратов) | Суперлига имени Игоря Гамулы | 2026",
+    "views": 1587,
+    "duration": 7864,
+    "duration_str": "2:11:04",
+    "likes": null,
+    "comments": 6
+   },
+   "review": null,
+   "totalViews": 1587,
+   "month": "2026-10",
+   "monthLabel": "Октябрь 2026"
+  },
+  {
+   "id": 8395,
+   "tour": "5 тур",
+   "tourId": 5,
+   "date": "2026-11-11T14:30:00",
+   "dateShort": "11.11.2026",
+   "time": "14:30",
+   "stadium": "РДЮСШ",
+   "city": "Махачкала",
+   "home": {
+    "id": 571,
+    "shortName": "ДГТУ",
+    "name": "Дагестанский государственный технический университет",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/RW3pkljm.png"
+   },
+   "away": {
+    "id": 583,
+    "shortName": "РУС «ГЦОЛИФК»",
+    "name": "Российский университет спорта «ГЦОЛИФК»",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/aiX17eeJ.png"
+   },
+   "score": {
+    "home": "0",
+    "away": "2"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8395",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246988",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246988&hash=2e939f544dda39ad&hd=3",
+    "vk_title": "НСФЛ | ДГТУ (Махачкала) - РУС «ГЦОЛИФК» (Москва) | Суперлига имени Игоря Гамулы | 2026",
+    "views": 1290,
+    "duration": 7499,
+    "duration_str": "2:04:59",
+    "likes": null,
+    "comments": 2
+   },
+   "review": null,
+   "totalViews": 1290,
+   "month": "2026-11",
+   "monthLabel": "Ноябрь 2026"
+  },
+  {
+   "id": 8405,
+   "tour": "6 тур",
+   "tourId": 6,
+   "date": "2026-05-27T18:30:00",
+   "dateShort": "27.05.2026",
+   "time": "18:30",
+   "stadium": "Локомотив",
+   "city": "Ростов-на-Дону",
+   "home": {
+    "id": 577,
+    "shortName": "ЮФУ",
+    "name": "Южный федеральный университет",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/S9lGv4cv.png"
+   },
+   "away": {
+    "id": 573,
+    "shortName": "ОГУ",
+    "name": "Орловский государственный университет им. И.С. Тургенева",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/bCz7RPW1.png"
+   },
+   "score": {
+    "home": "1",
+    "away": "0"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8405",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246365",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246365&hash=f41e42cfe3e23a4b&hd=3",
+    "vk_title": "НСФЛ | ЮФУ (Ростов-на-Дону) - ОрёлГУ (Орёл) | Высший дивизион, Суперлига имени Игоря Гамулы | 2026",
+    "views": 1159,
+    "duration": 7726,
+    "duration_str": "2:08:46",
+    "likes": null,
+    "comments": 3
+   },
+   "review": null,
+   "totalViews": 1159,
+   "month": "2026-05",
+   "monthLabel": "Май 2026"
+  },
+  {
+   "id": 8406,
+   "tour": "6 тур",
+   "tourId": 6,
+   "date": "2026-06-02T10:00:00",
+   "dateShort": "02.06.2026",
+   "time": "10:00",
+   "stadium": "ФОП Измайлово",
+   "city": "Москва",
+   "home": {
+    "id": 572,
+    "shortName": "МГПУ",
+    "name": "Московский городской педагогический университет ",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/4b3Idrwz.png"
+   },
+   "away": {
+    "id": 578,
+    "shortName": "СГУ",
+    "name": "Саратовский государственный университет им. Н.Г. Чернышевского",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/M7JcB1Kq.png"
+   },
+   "score": {
+    "home": "3",
+    "away": "2"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8406",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246393",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246393&hash=c86ff2e8af242597&hd=3",
+    "vk_title": "НСФЛ | СКФУ (Ставрополь) - КБГУ (Нальчик) | Высший дивизион, группа «А» | 2026",
+    "views": 1285,
+    "duration": 6982,
+    "duration_str": "1:56:22",
+    "likes": null,
+    "comments": 62
+   },
+   "review": null,
+   "totalViews": 1285,
+   "month": "2026-06",
+   "monthLabel": "Июнь 2026"
+  },
+  {
+   "id": 8408,
+   "tour": "6 тур",
+   "tourId": 6,
+   "date": "2026-11-03T10:30:00",
+   "dateShort": "03.11.2026",
+   "time": "10:30",
+   "stadium": "Арена Крым",
+   "city": "Евпатория",
+   "home": {
+    "id": 585,
+    "shortName": "ЧГУ ",
+    "name": "Чеченский государственный университет им. А.А. Кадырова",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/p4oiRYiB.png"
+   },
+   "away": {
+    "id": 580,
+    "shortName": "СГУС",
+    "name": "Смоленский государственный университет спорта",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/LXSZ65px.png"
+   },
+   "score": {
+    "home": "1",
+    "away": "0"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8408",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246907",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246907&hash=fad670a3db8577ae&hd=3",
+    "vk_title": "НСФЛ | ЧГУ (Грозный) - СГУС (Смоленск) | Суперлига имени Игоря Гамулы | 2026",
+    "views": 2363,
+    "duration": 7761,
+    "duration_str": "2:09:21",
+    "likes": null,
+    "comments": 32
+   },
+   "review": null,
+   "totalViews": 2363,
+   "month": "2026-11",
+   "monthLabel": "Ноябрь 2026"
+  },
+  {
+   "id": 8413,
+   "tour": "7 тур",
+   "tourId": 7,
+   "date": "2026-05-19T10:00:00",
+   "dateShort": "19.05.2026",
+   "time": "10:00",
+   "stadium": "Старт",
+   "city": "Саранск",
+   "home": {
+    "id": 580,
+    "shortName": "СГУС",
+    "name": "Смоленский государственный университет спорта",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/LXSZ65px.png"
+   },
+   "away": {
+    "id": 584,
+    "shortName": "КубГУ",
+    "name": "Кубанский государственный университет",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/DRAM2dR5.png"
+   },
+   "score": {
+    "home": "0",
+    "away": "2"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8413",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246345",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246345&hash=3640ad9a996b39eb&hd=3",
+    "vk_title": "НСФЛ | СГУС (Смоленск) - КубГУ (Краснодар) | Высший дивизион, Суперлига имени Игоря Гамулы | 2026",
+    "views": 2052,
+    "duration": 7813,
+    "duration_str": "2:10:13",
+    "likes": null,
+    "comments": 9
+   },
+   "review": null,
+   "totalViews": 2052,
+   "month": "2026-05",
+   "monthLabel": "Май 2026"
+  },
+  {
+   "id": 8417,
+   "tour": "7 тур",
+   "tourId": 7,
+   "date": "2026-05-26T15:30:00",
+   "dateShort": "26.05.2026",
+   "time": "15:30",
+   "stadium": "Локомотив",
+   "city": "Ростов-на-Дону",
+   "home": {
+    "id": 576,
+    "shortName": "КФУ ",
+    "name": "Крымский федеральный университет им. В.И. Вернадского",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/mg3tPqvE.png"
+   },
+   "away": {
+    "id": 573,
+    "shortName": "ОГУ",
+    "name": "Орловский государственный университет им. И.С. Тургенева",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/bCz7RPW1.png"
+   },
+   "score": {
+    "home": "1",
+    "away": "1"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8417",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246362",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246362&hash=8e44250972542082&hd=3",
+    "vk_title": "НСФЛ | КФУ (Симферополь) - ОрёлГУ (Орёл) | Высший дивизион, Суперлига имени Игоря Гамулы | 2026",
+    "views": 1239,
+    "duration": 7533,
+    "duration_str": "2:05:33",
+    "likes": null,
+    "comments": 9
+   },
+   "review": null,
+   "totalViews": 1239,
+   "month": "2026-05",
+   "monthLabel": "Май 2026"
+  },
+  {
+   "id": 8414,
+   "tour": "7 тур",
+   "tourId": 7,
+   "date": "2026-06-10T10:00:00",
+   "dateShort": "10.06.2026",
+   "time": "10:00",
+   "stadium": "Политехник",
+   "city": "Санкт-Петербург",
+   "home": {
+    "id": 585,
+    "shortName": "ЧГУ ",
+    "name": "Чеченский государственный университет им. А.А. Кадырова",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/p4oiRYiB.png"
+   },
+   "away": {
+    "id": 579,
+    "shortName": "КубГАУ ",
+    "name": "Кубанский государственный аграрный университет им. И.Т. Трубилина",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/8XcyjLax.png"
+   },
+   "score": {
+    "home": "0",
+    "away": "2"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8414",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246425",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246425&hash=d36a6c9b9e974de5&hd=3",
+    "vk_title": "НСФЛ | ЧГУ (Грозный) - КубГАУ (Краснодар) | Высший дивизион, Суперлига имени Игоря Гамулы | 2026",
+    "views": 2224,
+    "duration": 8155,
+    "duration_str": "2:15:55",
+    "likes": null,
+    "comments": 14
+   },
+   "review": null,
+   "totalViews": 2224,
+   "month": "2026-06",
+   "monthLabel": "Июнь 2026"
+  },
+  {
+   "id": 8412,
+   "tour": "7 тур",
+   "tourId": 7,
+   "date": "2026-09-18T11:30:00",
+   "dateShort": "18.09.2026",
+   "time": "11:30",
+   "stadium": "СГУС",
+   "city": "Смоленск",
+   "home": {
+    "id": 583,
+    "shortName": "РУС «ГЦОЛИФК»",
+    "name": "Российский университет спорта «ГЦОЛИФК»",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/aiX17eeJ.png"
+   },
+   "away": {
+    "id": 581,
+    "shortName": "ПГУФКСиТ",
+    "name": "Поволжский государственный университет физической культуры, спорта и туризма",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/Tt74Itzl.png"
+   },
+   "score": {
+    "home": "0",
+    "away": "3"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8412",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246595",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246595&hash=2d7340a86299ae26&hd=3",
+    "vk_title": "НСФЛ | РУС «ГЦОЛИФК» (Москва) - ПГУФКСиТ (Казань) | Премьер-группа, Суперлига имени Игоря Гамулы | 2026",
+    "views": 733,
+    "duration": 7409,
+    "duration_str": "2:03:29",
+    "likes": null,
+    "comments": 0
+   },
+   "review": null,
+   "totalViews": 733,
+   "month": "2026-09",
+   "monthLabel": "Сентябрь 2026"
+  },
+  {
+   "id": 8411,
+   "tour": "7 тур",
+   "tourId": 7,
+   "date": "2026-09-25T12:30:00",
+   "dateShort": "25.09.2026",
+   "time": "12:30",
+   "stadium": "Политехник",
+   "city": "Санкт-Петербург",
+   "home": {
+    "id": 582,
+    "shortName": "СПбГУПТД",
+    "name": "Санкт-Петербургский государственный университет промышленных технологий и дизайна",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/Ivwj8j8n.png"
+   },
+   "away": {
+    "id": 571,
+    "shortName": "ДГТУ",
+    "name": "Дагестанский государственный технический университет",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/RW3pkljm.png"
+   },
+   "score": {
+    "home": "0",
+    "away": "0"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8411",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246651",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246651&hash=580df6e8d6d3c3df&hd=3",
+    "vk_title": "НСФЛ | СПбГУПТД (Санкт-Петербург) - ДГТУ (Махачкала) | Суперлига имени Игоря Гамулы | 2026",
+    "views": 1114,
+    "duration": 8073,
+    "duration_str": "2:14:33",
+    "likes": null,
+    "comments": 0
+   },
+   "review": null,
+   "totalViews": 1114,
+   "month": "2026-09",
+   "monthLabel": "Сентябрь 2026"
+  },
+  {
+   "id": 8418,
+   "tour": "7 тур",
+   "tourId": 7,
+   "date": "2026-10-25T10:00:00",
+   "dateShort": "25.10.2026",
+   "time": "10:00",
+   "stadium": "Буревестник",
+   "city": "Казань",
+   "home": {
+    "id": 575,
+    "shortName": "ТГУ",
+    "name": "Тамбовский государственный университет им. Г.Р. Державина",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/8LPI058w.png"
+   },
+   "away": {
+    "id": 574,
+    "shortName": "МГУ",
+    "name": "Мордовский государственный университет им. Н.П. Огарёва",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/fZMX39Qx.png"
+   },
+   "score": {
+    "home": "1",
+    "away": "1"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8418",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246862",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246862&hash=d525309d2401423a&hd=3",
+    "vk_title": "НСФЛ | ТГУ (Тамбов) – МГУ (Саранск) | Суперлига имени Игоря Гамулы | 2026",
+    "views": 1437,
+    "duration": 7477,
+    "duration_str": "2:04:37",
+    "likes": null,
+    "comments": 20
+   },
+   "review": null,
+   "totalViews": 1437,
+   "month": "2026-10",
+   "monthLabel": "Октябрь 2026"
+  },
+  {
+   "id": 8419,
+   "tour": "8 тур",
+   "tourId": 8,
+   "date": "2026-05-19T13:00:00",
+   "dateShort": "19.05.2026",
+   "time": "13:00",
+   "stadium": "Старт",
+   "city": "Саранск",
+   "home": {
+    "id": 574,
+    "shortName": "МГУ",
+    "name": "Мордовский государственный университет им. Н.П. Огарёва",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/fZMX39Qx.png"
+   },
+   "away": {
+    "id": 571,
+    "shortName": "ДГТУ",
+    "name": "Дагестанский государственный технический университет",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/RW3pkljm.png"
+   },
+   "score": {
+    "home": "3",
+    "away": "1"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8419",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246346",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246346&hash=89d2a9c8352a0a69&hd=3",
+    "vk_title": "НСФЛ | МГУ (Саранск) - ДГТУ (Махачкала) | Высший дивизион, Суперлига имени Игоря Гамулы | 2026",
+    "views": 2399,
+    "duration": 8109,
+    "duration_str": "2:15:09",
+    "likes": null,
+    "comments": 15
+   },
+   "review": null,
+   "totalViews": 2399,
+   "month": "2026-05",
+   "monthLabel": "Май 2026"
+  },
+  {
+   "id": 8422,
+   "tour": "8 тур",
+   "tourId": 8,
+   "date": "2026-05-26T18:30:00",
+   "dateShort": "26.05.2026",
+   "time": "18:30",
+   "stadium": "Локомотив",
+   "city": "Ростов-на-Дону",
+   "home": {
+    "id": 577,
+    "shortName": "ЮФУ",
+    "name": "Южный федеральный университет",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/S9lGv4cv.png"
+   },
+   "away": {
+    "id": 570,
+    "shortName": "СПбПУ",
+    "name": "Санкт-Петербургский политехнический университет Петра Великого",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/XdQnVSYW.png"
+   },
+   "score": {
+    "home": "1",
+    "away": "2"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8422",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246363",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246363&hash=20190ece15dd5e83&hd=3",
+    "vk_title": "НСФЛ | ЮФУ (Ростов-на-Дону) - СПбПУ (Санкт-Петербург) | Высший дивизион, Суперлига имени Игоря Гамулы | 2026",
+    "views": 1277,
+    "duration": 8047,
+    "duration_str": "2:14:07",
+    "likes": null,
+    "comments": 27
+   },
+   "review": null,
+   "totalViews": 1277,
+   "month": "2026-05",
+   "monthLabel": "Май 2026"
+  },
+  {
+   "id": 8424,
+   "tour": "8 тур",
+   "tourId": 8,
+   "date": "2026-09-13T09:00:00",
+   "dateShort": "13.09.2026",
+   "time": "09:00",
+   "stadium": "КубГАУ",
+   "city": "Краснодар",
+   "home": {
+    "id": 579,
+    "shortName": "КубГАУ ",
+    "name": "Кубанский государственный аграрный университет им. И.Т. Трубилина",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/8XcyjLax.png"
+   },
+   "away": {
+    "id": 584,
+    "shortName": "КубГУ",
+    "name": "Кубанский государственный университет",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/DRAM2dR5.png"
+   },
+   "score": {
+    "home": "1",
+    "away": "1"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8424",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246555",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246555&hash=d341f6e8a9c1a169&hd=3",
+    "vk_title": "НСФЛ | КубГАУ (Краснодар) - КубГУ (Краснодар) | Премьер-группа, Суперлига имени Игоря Гамулы | 2026",
+    "views": 2068,
+    "duration": 8076,
+    "duration_str": "2:14:36",
+    "likes": null,
+    "comments": 12
+   },
+   "review": null,
+   "totalViews": 2068,
+   "month": "2026-09",
+   "monthLabel": "Сентябрь 2026"
+  },
+  {
+   "id": 8425,
+   "tour": "8 тур",
+   "tourId": 8,
+   "date": "2026-09-16T14:00:00",
+   "dateShort": "16.09.2026",
+   "time": "14:00",
+   "stadium": "СГУС",
+   "city": "Смоленск",
+   "home": {
+    "id": 580,
+    "shortName": "СГУС",
+    "name": "Смоленский государственный университет спорта",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/LXSZ65px.png"
+   },
+   "away": {
+    "id": 583,
+    "shortName": "РУС «ГЦОЛИФК»",
+    "name": "Российский университет спорта «ГЦОЛИФК»",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/aiX17eeJ.png"
+   },
+   "score": {
+    "home": "2",
+    "away": "1"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8425",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246591",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246591&hash=aaec909562cd1cd9&hd=3",
+    "vk_title": "НСФЛ | СГУС (Смоленск) - РУС «ГЦОЛИФК» (Москва) | Премьер-группа, Суперлига имени Игоря Гамулы | 2026",
+    "views": 1365,
+    "duration": 8588,
+    "duration_str": "2:23:08",
+    "likes": null,
+    "comments": 0
+   },
+   "review": null,
+   "totalViews": 1365,
+   "month": "2026-09",
+   "monthLabel": "Сентябрь 2026"
+  },
+  {
+   "id": 8423,
+   "tour": "8 тур",
+   "tourId": 8,
+   "date": "2026-10-07T13:00:00",
+   "dateShort": "07.10.2026",
+   "time": "13:00",
+   "stadium": "Boot Camp Pro",
+   "city": "Новороссийск",
+   "home": {
+    "id": 585,
+    "shortName": "ЧГУ ",
+    "name": "Чеченский государственный университет им. А.А. Кадырова",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/p4oiRYiB.png"
+   },
+   "away": {
+    "id": 578,
+    "shortName": "СГУ",
+    "name": "Саратовский государственный университет им. Н.Г. Чернышевского",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/M7JcB1Kq.png"
+   },
+   "score": {
+    "home": "4",
+    "away": "2"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8423",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246746",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246746&hash=e36ffc431920c499&hd=3",
+    "vk_title": "НСФЛ | ЧГУ (Грозный) - СГУ (Саратов) | Суперлига имени Игоря Гамулы | 2026",
+    "views": 2114,
+    "duration": 9545,
+    "duration_str": "2:39:05",
+    "likes": null,
+    "comments": 34
+   },
+   "review": null,
+   "totalViews": 2114,
+   "month": "2026-10",
+   "monthLabel": "Октябрь 2026"
+  },
+  {
+   "id": 8421,
+   "tour": "8 тур",
+   "tourId": 8,
+   "date": "2026-11-03T13:00:00",
+   "dateShort": "03.11.2026",
+   "time": "13:00",
+   "stadium": "Арена Крым",
+   "city": "Евпатория",
+   "home": {
+    "id": 576,
+    "shortName": "КФУ ",
+    "name": "Крымский федеральный университет им. В.И. Вернадского",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/mg3tPqvE.png"
+   },
+   "away": {
+    "id": 572,
+    "shortName": "МГПУ",
+    "name": "Московский городской педагогический университет ",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/4b3Idrwz.png"
+   },
+   "score": {
+    "home": "4",
+    "away": "1"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8421",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246908",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246908&hash=6ec0efa4500922eb&hd=3",
+    "vk_title": "НСФЛ | КФУ (Симферополь) - МГПУ (Москва) | Суперлига имени Игоря Гамулы | 2026",
+    "views": 1052,
+    "duration": 7561,
+    "duration_str": "2:06:01",
+    "likes": null,
+    "comments": 3
+   },
+   "review": null,
+   "totalViews": 1052,
+   "month": "2026-11",
+   "monthLabel": "Ноябрь 2026"
+  },
+  {
+   "id": 8427,
+   "tour": "9 тур",
+   "tourId": 9,
+   "date": "2026-04-24T11:30:00",
+   "dateShort": "24.04.2026",
+   "time": "11:30",
+   "stadium": "Локомотив",
+   "city": "Саратов",
+   "home": {
+    "id": 581,
+    "shortName": "ПГУФКСиТ",
+    "name": "Поволжский государственный университет физической культуры, спорта и туризма",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/Tt74Itzl.png"
+   },
+   "away": {
+    "id": 571,
+    "shortName": "ДГТУ",
+    "name": "Дагестанский государственный технический университет",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/RW3pkljm.png"
+   },
+   "score": {
+    "home": "1",
+    "away": "1"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8427",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246243",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246243&hash=28cf26be4d96d18f&hd=3",
+    "vk_title": "НСФЛ | ПГУФКСиТ (Казань) - ДГТУ (Махачкала) | Высший дивизион, Суперлига имени Игоря Гамулы | 2026",
+    "views": 1600,
+    "duration": 7960,
+    "duration_str": "2:12:40",
+    "likes": null,
+    "comments": 22
+   },
+   "review": null,
+   "totalViews": 1600,
+   "month": "2026-04",
+   "monthLabel": "Апрель 2026"
+  },
+  {
+   "id": 8428,
+   "tour": "9 тур",
+   "tourId": 9,
+   "date": "2026-04-29T10:00:00",
+   "dateShort": "29.04.2026",
+   "time": "10:00",
+   "stadium": "СТЦ \"Тамбов\"",
+   "city": "Тамбов",
+   "home": {
+    "id": 582,
+    "shortName": "СПбГУПТД",
+    "name": "Санкт-Петербургский государственный университет промышленных технологий и дизайна",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/Ivwj8j8n.png"
+   },
+   "away": {
+    "id": 580,
+    "shortName": "СГУС",
+    "name": "Смоленский государственный университет спорта",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/LXSZ65px.png"
+   },
+   "score": {
+    "home": "0",
+    "away": "0"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8428",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246259",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246259&hash=f7c21aafd176238e&hd=3",
+    "vk_title": "НСФЛ | СПбГУПТД (Санкт-Петербург) - СГУС (Смоленск) | Высший дивизион, Суперлига имени Игоря Гамулы | 2026",
+    "views": 1370,
+    "duration": 7837,
+    "duration_str": "2:10:37",
+    "likes": null,
+    "comments": 2
+   },
+   "review": null,
+   "totalViews": 1370,
+   "month": "2026-04",
+   "monthLabel": "Апрель 2026"
+  },
+  {
+   "id": 8434,
+   "tour": "9 тур",
+   "tourId": 9,
+   "date": "2026-04-20T14:00:00",
+   "dateShort": "20.04.2026",
+   "time": "14:00",
+   "stadium": "Планета",
+   "city": "Подольск",
+   "home": {
+    "id": 573,
+    "shortName": "ОГУ",
+    "name": "Орловский государственный университет им. И.С. Тургенева",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/bCz7RPW1.png"
+   },
+   "away": {
+    "id": 574,
+    "shortName": "МГУ",
+    "name": "Мордовский государственный университет им. Н.П. Огарёва",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/fZMX39Qx.png"
+   },
+   "score": {
+    "home": "0",
+    "away": "3"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8434",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246211",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246211&hash=0e01ce952e6c4700&hd=3",
+    "vk_title": "НСФЛ | ОрелГУ (Орел) - МГУ (Саранск) | Высший дивизион, Суперлига имени Игоря Гамулы | 2026",
+    "views": 1881,
+    "duration": 7632,
+    "duration_str": "2:07:12",
+    "likes": null,
+    "comments": 24
+   },
+   "review": null,
+   "totalViews": 1881,
+   "month": "2026-04",
+   "monthLabel": "Апрель 2026"
+  },
+  {
+   "id": 8432,
+   "tour": "9 тур",
+   "tourId": 9,
+   "date": "2026-05-27T15:30:00",
+   "dateShort": "27.05.2026",
+   "time": "15:30",
+   "stadium": "Локомотив",
+   "city": "Ростов-на-Дону",
+   "home": {
+    "id": 576,
+    "shortName": "КФУ ",
+    "name": "Крымский федеральный университет им. В.И. Вернадского",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/mg3tPqvE.png"
+   },
+   "away": {
+    "id": 570,
+    "shortName": "СПбПУ",
+    "name": "Санкт-Петербургский политехнический университет Петра Великого",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/XdQnVSYW.png"
+   },
+   "score": {
+    "home": "1",
+    "away": "1"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8432",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246364",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246364&hash=fad7735c62332629&hd=3",
+    "vk_title": "НСФЛ | КФУ (Симферополь) - СПбПУ (Санкт-Петербург) | Высший дивизион, Суперлига имени Игоря Гамулы | 2026",
+    "views": 973,
+    "duration": 7530,
+    "duration_str": "2:05:30",
+    "likes": null,
+    "comments": 28
+   },
+   "review": null,
+   "totalViews": 973,
+   "month": "2026-05",
+   "monthLabel": "Май 2026"
+  },
+  {
+   "id": 8433,
+   "tour": "9 тур",
+   "tourId": 9,
+   "date": "2026-06-03T10:00:00",
+   "dateShort": "03.06.2026",
+   "time": "10:00",
+   "stadium": "ФОП Измайлово",
+   "city": "Москва",
+   "home": {
+    "id": 575,
+    "shortName": "ТГУ",
+    "name": "Тамбовский государственный университет им. Г.Р. Державина",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/8LPI058w.png"
+   },
+   "away": {
+    "id": 572,
+    "shortName": "МГПУ",
+    "name": "Московский городской педагогический университет ",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/4b3Idrwz.png"
+   },
+   "score": {
+    "home": "2",
+    "away": "2"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8433",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246408",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246408&hash=ba86c38b75a965e6&hd=3",
+    "vk_title": "НСФЛ | ТГУ (Тамбов) — МГПУ (Москва) | Высший дивизион, Суперлига имени Игоря Гамулы | 2026",
+    "views": 1399,
+    "duration": 8206,
+    "duration_str": "2:16:46",
+    "likes": null,
+    "comments": 3
+   },
+   "review": null,
+   "totalViews": 1399,
+   "month": "2026-06",
+   "monthLabel": "Июнь 2026"
+  },
+  {
+   "id": 8431,
+   "tour": "9 тур",
+   "tourId": 9,
+   "date": "2026-10-09T13:00:00",
+   "dateShort": "09.10.2026",
+   "time": "13:00",
+   "stadium": "Boot Camp Pro",
+   "city": "Новороссийск",
+   "home": {
+    "id": 577,
+    "shortName": "ЮФУ",
+    "name": "Южный федеральный университет",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/S9lGv4cv.png"
+   },
+   "away": {
+    "id": 585,
+    "shortName": "ЧГУ ",
+    "name": "Чеченский государственный университет им. А.А. Кадырова",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/p4oiRYiB.png"
+   },
+   "score": {
+    "home": "2",
+    "away": "2"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8431",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246750",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246750&hash=07d6f781f0fb56a6&hd=3",
+    "vk_title": "НСФЛ | ЧГУ (Грозный) - ЮФУ (Ростов-на-Дону) | Суперлига имени Игоря Гамулы | 2026",
+    "views": 1555,
+    "duration": 8026,
+    "duration_str": "2:13:46",
+    "likes": null,
+    "comments": 13
+   },
+   "review": null,
+   "totalViews": 1555,
+   "month": "2026-10",
+   "monthLabel": "Октябрь 2026"
+  },
+  {
+   "id": 8430,
+   "tour": "9 тур",
+   "tourId": 9,
+   "date": "2026-11-01T10:00:00",
+   "dateShort": "01.11.2026",
+   "time": "10:00",
+   "stadium": "\"Центральный\" им. В.И. Ленина",
+   "city": "Орел",
+   "home": {
+    "id": 584,
+    "shortName": "КубГУ",
+    "name": "Кубанский государственный университет",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/DRAM2dR5.png"
+   },
+   "away": {
+    "id": 578,
+    "shortName": "СГУ",
+    "name": "Саратовский государственный университет им. Н.Г. Чернышевского",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/M7JcB1Kq.png"
+   },
+   "score": {
+    "home": "5",
+    "away": "0"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8430",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246895",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246895&hash=497586111b937370&hd=3",
+    "vk_title": "НСФЛ | КубГУ (Краснодар) - СГУ (Саратов) | Суперлига имени Игоря Гамулы | 2026",
+    "views": 1276,
+    "duration": 7334,
+    "duration_str": "2:02:14",
+    "likes": null,
+    "comments": 0
+   },
+   "review": null,
+   "totalViews": 1276,
+   "month": "2026-11",
+   "monthLabel": "Ноябрь 2026"
+  },
+  {
+   "id": 8429,
+   "tour": "9 тур",
+   "tourId": 9,
+   "date": "2026-11-10T12:00:00",
+   "dateShort": "10.11.2026",
+   "time": "12:00",
+   "stadium": "РДЮСШ",
+   "city": "Махачкала",
+   "home": {
+    "id": 583,
+    "shortName": "РУС «ГЦОЛИФК»",
+    "name": "Российский университет спорта «ГЦОЛИФК»",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/aiX17eeJ.png"
+   },
+   "away": {
+    "id": 579,
+    "shortName": "КубГАУ ",
+    "name": "Кубанский государственный аграрный университет им. И.Т. Трубилина",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/8XcyjLax.png"
+   },
+   "score": {
+    "home": "3",
+    "away": "1"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8429",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246985",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246985&hash=0fcc8ed910aa8cdd&hd=3",
+    "vk_title": "НСФЛ | РУС «ГЦОЛИФК» (Москва) - КубГАУ (Краснодар) | Суперлига имени Игоря Гамулы | 2026",
+    "views": 2133,
+    "duration": 8843,
+    "duration_str": "2:27:23",
+    "likes": null,
+    "comments": 9
+   },
+   "review": null,
+   "totalViews": 2133,
+   "month": "2026-11",
+   "monthLabel": "Ноябрь 2026"
+  },
+  {
+   "id": 8436,
+   "tour": "10 тур",
+   "tourId": 10,
+   "date": "2026-04-21T16:30:00",
+   "dateShort": "21.04.2026",
+   "time": "16:30",
+   "stadium": "Планета",
+   "city": "Подольск",
+   "home": {
+    "id": 572,
+    "shortName": "МГПУ",
+    "name": "Московский городской педагогический университет ",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/4b3Idrwz.png"
+   },
+   "away": {
+    "id": 574,
+    "shortName": "МГУ",
+    "name": "Мордовский государственный университет им. Н.П. Огарёва",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/fZMX39Qx.png"
+   },
+   "score": {
+    "home": "0",
+    "away": "4"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8436",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246214",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246214&hash=52b292e5262e2f7b&hd=3",
+    "vk_title": "НСФЛ | МГПУ (Москва) - МГУ (Саранск) | Высший дивизион, Суперлига имени Игоря Гамулы | 2026",
+    "views": 1644,
+    "duration": 8324,
+    "duration_str": "2:18:44",
+    "likes": null,
+    "comments": 26
+   },
+   "review": null,
+   "totalViews": 1644,
+   "month": "2026-04",
+   "monthLabel": "Апрель 2026"
+  },
+  {
+   "id": 8440,
+   "tour": "10 тур",
+   "tourId": 10,
+   "date": "2026-06-03T14:30:00",
+   "dateShort": "03.06.2026",
+   "time": "14:30",
+   "stadium": "ФОП Измайлово",
+   "city": "Москва",
+   "home": {
+    "id": 583,
+    "shortName": "РУС «ГЦОЛИФК»",
+    "name": "Российский университет спорта «ГЦОЛИФК»",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/aiX17eeJ.png"
+   },
+   "away": {
+    "id": 578,
+    "shortName": "СГУ",
+    "name": "Саратовский государственный университет им. Н.Г. Чернышевского",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/M7JcB1Kq.png"
+   },
+   "score": {
+    "home": "2",
+    "away": "2"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8440",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246409",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246409&hash=f189b84573c973ed&hd=3",
+    "vk_title": "НСФЛ | РУС «ГЦОЛИФК» (Москва) — СГУ (Саратов) | Высший дивизион, Суперлига имени Игоря Гамулы | 2026",
+    "views": 1789,
+    "duration": 8146,
+    "duration_str": "2:15:46",
+    "likes": null,
+    "comments": 27
+   },
+   "review": null,
+   "totalViews": 1789,
+   "month": "2026-06",
+   "monthLabel": "Июнь 2026"
+  },
+  {
+   "id": 8441,
+   "tour": "10 тур",
+   "tourId": 10,
+   "date": "2026-06-11T12:45:00",
+   "dateShort": "11.06.2026",
+   "time": "12:45",
+   "stadium": "Политехник",
+   "city": "Санкт-Петербург",
+   "home": {
+    "id": 582,
+    "shortName": "СПбГУПТД",
+    "name": "Санкт-Петербургский государственный университет промышленных технологий и дизайна",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/Ivwj8j8n.png"
+   },
+   "away": {
+    "id": 579,
+    "shortName": "КубГАУ ",
+    "name": "Кубанский государственный аграрный университет им. И.Т. Трубилина",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/8XcyjLax.png"
+   },
+   "score": {
+    "home": "6",
+    "away": "3"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8441",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246428",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246428&hash=8108a83cb2c68b4b&hd=3",
+    "vk_title": "НСФЛ | СПбГУПТД (Санкт-Петербург) - КубГАУ (Краснодар) | Высший дивизион, Суперлига имени Игоря Гамулы | 2026",
+    "views": 1940,
+    "duration": 8025,
+    "duration_str": "2:13:45",
+    "likes": null,
+    "comments": 1
+   },
+   "review": null,
+   "totalViews": 1940,
+   "month": "2026-06",
+   "monthLabel": "Июнь 2026"
+  },
+  {
+   "id": 8442,
+   "tour": "10 тур",
+   "tourId": 10,
+   "date": "2026-09-17T16:30:00",
+   "dateShort": "17.09.2026",
+   "time": "16:30",
+   "stadium": "СГУС",
+   "city": "Смоленск",
+   "home": {
+    "id": 580,
+    "shortName": "СГУС",
+    "name": "Смоленский государственный университет спорта",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/LXSZ65px.png"
+   },
+   "away": {
+    "id": 581,
+    "shortName": "ПГУФКСиТ",
+    "name": "Поволжский государственный университет физической культуры, спорта и туризма",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/Tt74Itzl.png"
+   },
+   "score": {
+    "home": "2",
+    "away": "1"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8442",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246594",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246594&hash=5a5a97f622a35e85&hd=3",
+    "vk_title": "НСФЛ | СГУС (Смоленск) - ПГУФКСиТ (Казань) | Премьер-группа, Суперлига имени Игоря Гамулы | 2026",
+    "views": 1162,
+    "duration": 7678,
+    "duration_str": "2:07:58",
+    "likes": null,
+    "comments": 0
+   },
+   "review": null,
+   "totalViews": 1162,
+   "month": "2026-09",
+   "monthLabel": "Сентябрь 2026"
+  },
+  {
+   "id": 8437,
+   "tour": "10 тур",
+   "tourId": 10,
+   "date": "2026-10-26T10:00:00",
+   "dateShort": "26.10.2026",
+   "time": "10:00",
+   "stadium": "Буревестник",
+   "city": "Казань",
+   "home": {
+    "id": 575,
+    "shortName": "ТГУ",
+    "name": "Тамбовский государственный университет им. Г.Р. Державина",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/8LPI058w.png"
+   },
+   "away": {
+    "id": 570,
+    "shortName": "СПбПУ",
+    "name": "Санкт-Петербургский политехнический университет Петра Великого",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/XdQnVSYW.png"
+   },
+   "score": {
+    "home": "1",
+    "away": "0"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8437",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246864",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246864&hash=05f5a9853a84fcbb&hd=3",
+    "vk_title": "НСФЛ | ТГУ (Тамбов) - СПбПУ (Санкт-Петербург) | Суперлига имени Игоря Гамулы | 2026",
+    "views": 1673,
+    "duration": 7609,
+    "duration_str": "2:06:49",
+    "likes": null,
+    "comments": 17
+   },
+   "review": null,
+   "totalViews": 1673,
+   "month": "2026-10",
+   "monthLabel": "Октябрь 2026"
+  },
+  {
+   "id": 8438,
+   "tour": "10 тур",
+   "tourId": 10,
+   "date": "2026-11-04T10:30:00",
+   "dateShort": "04.11.2026",
+   "time": "10:30",
+   "stadium": "Арена Крым",
+   "city": "Евпатория",
+   "home": {
+    "id": 576,
+    "shortName": "КФУ ",
+    "name": "Крымский федеральный университет им. В.И. Вернадского",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/mg3tPqvE.png"
+   },
+   "away": {
+    "id": 585,
+    "shortName": "ЧГУ ",
+    "name": "Чеченский государственный университет им. А.А. Кадырова",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/p4oiRYiB.png"
+   },
+   "score": {
+    "home": "0",
+    "away": "4"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8438",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246909",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246909&hash=0b3487df1e54b054&hd=3",
+    "vk_title": "НСФЛ | КФУ (Симферополь) - ЧГУ (Грозный) | Суперлига имени Игоря Гамулы | 2026",
+    "views": 1031,
+    "duration": 7501,
+    "duration_str": "2:05:01",
+    "likes": null,
+    "comments": 4
+   },
+   "review": null,
+   "totalViews": 1031,
+   "month": "2026-11",
+   "monthLabel": "Ноябрь 2026"
+  },
+  {
+   "id": 8450,
+   "tour": "11 тур",
+   "tourId": 11,
+   "date": "2026-04-22T16:30:00",
+   "dateShort": "22.04.2026",
+   "time": "16:30",
+   "stadium": "Планета",
+   "city": "Подольск",
+   "home": {
+    "id": 572,
+    "shortName": "МГПУ",
+    "name": "Московский городской педагогический университет ",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/4b3Idrwz.png"
+   },
+   "away": {
+    "id": 573,
+    "shortName": "ОГУ",
+    "name": "Орловский государственный университет им. И.С. Тургенева",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/bCz7RPW1.png"
+   },
+   "score": {
+    "home": "4",
+    "away": "0"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8450",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246216",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246216&hash=5ec063e19b0065ba&hd=3",
+    "vk_title": "НСФЛ | МГПУ (Москва) - ОрелГУ (Орел) | Высший дивизион, Суперлига имени Игоря Гамулы | 2026",
+    "views": 1326,
+    "duration": 7714,
+    "duration_str": "2:08:34",
+    "likes": null,
+    "comments": 15
+   },
+   "review": null,
+   "totalViews": 1326,
+   "month": "2026-04",
+   "monthLabel": "Апрель 2026"
+  },
+  {
+   "id": 8445,
+   "tour": "11 тур",
+   "tourId": 11,
+   "date": "2026-10-31T12:30:00",
+   "dateShort": "31.10.2026",
+   "time": "12:30",
+   "stadium": "\"Центральный\" им. В.И. Ленина",
+   "city": "Орел",
+   "home": {
+    "id": 582,
+    "shortName": "СПбГУПТД",
+    "name": "Санкт-Петербургский государственный университет промышленных технологий и дизайна",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/Ivwj8j8n.png"
+   },
+   "away": {
+    "id": 578,
+    "shortName": "СГУ",
+    "name": "Саратовский государственный университет им. Н.Г. Чернышевского",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/M7JcB1Kq.png"
+   },
+   "score": {
+    "home": "4",
+    "away": "0"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8445",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246894",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246894&hash=e5fe0275777c3887&hd=3",
+    "vk_title": "НСФЛ | СПбГУПТД (Санкт-Петербург) - СГУ (Саратов) | Суперлига имени Игоря Гамулы | 2026",
+    "views": 1084,
+    "duration": 7451,
+    "duration_str": "2:04:11",
+    "likes": null,
+    "comments": 3
+   },
+   "review": null,
+   "totalViews": 1084,
+   "month": "2026-10",
+   "monthLabel": "Октябрь 2026"
+  },
+  {
+   "id": 8443,
+   "tour": "11 тур",
+   "tourId": 11,
+   "date": "2026-05-20T10:00:00",
+   "dateShort": "20.05.2026",
+   "time": "10:00",
+   "stadium": "Старт",
+   "city": "Саранск",
+   "home": {
+    "id": 580,
+    "shortName": "СГУС",
+    "name": "Смоленский государственный университет спорта",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/LXSZ65px.png"
+   },
+   "away": {
+    "id": 571,
+    "shortName": "ДГТУ",
+    "name": "Дагестанский государственный технический университет",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/RW3pkljm.png"
+   },
+   "score": {
+    "home": "2",
+    "away": "0"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8443",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246348",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246348&hash=68f2d05b51c8e304&hd=3",
+    "vk_title": "НСФЛ | МГУ (Саранск) - КубГУ (Краснодар) | Высший дивизион, Суперлига имени Игоря Гамулы | 2026",
+    "views": 2567,
+    "duration": 8244,
+    "duration_str": "2:17:24",
+    "likes": null,
+    "comments": 7
+   },
+   "review": null,
+   "totalViews": 2567,
+   "month": "2026-05",
+   "monthLabel": "Май 2026"
+  },
+  {
+   "id": 8447,
+   "tour": "11 тур",
+   "tourId": 11,
+   "date": "2026-09-12T12:00:00",
+   "dateShort": "12.09.2026",
+   "time": "12:00",
+   "stadium": "КубГАУ",
+   "city": "Краснодар",
+   "home": {
+    "id": 576,
+    "shortName": "КФУ ",
+    "name": "Крымский федеральный университет им. В.И. Вернадского",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/mg3tPqvE.png"
+   },
+   "away": {
+    "id": 584,
+    "shortName": "КубГУ",
+    "name": "Кубанский государственный университет",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/DRAM2dR5.png"
+   },
+   "score": {
+    "home": "0",
+    "away": "1"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8447",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246554",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246554&hash=df347e23cedc9b70&hd=3",
+    "vk_title": "НСФЛ | КФУ (Симферополь) - КубГУ (Краснодар) | Премьер-группа, Суперлига имени Игоря Гамулы | 2026",
+    "views": 1168,
+    "duration": 7815,
+    "duration_str": "2:10:15",
+    "likes": null,
+    "comments": 15
+   },
+   "review": null,
+   "totalViews": 1168,
+   "month": "2026-09",
+   "monthLabel": "Сентябрь 2026"
+  },
+  {
+   "id": 8449,
+   "tour": "11 тур",
+   "tourId": 11,
+   "date": "2026-10-27T10:00:00",
+   "dateShort": "27.10.2026",
+   "time": "10:00",
+   "stadium": "Буревестник",
+   "city": "Казань",
+   "home": {
+    "id": 574,
+    "shortName": "МГУ",
+    "name": "Мордовский государственный университет им. Н.П. Огарёва",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/fZMX39Qx.png"
+   },
+   "away": {
+    "id": 570,
+    "shortName": "СПбПУ",
+    "name": "Санкт-Петербургский политехнический университет Петра Великого",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/XdQnVSYW.png"
+   },
+   "score": {
+    "home": "0",
+    "away": "5"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8449",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246866",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246866&hash=72e05c97cada753f&hd=3",
+    "vk_title": "НСФЛ | МГУ (Саранск) - СПбПУ (Санкт-Петербург) | Суперлига имени Игоря Гамулы | 2026",
+    "views": 1197,
+    "duration": 7659,
+    "duration_str": "2:07:39",
+    "likes": null,
+    "comments": 20
+   },
+   "review": null,
+   "totalViews": 1197,
+   "month": "2026-10",
+   "monthLabel": "Октябрь 2026"
+  },
+  {
+   "id": 8446,
+   "tour": "11 тур",
+   "tourId": 11,
+   "date": "2026-11-12T12:00:00",
+   "dateShort": "12.11.2026",
+   "time": "12:00",
+   "stadium": "РДЮСШ",
+   "city": "Махачкала",
+   "home": {
+    "id": 577,
+    "shortName": "ЮФУ",
+    "name": "Южный федеральный университет",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/S9lGv4cv.png"
+   },
+   "away": {
+    "id": 583,
+    "shortName": "РУС «ГЦОЛИФК»",
+    "name": "Российский университет спорта «ГЦОЛИФК»",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/aiX17eeJ.png"
+   },
+   "score": {
+    "home": "0",
+    "away": "0"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8446",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246989",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246989&hash=4ee8ef51513b4cec&hd=3",
+    "vk_title": "НСФЛ | ЮФУ (Ростов-на-Дону) - РУС «ГЦОЛИФК» (Москва) | Суперлига имени Игоря Гамулы | 2026",
+    "views": 1424,
+    "duration": 7550,
+    "duration_str": "2:05:50",
+    "likes": null,
+    "comments": 2
+   },
+   "review": null,
+   "totalViews": 1424,
+   "month": "2026-11",
+   "monthLabel": "Ноябрь 2026"
+  },
+  {
+   "id": 8444,
+   "tour": "11 тур",
+   "tourId": 11,
+   "date": "2026-06-09T10:00:00",
+   "dateShort": "09.06.2026",
+   "time": "10:00",
+   "stadium": "Политехник",
+   "city": "Санкт-Петербург",
+   "home": {
+    "id": 579,
+    "shortName": "КубГАУ ",
+    "name": "Кубанский государственный аграрный университет им. И.Т. Трубилина",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/8XcyjLax.png"
+   },
+   "away": {
+    "id": 581,
+    "shortName": "ПГУФКСиТ",
+    "name": "Поволжский государственный университет физической культуры, спорта и туризма",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/Tt74Itzl.png"
+   },
+   "score": {
+    "home": "0",
+    "away": "1"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8444",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246423",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246423&hash=8c19724d98e5adae&hd=3",
+    "vk_title": "НСФЛ | КубГАУ (Краснодар) - ПГУФКСиТ (Казань) | Высший дивизион, Суперлига имени Игоря Гамулы | 2026",
+    "views": 1912,
+    "duration": 7641,
+    "duration_str": "2:07:21",
+    "likes": null,
+    "comments": 4
+   },
+   "review": null,
+   "totalViews": 1912,
+   "month": "2026-06",
+   "monthLabel": "Июнь 2026"
+  },
+  {
+   "id": 8393,
+   "tour": "11 тур",
+   "tourId": 11,
+   "date": "2026-06-09T12:45:00",
+   "dateShort": "09.06.2026",
+   "time": "12:45",
+   "stadium": "Политехник",
+   "city": "Санкт-Петербург",
+   "home": {
+    "id": 582,
+    "shortName": "СПбГУПТД",
+    "name": "Санкт-Петербургский государственный университет промышленных технологий и дизайна",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/Ivwj8j8n.png"
+   },
+   "away": {
+    "id": 585,
+    "shortName": "ЧГУ ",
+    "name": "Чеченский государственный университет им. А.А. Кадырова",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/p4oiRYiB.png"
+   },
+   "score": {
+    "home": "1",
+    "away": "1"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8393",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246424",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246424&hash=09a24ab86cebe818&hd=3",
+    "vk_title": "НСФЛ | СПбГУПТД (Санкт-Петербург) - ЧГУ (Грозный) | Высший дивизион, Суперлига имени Игоря Гамулы | 2026",
+    "views": 1964,
+    "duration": 8468,
+    "duration_str": "2:21:08",
+    "likes": null,
+    "comments": 10
+   },
+   "review": null,
+   "totalViews": 1964,
+   "month": "2026-06",
+   "monthLabel": "Июнь 2026"
+  },
+  {
+   "id": 8426,
+   "tour": "11 тур",
+   "tourId": 11,
+   "date": "2026-06-10T12:45:00",
+   "dateShort": "10.06.2026",
+   "time": "12:45",
+   "stadium": "Политехник",
+   "city": "Санкт-Петербург",
+   "home": {
+    "id": 582,
+    "shortName": "СПбГУПТД",
+    "name": "Санкт-Петербургский государственный университет промышленных технологий и дизайна",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/Ivwj8j8n.png"
+   },
+   "away": {
+    "id": 581,
+    "shortName": "ПГУФКСиТ",
+    "name": "Поволжский государственный университет физической культуры, спорта и туризма",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/Tt74Itzl.png"
+   },
+   "score": {
+    "home": "3",
+    "away": "2"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8426",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246426",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246426&hash=5fa6ee1690a7e066&hd=3",
+    "vk_title": "НСФЛ | СПбГУПТД (Санкт-Петербург) - ПГУФКСиТ (Казань) | Высший дивизион, Суперлига имени Игоря Гамулы | 2026",
+    "views": 1605,
+    "duration": 8099,
+    "duration_str": "2:14:59",
+    "likes": null,
+    "comments": 1
+   },
+   "review": null,
+   "totalViews": 1605,
+   "month": "2026-06",
+   "monthLabel": "Июнь 2026"
+  },
+  {
+   "id": 8457,
+   "tour": "12 тур",
+   "tourId": 12,
+   "date": "2026-04-26T11:30:00",
+   "dateShort": "26.04.2026",
+   "time": "11:30",
+   "stadium": "Локомотив",
+   "city": "Саратов",
+   "home": {
+    "id": 578,
+    "shortName": "СГУ",
+    "name": "Саратовский государственный университет им. Н.Г. Чернышевского",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/M7JcB1Kq.png"
+   },
+   "away": {
+    "id": 581,
+    "shortName": "ПГУФКСиТ",
+    "name": "Поволжский государственный университет физической культуры, спорта и туризма",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/Tt74Itzl.png"
+   },
+   "score": {
+    "home": "0",
+    "away": "2"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8457",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246246",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246246&hash=39d5af09a5ae9c9f&hd=3",
+    "vk_title": "НСФЛ | СГУ (Саратов) - ПГУФКСиТ (Казань) | Высший дивизион, Суперлига имени Игоря Гамулы | 2026",
+    "views": 1171,
+    "duration": 7911,
+    "duration_str": "2:11:51",
+    "likes": 16,
+    "comments": 0
+   },
+   "review": null,
+   "totalViews": 1171,
+   "month": "2026-04",
+   "monthLabel": "Апрель 2026"
+  },
+  {
+   "id": 8456,
+   "tour": "12 тур",
+   "tourId": 12,
+   "date": "2026-04-30T10:00:00",
+   "dateShort": "30.04.2026",
+   "time": "10:00",
+   "stadium": "СТЦ \"Тамбов\"",
+   "city": "Тамбов",
+   "home": {
+    "id": 577,
+    "shortName": "ЮФУ",
+    "name": "Южный федеральный университет",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/S9lGv4cv.png"
+   },
+   "away": {
+    "id": 582,
+    "shortName": "СПбГУПТД",
+    "name": "Санкт-Петербургский государственный университет промышленных технологий и дизайна",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/Ivwj8j8n.png"
+   },
+   "score": {
+    "home": "2",
+    "away": "1"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8456",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246261",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246261&hash=e163a8d73c369e86&hd=3",
+    "vk_title": "НСФЛ | ЮФУ (Ростов-на-Дону) – СПбГУПТД (Санкт-Петербург) | Высший дивизион, Суперлига имени Игоря Гамулы | 2026",
+    "views": 1177,
+    "duration": 7642,
+    "duration_str": "2:07:22",
+    "likes": 15,
+    "comments": 4
+   },
+   "review": null,
+   "totalViews": 1177,
+   "month": "2026-04",
+   "monthLabel": "Апрель 2026"
+  },
+  {
+   "id": 8452,
+   "tour": "12 тур",
+   "tourId": 12,
+   "date": "2026-05-25T15:30:00",
+   "dateShort": "25.05.2026",
+   "time": "15:30",
+   "stadium": "Локомотив",
+   "city": "Ростов-на-Дону",
+   "home": {
+    "id": 570,
+    "shortName": "СПбПУ",
+    "name": "Санкт-Петербургский политехнический университет Петра Великого",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/XdQnVSYW.png"
+   },
+   "away": {
+    "id": 573,
+    "shortName": "ОГУ",
+    "name": "Орловский государственный университет им. И.С. Тургенева",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/bCz7RPW1.png"
+   },
+   "score": {
+    "home": "1",
+    "away": "0"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8452",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246360",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246360&hash=2f96ef2705c551ff&hd=3",
+    "vk_title": "НСФЛ | СПбПУ (Санкт-Петербург) - ОрёлГУ (Орёл) | Высший дивизион, Суперлига имени Игоря Гамулы | 2026",
+    "views": 1341,
+    "duration": 7884,
+    "duration_str": "2:11:24",
+    "likes": 27,
+    "comments": 26
+   },
+   "review": null,
+   "totalViews": 1341,
+   "month": "2026-05",
+   "monthLabel": "Май 2026"
+  },
+  {
+   "id": 8454,
+   "tour": "12 тур",
+   "tourId": 12,
+   "date": "2026-09-11T12:00:00",
+   "dateShort": "11.09.2026",
+   "time": "12:00",
+   "stadium": "КубГАУ",
+   "city": "Краснодар",
+   "home": {
+    "id": 575,
+    "shortName": "ТГУ",
+    "name": "Тамбовский государственный университет им. Г.Р. Державина",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/8LPI058w.png"
+   },
+   "away": {
+    "id": 584,
+    "shortName": "КубГУ",
+    "name": "Кубанский государственный университет",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/DRAM2dR5.png"
+   },
+   "score": {
+    "home": "3",
+    "away": "2"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8454",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246552",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246552&hash=f1506a617f720abf&hd=3",
+    "vk_title": "НСФЛ | ТГУ (Тамбов) - КубГУ (Краснодар) | Премьер-группа, Суперлига имени Игоря Гамулы | 2026",
+    "views": 2040,
+    "duration": 7971,
+    "duration_str": "2:12:51",
+    "likes": 30,
+    "comments": 9
+   },
+   "review": null,
+   "totalViews": 2040,
+   "month": "2026-09",
+   "monthLabel": "Сентябрь 2026"
+  },
+  {
+   "id": 8451,
+   "tour": "12 тур",
+   "tourId": 12,
+   "date": "2026-09-26T13:00:00",
+   "dateShort": "26.09.2026",
+   "time": "13:00",
+   "stadium": "Политехник",
+   "city": "Санкт-Петербург",
+   "home": {
+    "id": 572,
+    "shortName": "МГПУ",
+    "name": "Московский городской педагогический университет ",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/4b3Idrwz.png"
+   },
+   "away": {
+    "id": 571,
+    "shortName": "ДГТУ",
+    "name": "Дагестанский государственный технический университет",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/RW3pkljm.png"
+   },
+   "score": {
+    "home": "1",
+    "away": "3"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8451",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246653",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246653&hash=83be9945c842a6e1&hd=3",
+    "vk_title": "НСФЛ | МГПУ (Москва) - ДГТУ (Махачкала) | Суперлига имени Игоря Гамулы | 2026",
+    "views": 908,
+    "duration": 7778,
+    "duration_str": "2:09:38",
+    "likes": 9,
+    "comments": 18
+   },
+   "review": null,
+   "totalViews": 908,
+   "month": "2026-09",
+   "monthLabel": "Сентябрь 2026"
+  },
+  {
+   "id": 8453,
+   "tour": "12 тур",
+   "tourId": 12,
+   "date": "2026-10-08T13:00:00",
+   "dateShort": "08.10.2026",
+   "time": "13:00",
+   "stadium": "Boot Camp Pro",
+   "city": "Новороссийск",
+   "home": {
+    "id": 585,
+    "shortName": "ЧГУ ",
+    "name": "Чеченский государственный университет им. А.А. Кадырова",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/p4oiRYiB.png"
+   },
+   "away": {
+    "id": 574,
+    "shortName": "МГУ",
+    "name": "Мордовский государственный университет им. Н.П. Огарёва",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/fZMX39Qx.png"
+   },
+   "score": {
+    "home": "3",
+    "away": "0"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8453",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246748",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246748&hash=2385096ec3eb4177&hd=3",
+    "vk_title": "НСФЛ | ЧГУ (Грозный) - МГУ (Саранск) | Суперлига имени Игоря Гамулы | 2026",
+    "views": 1466,
+    "duration": 10373,
+    "duration_str": "2:52:53",
+    "likes": 11,
+    "comments": 15
+   },
+   "review": null,
+   "totalViews": 1466,
+   "month": "2026-10",
+   "monthLabel": "Октябрь 2026"
+  },
+  {
+   "id": 8463,
+   "tour": "13 тур",
+   "tourId": 13,
+   "date": "2026-06-02T14:30:00",
+   "dateShort": "02.06.2026",
+   "time": "14:30",
+   "stadium": "ФОП Измайлово",
+   "city": "Москва",
+   "home": {
+    "id": 583,
+    "shortName": "РУС «ГЦОЛИФК»",
+    "name": "Российский университет спорта «ГЦОЛИФК»",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/aiX17eeJ.png"
+   },
+   "away": {
+    "id": 575,
+    "shortName": "ТГУ",
+    "name": "Тамбовский государственный университет им. Г.Р. Державина",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/8LPI058w.png"
+   },
+   "score": {
+    "home": "1",
+    "away": "1"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8463",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246407",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246407&hash=656b20f145c21b1b&hd=3",
+    "vk_title": "НСФЛ | РУС «ГЦОЛИФК» (Москва) — ТГУ (Тамбов) | Высший дивизион, Суперлига имени Игоря Гамулы | 2026",
+    "views": 1733,
+    "duration": 7856,
+    "duration_str": "2:10:56",
+    "likes": 21,
+    "comments": 16
+   },
+   "review": null,
+   "totalViews": 1733,
+   "month": "2026-06",
+   "monthLabel": "Июнь 2026"
+  },
+  {
+   "id": 8466,
+   "tour": "13 тур",
+   "tourId": 13,
+   "date": "2026-09-25T10:00:00",
+   "dateShort": "25.09.2026",
+   "time": "10:00",
+   "stadium": "Политехник",
+   "city": "Санкт-Петербург",
+   "home": {
+    "id": 570,
+    "shortName": "СПбПУ",
+    "name": "Санкт-Петербургский политехнический университет Петра Великого",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/XdQnVSYW.png"
+   },
+   "away": {
+    "id": 572,
+    "shortName": "МГПУ",
+    "name": "Московский городской педагогический университет ",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/4b3Idrwz.png"
+   },
+   "score": {
+    "home": "1",
+    "away": "1"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8466",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246650",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246650&hash=02f41bb55d298ec9&hd=3",
+    "vk_title": "НСФЛ | СПбПУ (Санкт-Петербург) - МГПУ (Москва) | Суперлига имени Игоря Гамулы | 2026",
+    "views": 1408,
+    "duration": 8204,
+    "duration_str": "2:16:44",
+    "likes": 9,
+    "comments": 6
+   },
+   "review": null,
+   "totalViews": 1408,
+   "month": "2026-09",
+   "monthLabel": "Сентябрь 2026"
+  },
+  {
+   "id": 8459,
+   "tour": "13 тур",
+   "tourId": 13,
+   "date": "2026-11-12T14:30:00",
+   "dateShort": "12.11.2026",
+   "time": "14:30",
+   "stadium": "РДЮСШ",
+   "city": "Махачкала",
+   "home": {
+    "id": 571,
+    "shortName": "ДГТУ",
+    "name": "Дагестанский государственный технический университет",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/RW3pkljm.png"
+   },
+   "away": {
+    "id": 579,
+    "shortName": "КубГАУ ",
+    "name": "Кубанский государственный аграрный университет им. И.Т. Трубилина",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/8XcyjLax.png"
+   },
+   "score": {
+    "home": "1",
+    "away": "0"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8459",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246990",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246990&hash=39e9dbc1a6dffc17&hd=3",
+    "vk_title": "НСФЛ | ДГТУ (Махачкала) - КубГАУ (Краснодар) | Суперлига имени Игоря Гамулы | 2026",
+    "views": 1288,
+    "duration": 7567,
+    "duration_str": "2:06:07",
+    "likes": 8,
+    "comments": 7
+   },
+   "review": null,
+   "totalViews": 1288,
+   "month": "2026-11",
+   "monthLabel": "Ноябрь 2026"
+  },
+  {
+   "id": 8472,
+   "tour": "14 тур",
+   "tourId": 14,
+   "date": "2026-04-25T14:30:00",
+   "dateShort": "25.04.2026",
+   "time": "14:30",
+   "stadium": "Локомотив",
+   "city": "Саратов",
+   "home": {
+    "id": 581,
+    "shortName": "ПГУФКСиТ",
+    "name": "Поволжский государственный университет физической культуры, спорта и туризма",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/Tt74Itzl.png"
+   },
+   "away": {
+    "id": 576,
+    "shortName": "КФУ ",
+    "name": "Крымский федеральный университет им. В.И. Вернадского",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/mg3tPqvE.png"
+   },
+   "score": {
+    "home": "3",
+    "away": "1"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8472",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246244",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246244&hash=d375ca52102f0057&hd=3",
+    "vk_title": "НСФЛ | ПГУФКСиТ (Казань) - КФУ (Симферополь) | Высший дивизион, Суперлига имени Игоря Гамулы | 2026",
+    "views": 894,
+    "duration": 7597,
+    "duration_str": "2:06:37",
+    "likes": 19,
+    "comments": 7
+   },
+   "review": null,
+   "totalViews": 894,
+   "month": "2026-04",
+   "monthLabel": "Апрель 2026"
+  },
+  {
+   "id": 8473,
+   "tour": "14 тур",
+   "tourId": 14,
+   "date": "2026-04-28T10:00:00",
+   "dateShort": "28.04.2026",
+   "time": "10:00",
+   "stadium": "СТЦ \"Тамбов\"",
+   "city": "Тамбов",
+   "home": {
+    "id": 577,
+    "shortName": "ЮФУ",
+    "name": "Южный федеральный университет",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/S9lGv4cv.png"
+   },
+   "away": {
+    "id": 580,
+    "shortName": "СГУС",
+    "name": "Смоленский государственный университет спорта",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/LXSZ65px.png"
+   },
+   "score": {
+    "home": "1",
+    "away": "1"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8473",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246257",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246257&hash=367033751a8b77e8&hd=3",
+    "vk_title": "НСФЛ | ЮФУ (Ростов-на-Дону) - СГУС (Смоленск)  | Высший дивизион, Суперлига имени Игоря Гамулы | 2026",
+    "views": 2035,
+    "duration": 8518,
+    "duration_str": "2:21:58",
+    "likes": 23,
+    "comments": 6
+   },
+   "review": null,
+   "totalViews": 2035,
+   "month": "2026-04",
+   "monthLabel": "Апрель 2026"
+  },
+  {
+   "id": 8471,
+   "tour": "14 тур",
+   "tourId": 14,
+   "date": "2026-04-28T13:00:00",
+   "dateShort": "28.04.2026",
+   "time": "13:00",
+   "stadium": "СТЦ \"Тамбов\"",
+   "city": "Тамбов",
+   "home": {
+    "id": 575,
+    "shortName": "ТГУ",
+    "name": "Тамбовский государственный университет им. Г.Р. Державина",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/8LPI058w.png"
+   },
+   "away": {
+    "id": 582,
+    "shortName": "СПбГУПТД",
+    "name": "Санкт-Петербургский государственный университет промышленных технологий и дизайна",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/Ivwj8j8n.png"
+   },
+   "score": {
+    "home": "3",
+    "away": "0"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8471",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246258",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246258&hash=ac07d269f63786ea&hd=3",
+    "vk_title": "НСФЛ | ТГУ (Тамбов) - СПбГУПТД (Санкт-Петербург) | Высший дивизион, Суперлига имени Игоря Гамулы | 2026",
+    "views": 2277,
+    "duration": 7601,
+    "duration_str": "2:06:41",
+    "likes": 13,
+    "comments": 1
+   },
+   "review": null,
+   "totalViews": 2277,
+   "month": "2026-04",
+   "monthLabel": "Апрель 2026"
+  },
+  {
+   "id": 8467,
+   "tour": "14 тур",
+   "tourId": 14,
+   "date": "2026-09-24T10:00:00",
+   "dateShort": "24.09.2026",
+   "time": "10:00",
+   "stadium": "Политехник",
+   "city": "Санкт-Петербург",
+   "home": {
+    "id": 570,
+    "shortName": "СПбПУ",
+    "name": "Санкт-Петербургский политехнический университет Петра Великого",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/XdQnVSYW.png"
+   },
+   "away": {
+    "id": 571,
+    "shortName": "ДГТУ",
+    "name": "Дагестанский государственный технический университет",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/RW3pkljm.png"
+   },
+   "score": {
+    "home": "0",
+    "away": "0"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8467",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246648",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246648&hash=c989dfd7f8c7b5fb&hd=3",
+    "vk_title": "НСФЛ | СПбПУ (Санкт-Петербург) - ДГТУ (Махачкала) | Суперлига имени Игоря Гамулы | 2026",
+    "views": 1383,
+    "duration": 7779,
+    "duration_str": "2:09:39",
+    "likes": 18,
+    "comments": 4
+   },
+   "review": null,
+   "totalViews": 1383,
+   "month": "2026-09",
+   "monthLabel": "Сентябрь 2026"
+  },
+  {
+   "id": 8469,
+   "tour": "14 тур",
+   "tourId": 14,
+   "date": "2026-10-31T10:00:00",
+   "dateShort": "31.10.2026",
+   "time": "10:00",
+   "stadium": "\"Центральный\" им. В.И. Ленина",
+   "city": "Орел",
+   "home": {
+    "id": 573,
+    "shortName": "ОГУ",
+    "name": "Орловский государственный университет им. И.С. Тургенева",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/bCz7RPW1.png"
+   },
+   "away": {
+    "id": 584,
+    "shortName": "КубГУ",
+    "name": "Кубанский государственный университет",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/DRAM2dR5.png"
+   },
+   "score": {
+    "home": "1",
+    "away": "2"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8469",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246893",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246893&hash=8f4b6ee4c61b6a5b&hd=3",
+    "vk_title": "НСФЛ | ОрёлГУ (Орёл) - КубГУ (Краснодар) | Суперлига имени Игоря Гамулы | 2026",
+    "views": 1385,
+    "duration": 8047,
+    "duration_str": "2:14:07",
+    "likes": 12,
+    "comments": 5
+   },
+   "review": null,
+   "totalViews": 1385,
+   "month": "2026-10",
+   "monthLabel": "Октябрь 2026"
+  },
+  {
+   "id": 8468,
+   "tour": "14 тур",
+   "tourId": 14,
+   "date": "2026-11-05T10:30:00",
+   "dateShort": "05.11.2026",
+   "time": "10:30",
+   "stadium": "Арена Крым",
+   "city": "Евпатория",
+   "home": {
+    "id": 572,
+    "shortName": "МГПУ",
+    "name": "Московский городской педагогический университет ",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/4b3Idrwz.png"
+   },
+   "away": {
+    "id": 585,
+    "shortName": "ЧГУ ",
+    "name": "Чеченский государственный университет им. А.А. Кадырова",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/p4oiRYiB.png"
+   },
+   "score": {
+    "home": "1",
+    "away": "7"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8468",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246911",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246911&hd=3",
+    "vk_title": "НСФЛ | МГПУ (Москва) - ЧГУ (Грозный) | Суперлига имени Игоря Гамулы | 2026",
+    "views": 1632,
+    "duration": 8105,
+    "duration_str": "2:15:05",
+    "likes": 9,
+    "comments": 1
+   },
+   "review": null,
+   "totalViews": 1632,
+   "month": "2026-11",
+   "monthLabel": "Ноябрь 2026"
+  },
+  {
+   "id": 8482,
+   "tour": "15 тур",
+   "tourId": 15,
+   "date": "2026-04-06T09:30:00",
+   "dateShort": "06.04.2026",
+   "time": "09:30",
+   "stadium": "КубГУ",
+   "city": "Краснодар",
+   "home": {
+    "id": 570,
+    "shortName": "СПбПУ",
+    "name": "Санкт-Петербургский политехнический университет Петра Великого",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/XdQnVSYW.png"
+   },
+   "away": {
+    "id": 585,
+    "shortName": "ЧГУ ",
+    "name": "Чеченский государственный университет им. А.А. Кадырова",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/p4oiRYiB.png"
+   },
+   "score": {
+    "home": "1",
+    "away": "0"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8482",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246137",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246137&hash=cedf80df2b4399bd&hd=3",
+    "vk_title": "НСФЛ | СПбПУ (Санкт-Петербург) - ЧГУ (Грозный) | Высший дивизион, Суперлига имени Игоря Гамулы | 2026",
+    "views": 2127,
+    "duration": 8006,
+    "duration_str": "2:13:26",
+    "likes": 32,
+    "comments": 49
+   },
+   "review": {
+    "url": "https://vkvideo.ru/video-112498336_456246165",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246165&hash=43a953b104f78e7e&hd=3",
+    "vk_title": "НСФЛ | СПбПУ (Санкт-Петербург) - ЧГУ (Грозный) | Обзор матча | 06.04.2026",
+    "views": 769,
+    "duration": 210,
+    "duration_str": "3:30",
+    "likes": 10,
+    "comments": 0
+   },
+   "totalViews": 2896,
+   "month": "2026-04",
+   "monthLabel": "Апрель 2026"
+  },
+  {
+   "id": 8475,
+   "tour": "15 тур",
+   "tourId": 15,
+   "date": "2026-04-25T17:00:00",
+   "dateShort": "25.04.2026",
+   "time": "17:00",
+   "stadium": "Локомотив",
+   "city": "Саратов",
+   "home": {
+    "id": 578,
+    "shortName": "СГУ",
+    "name": "Саратовский государственный университет им. Н.Г. Чернышевского",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/M7JcB1Kq.png"
+   },
+   "away": {
+    "id": 571,
+    "shortName": "ДГТУ",
+    "name": "Дагестанский государственный технический университет",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/RW3pkljm.png"
+   },
+   "score": {
+    "home": "1",
+    "away": "1"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8475",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246245",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246245&hash=11a16d4b9e2477f5&hd=3",
+    "vk_title": "НСФЛ | СГУ (Саратов) - ДГТУ (Махачкала) | Высший дивизион, Суперлига имени Игоря Гамулы | 2026",
+    "views": 1652,
+    "duration": 7241,
+    "duration_str": "2:00:41",
+    "likes": 21,
+    "comments": 4
+   },
+   "review": null,
+   "totalViews": 1652,
+   "month": "2026-04",
+   "monthLabel": "Апрель 2026"
+  },
+  {
+   "id": 8480,
+   "tour": "15 тур",
+   "tourId": 15,
+   "date": "2026-09-17T14:00:00",
+   "dateShort": "17.09.2026",
+   "time": "14:00",
+   "stadium": "СГУС",
+   "city": "Смоленск",
+   "home": {
+    "id": 583,
+    "shortName": "РУС «ГЦОЛИФК»",
+    "name": "Российский университет спорта «ГЦОЛИФК»",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/aiX17eeJ.png"
+   },
+   "away": {
+    "id": 573,
+    "shortName": "ОГУ",
+    "name": "Орловский государственный университет им. И.С. Тургенева",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/bCz7RPW1.png"
+   },
+   "score": {
+    "home": "1",
+    "away": "5"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8480",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246593",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246593&hash=f0e45dbe5453ec6b&hd=3",
+    "vk_title": "НСФЛ | РУС «ГЦОЛИФК» (Москва) - ОрёлГУ (Орёл) | Премьер-группа, Суперлига имени Игоря Гамулы | 2026",
+    "views": 1246,
+    "duration": 7844,
+    "duration_str": "2:10:44",
+    "likes": 13,
+    "comments": 0
+   },
+   "review": null,
+   "totalViews": 1246,
+   "month": "2026-09",
+   "monthLabel": "Сентябрь 2026"
+  },
+  {
+   "id": 8478,
+   "tour": "15 тур",
+   "tourId": 15,
+   "date": "2026-10-27T12:30:00",
+   "dateShort": "27.10.2026",
+   "time": "12:30",
+   "stadium": "Буревестник",
+   "city": "Казань",
+   "home": {
+    "id": 581,
+    "shortName": "ПГУФКСиТ",
+    "name": "Поволжский государственный университет физической культуры, спорта и туризма",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/Tt74Itzl.png"
+   },
+   "away": {
+    "id": 575,
+    "shortName": "ТГУ",
+    "name": "Тамбовский государственный университет им. Г.Р. Державина",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/8LPI058w.png"
+   },
+   "score": {
+    "home": "2",
+    "away": "2"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8478",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246867",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246867&hash=50aa480b6c649e2d&hd=3",
+    "vk_title": "НСФЛ | ПГУФКСиТ (Казань) - ТГУ (Тамбов) | Суперлига имени Игоря Гамулы | 2026",
+    "views": 1543,
+    "duration": 7520,
+    "duration_str": "2:05:20",
+    "likes": 20,
+    "comments": 33
+   },
+   "review": null,
+   "totalViews": 1543,
+   "month": "2026-10",
+   "monthLabel": "Октябрь 2026"
+  },
+  {
+   "id": 8477,
+   "tour": "15 тур",
+   "tourId": 15,
+   "date": "2026-11-05T13:00:00",
+   "dateShort": "05.11.2026",
+   "time": "13:00",
+   "stadium": "Арена Крым",
+   "city": "Евпатория",
+   "home": {
+    "id": 576,
+    "shortName": "КФУ ",
+    "name": "Крымский федеральный университет им. В.И. Вернадского",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/mg3tPqvE.png"
+   },
+   "away": {
+    "id": 580,
+    "shortName": "СГУС",
+    "name": "Смоленский государственный университет спорта",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/LXSZ65px.png"
+   },
+   "score": {
+    "home": "0",
+    "away": "4"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8477",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246912",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246912&hd=3",
+    "vk_title": "НСФЛ | КФУ (Симферополь) - СГУС (Смоленск) | Суперлига имени Игоря Гамулы | 2026",
+    "views": 1230,
+    "duration": 7535,
+    "duration_str": "2:05:35",
+    "likes": 16,
+    "comments": 7
+   },
+   "review": null,
+   "totalViews": 1230,
+   "month": "2026-11",
+   "monthLabel": "Ноябрь 2026"
+  },
+  {
+   "id": 8476,
+   "tour": "15 тур",
+   "tourId": 15,
+   "date": "2026-11-11T12:00:00",
+   "dateShort": "11.11.2026",
+   "time": "12:00",
+   "stadium": "РДЮСШ",
+   "city": "Махачкала",
+   "home": {
+    "id": 579,
+    "shortName": "КубГАУ ",
+    "name": "Кубанский государственный аграрный университет им. И.Т. Трубилина",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/8XcyjLax.png"
+   },
+   "away": {
+    "id": 577,
+    "shortName": "ЮФУ",
+    "name": "Южный федеральный университет",
+    "logo": "https://img.univerliga.nagradion.ru/images/bf300x500/shields/S9lGv4cv.png"
+   },
+   "score": {
+    "home": "1",
+    "away": "3"
+   },
+   "nsfl_url": "https://nsfl.ru/tournament87/match/8476",
+   "broadcast": {
+    "url": "https://vkvideo.ru/video-112498336_456246987",
+    "embed": "https://vk.com/video_ext.php?oid=-112498336&id=456246987&hash=0c61e958c2e06843&hd=3",
+    "vk_title": "НСФЛ | КубГАУ (Краснодар) - ЮФУ (Ростов-на-Дону) | Суперлига имени Игоря Гамулы | 2026",
+    "views": 1546,
+    "duration": 8056,
+    "duration_str": "2:14:16",
+    "likes": 14,
+    "comments": 4
+   },
+   "review": null,
+   "totalViews": 1546,
+   "month": "2026-11",
+   "monthLabel": "Ноябрь 2026"
+  }
+ ]
+}
